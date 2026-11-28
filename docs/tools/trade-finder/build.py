@@ -38,6 +38,30 @@ if any(not (south <= r["lat"] <= north and west <= r["lon"] <= east) for r in ro
     die("a row sits outside the box")
 
 firms, leads, both = s["firms"], s["leads"], s["with_both"]
+
+# 28 Nov: RULE.md's hand check on the 3 leads, and RULE-2.md's wider pull and its check
+WIDE = json.load(open(os.path.join(EXP, "run-2026-11-28-wide.json")))
+if trade_finder.summarise(WIDE["rows"]) != WIDE["summary"]:
+    die("wide summary does not match summarise(rows)")
+HC1 = json.load(open(os.path.join(EXP, "handcheck-2026-11-28.json")))["rows"]
+HC2 = json.load(open(os.path.join(EXP, "handcheck-2026-11-28-wide.json")))["rows"]
+
+
+def passed(r):
+    return bool(r.get("working_auto")) and bool(r["phone_match"])
+
+
+p1, n1 = sum(map(passed, HC1)), len(HC1)
+p2, n2 = sum(map(passed, HC2)), len(HC2)
+wide_src = {}
+for r in WIDE["rows"]:
+    k = r["source"].split("=")[0]
+    wide_src[k] = wide_src.get(k, 0) + 1
+src_of = {r["website"]: r["source"] for r in WIDE["rows"] if r["website"]}
+show = [r for r in HC2 if src_of.get(r["website"], "").startswith("shop=bathroom")]
+p_show, n_show = sum(map(passed, show)), len(show)
+ws = WIDE["summary"]
+wide_phone_or_site = sum(1 for r in WIDE["rows"] if r["website"] or r["phone"])
 pct_web = round(100 * leads / firms)
 sample = min(30, leads)
 outside = sum(1 for r in rows if r["area"] and r["area"] not in {"M", "BL", "OL", "SK", "WN", "WA"})
@@ -61,6 +85,8 @@ funnel_html = "".join(bar(a, b, firms, c) for a, b, c in funnel)
 called_html = (bar("firms, my call", call_firms, call_firms, "call") + bar("firms, found", firms, call_firms)
                + bar("leads, my call", call_leads, call_firms, "call") + bar("leads, found", leads, call_firms, "lead"))
 craft_html = "".join(bar(k.replace("_", " "), v["firms"], firms) for k, v in s["by_craft"].items())
+hc_html = (bar("craft leads, passed", p1, max(n1, n2), "lead") + bar("craft leads, checked", n1, max(n1, n2))
+           + bar("merged leads, passed", p2, max(n1, n2), "lead") + bar("merged leads, checked", n2, max(n1, n2)))
 pc_html = "".join(bar(k if k != "none" else "no postcode", v, firms) for k, v in s["by_postcode_area"].items())
 
 # dot map: equirectangular with cos(lat) correction, inside the pulled box
@@ -135,15 +161,28 @@ Greater Manchester's areas is inside it. So the county's own count is {firms} or
 <h2>By postcode area</h2>
 {pc_html}
 
+<h2>The hand check, 28 Nov</h2>
+{hc_html}
+<p>A lead passes when its own site works and shows the phone OpenStreetMap holds for it. On the {n1} craft
+leads, {p1} passed: one firm had no phone in OSM and one link was a manufacturer's showroom directory, not the
+firm's own site. Scored on {n1} rows, not 30, so it is a share and not a verdict.</p>
+<p>Then a second source, with its own pass mark committed first (<code>RULE-2.md</code>): the same box with
+shop tags (plumbing, bathroom furnishing, boiler, heating) and trade-named offices added. It found {ws['firms']}
+firms ({wide_src.get('shop', 0)} shops, {wide_src.get('craft', 0)} craft, {wide_src.get('office', 0)} offices)
+but only {ws['leads']} with a website and {wide_phone_or_site} with a site or phone, short of the 50 the rule
+asked for. On all {n2} leads, {p2} passed ({round(100 * p2 / n2)}%, the needs-work band if it held at 30). {p_show} of
+those passes are among the {n_show} bathroom showrooms, which sell bathrooms and are not the installers Triton wants.
+I called 13 of 30, about 43%.</p>
+
 <h2>What it means</h2>
-<p>On these tags, OpenStreetMap is not a lead source for trades in Greater Manchester. Saturday's hand check
-was meant to take 30 leads; there are {leads}, so the rule says all {sample} are checked and the verdict says
-so. Even if all {sample} pass, {sample} firms is not a list anyone could work. Step two has to find firms another
-way (the firms' own sites from search, public job ads, the free Companies House register), and OSM becomes
+<p>OpenStreetMap is not a lead source for trades in Greater Manchester, with or without the shop tags. Where it
+does hold a site and a phone, they are usually right; it just holds very few. Step two has to find firms another
+way (the free Companies House register as a firm list, the firms' own sites, public job ads), and OSM becomes
 one column, not the spine.</p>
-<p class="mute">Not tested: other tags a plumber might carry in OSM (shop, office), and whether the main
-Overpass server's area lookup by county name works at all (it returned 0 rows at admin level 6 and timed out
-on the second try, so I used the box). No firm was contacted. Names, sites and phones are not on this page.</p>
+<p class="mute">The county lookup: Greater Manchester is admin level 5 in OSM (the combined authority), not 6,
+which is why the level-6 lookup found nothing. At level 5 it holds 19 craft firms, one fewer than the box, and
+the tool now defaults to 5. Not yet tried: the Companies House bulk file and search pages. No firm was
+contacted. Names, sites and phones are not on this page.</p>
 
 <h2>Run it</h2>
 <pre>python3 trade_finder.py --area "{meta['area']}" --level bbox --out run.json

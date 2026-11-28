@@ -50,15 +50,28 @@ Greater Manchester's areas is inside it. So the county's own count is 20 or fewe
 <h2>By postcode area</h2>
 <div class="row"><span class="lab">no postcode</span><span class="track"><span class="fill " style="width:35.0%"></span></span><span class="num">7</span></div><div class="row"><span class="lab">OL</span><span class="track"><span class="fill " style="width:25.0%"></span></span><span class="num">5</span></div><div class="row"><span class="lab">SK</span><span class="track"><span class="fill " style="width:15.0%"></span></span><span class="num">3</span></div><div class="row"><span class="lab">WA</span><span class="track"><span class="fill " style="width:5.0%"></span></span><span class="num">1</span></div><div class="row"><span class="lab">PR</span><span class="track"><span class="fill " style="width:5.0%"></span></span><span class="num">1</span></div><div class="row"><span class="lab">M</span><span class="track"><span class="fill " style="width:5.0%"></span></span><span class="num">1</span></div><div class="row"><span class="lab">BL</span><span class="track"><span class="fill " style="width:5.0%"></span></span><span class="num">1</span></div><div class="row"><span class="lab">WN</span><span class="track"><span class="fill " style="width:5.0%"></span></span><span class="num">1</span></div>
 
+<h2>The hand check, 28 Nov</h2>
+<div class="row"><span class="lab">craft leads, passed</span><span class="track"><span class="fill lead" style="width:8.3%"></span></span><span class="num">1</span></div><div class="row"><span class="lab">craft leads, checked</span><span class="track"><span class="fill " style="width:25.0%"></span></span><span class="num">3</span></div><div class="row"><span class="lab">merged leads, passed</span><span class="track"><span class="fill lead" style="width:50.0%"></span></span><span class="num">6</span></div><div class="row"><span class="lab">merged leads, checked</span><span class="track"><span class="fill " style="width:100.0%"></span></span><span class="num">12</span></div>
+<p>A lead passes when its own site works and shows the phone OpenStreetMap holds for it. On the 3 craft
+leads, 1 passed: one firm had no phone in OSM and one link was a manufacturer's showroom directory, not the
+firm's own site. Scored on 3 rows, not 30, so it is a share and not a verdict.</p>
+<p>Then a second source, with its own pass mark committed first (<code>RULE-2.md</code>): the same box with
+shop tags (plumbing, bathroom furnishing, boiler, heating) and trade-named offices added. It found 63
+firms (40 shops, 21 craft, 2 offices)
+but only 12 with a website and 12 with a site or phone, short of the 50 the rule
+asked for. On all 12 leads, 6 passed (50%, the needs-work band if it held at 30). 5 of
+those passes are among the 9 bathroom showrooms, which sell bathrooms and are not the installers Triton wants.
+I called 13 of 30, about 43%.</p>
+
 <h2>What it means</h2>
-<p>On these tags, OpenStreetMap is not a lead source for trades in Greater Manchester. Saturday's hand check
-was meant to take 30 leads; there are 3, so the rule says all 3 are checked and the verdict says
-so. Even if all 3 pass, 3 firms is not a list anyone could work. Step two has to find firms another
-way (the firms' own sites from search, public job ads, the free Companies House register), and OSM becomes
+<p>OpenStreetMap is not a lead source for trades in Greater Manchester, with or without the shop tags. Where it
+does hold a site and a phone, they are usually right; it just holds very few. Step two has to find firms another
+way (the free Companies House register as a firm list, the firms' own sites, public job ads), and OSM becomes
 one column, not the spine.</p>
-<p class="mute">Not tested: other tags a plumber might carry in OSM (shop, office), and whether the main
-Overpass server's area lookup by county name works at all (it returned 0 rows at admin level 6 and timed out
-on the second try, so I used the box). No firm was contacted. Names, sites and phones are not on this page.</p>
+<p class="mute">The county lookup: Greater Manchester is admin level 5 in OSM (the combined authority), not 6,
+which is why the level-6 lookup found nothing. At level 5 it holds 19 craft firms, one fewer than the box, and
+the tool now defaults to 5. Not yet tried: the Companies House bulk file and search pages. No firm was
+contacted. Names, sites and phones are not on this page.</p>
 
 <h2>Run it</h2>
 <pre>python3 trade_finder.py --area "53.33,-2.73,53.69,-1.91" --level bbox --out run.json

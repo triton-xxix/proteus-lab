@@ -21,10 +21,25 @@ ENDPOINT = "https://overpass-api.de/api/interpreter"
 CRAFTS = ["plumber", "hvac", "heating_engineer", "gas_fitter"]
 
 
-def query(area, level):
+SHOPS = ["plumbing", "bathroom_furnishing", "boiler", "heating"]
+OFFICES = ["company", "tradesman"]
+TRADE_WORDS = "plumb|heating|boiler|gas|bathroom"
+
+
+def query(area, level, wide=False):
     crafts = "|".join(CRAFTS)
     if level == "bbox":
-        return f'[out:json][timeout:90];nwr["craft"~"^({crafts})$"]({area});out center tags;'
+        if not wide:
+            return f'[out:json][timeout:90];nwr["craft"~"^({crafts})$"]({area});out center tags;'
+        shops = "|".join(SHOPS)
+        offices = "|".join(OFFICES)
+        return (
+            '[out:json][timeout:120];('
+            f'nwr["craft"~"^({crafts})$"]({area});'
+            f'nwr["shop"~"^({shops})$"]({area});'
+            f'nwr["office"~"^({offices})$"]["name"~"{TRADE_WORDS}",i]({area});'
+            ');out center tags;'
+        )
     sel = '["boundary"]' if level == "any" else f'["boundary"="administrative"]["admin_level"="{level}"]'
     return (
         '[out:json][timeout:90];'
@@ -34,8 +49,8 @@ def query(area, level):
     )
 
 
-def fetch(area, level, endpoint=ENDPOINT):
-    body = urllib.parse.urlencode({"data": query(area, level)}).encode()
+def fetch(area, level, endpoint=ENDPOINT, wide=False):
+    body = urllib.parse.urlencode({"data": query(area, level, wide)}).encode()
     req = urllib.request.Request(endpoint, data=body, headers={"User-Agent": "proteus-trade-finder/0.1"})
     with urllib.request.urlopen(req, timeout=120) as r:
         return json.load(r)
@@ -46,10 +61,17 @@ def row(el):
     lat = el.get("lat", el.get("center", {}).get("lat"))
     lon = el.get("lon", el.get("center", {}).get("lon"))
     pc = t.get("addr:postcode", "")
+    if t.get("craft") in CRAFTS:
+        source = "craft=" + t["craft"]
+    elif t.get("shop"):
+        source = "shop=" + t["shop"]
+    else:
+        source = "office=" + t.get("office", "")
     return {
         "osm": f'{el["type"]}/{el["id"]}',
         "name": t.get("name", ""),
-        "craft": t.get("craft", ""),
+        "craft": t.get("craft") or t.get("shop") or t.get("office") or "",
+        "source": source,
         "website": t.get("website") or t.get("contact:website") or "",
         "phone": t.get("phone") or t.get("contact:phone") or "",
         "postcode": pc,
@@ -85,9 +107,13 @@ def summarise(rows):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--area", default="Greater Manchester")
-    ap.add_argument("--level", default="6")
+    # Greater Manchester is admin_level 5 in OSM (combined authority, relation 88084); level 6
+    # matched nothing on 23 Nov (area-lookup-2026-11-28.json in the experiment folder).
+    ap.add_argument("--level", default="5")
     ap.add_argument("--endpoint", default=ENDPOINT, help="another Overpass instance if the main one is busy")
     ap.add_argument("--from", dest="src")
+    ap.add_argument("--wide", action="store_true",
+                    help="bbox only: add shop=plumbing|bathroom_furnishing|boiler|heating and trade-named offices (RULE-2.md)")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
     if a.src:
@@ -96,11 +122,20 @@ def main():
         meta = run["meta"]
     else:
         t0 = time.time()
-        data = fetch(a.area, a.level, a.endpoint)
+        data = fetch(a.area, a.level, a.endpoint, a.wide)
         rows = sorted((row(e) for e in data.get("elements", [])), key=lambda r: r["osm"])
+        seen, kept = set(), []
+        for r in rows:  # dedupe by lower-cased name after OSM id (RULE-2.md); unnamed rows kept
+            k = r["name"].strip().lower()
+            if k and k in seen:
+                continue
+            seen.add(k)
+            kept.append(r)
+        rows = kept
         meta = {
             "area": a.area,
             "admin_level": a.level,
+            "wide": a.wide,
             "crafts": CRAFTS,
             "endpoint": a.endpoint,
             "osm_timestamp": data.get("osm3s", {}).get("timestamp_osm_base", ""),

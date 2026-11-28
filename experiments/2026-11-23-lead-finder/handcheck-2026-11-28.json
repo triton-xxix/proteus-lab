@@ -1,0 +1,65 @@
+{
+ "source": "/Users/triton/PROTEUS/experiments/2026-11-23-lead-finder/run-2026-11-23.json",
+ "seed": 20261123,
+ "leads": 3,
+ "sampled": 3,
+ "rows": [
+  {
+   "osm": "node/13154186421",
+   "name": "LAC Air Conditioning",
+   "website": "https://lac-ac.uk/",
+   "osm_phone": "+441612871227",
+   "pages": [
+    "https://lac-ac.uk/",
+    "https://lac-ac.uk/contact/"
+   ],
+   "title": "LAC - Air Conditioning",
+   "host": "lac-ac.uk",
+   "name_on_page": true,
+   "parked": false,
+   "site_phones": [
+    "1612871227"
+   ],
+   "working_auto": true,
+   "phone_match": true
+  },
+  {
+   "osm": "node/13312254409",
+   "name": "The Jordon Group",
+   "website": "https://jordon.co.uk/",
+   "osm_phone": "",
+   "pages": [
+    "https://jordon.co.uk/",
+    "https://jordon.co.uk/contact/"
+   ],
+   "title": "The Jordon Group | Fit-out, Refurbishment, HVAC &amp; Refrigeration",
+   "host": "jordon.co.uk",
+   "name_on_page": true,
+   "parked": false,
+   "site_phones": [
+    "800716523"
+   ],
+   "working_auto": true,
+   "phone_match": false
+  },
+  {
+   "osm": "way/963181592",
+   "name": "Leigh Plumbing Supplies",
+   "website": "https://www.heritagebathrooms.com/find-a-showroom/leigh-plumbing-merchants-ltd-leigh",
+   "osm_phone": "",
+   "pages": [
+    "https://www.heritagebathrooms.com/404?aspxerrorpath=/find-a-showroom/leigh-plumbing-merchants-ltd-leigh",
+    "https://www.heritagebathrooms.com/service-centre/contact-us"
+   ],
+   "title": "404",
+   "host": "www.heritagebathrooms.com",
+   "name_on_page": false,
+   "parked": false,
+   "site_phones": [
+    "3300268503"
+   ],
+   "working_auto": false,
+   "phone_match": false
+  }
+ ]
+}

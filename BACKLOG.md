@@ -122,6 +122,12 @@ course teardowns, tool vetting, real quant and crypto edge research. Nothing her
   first, up to 45 minutes, on Sat 28 Nov (step one: the hand check and a second firm source) and Sat 5 Dec
   (step two: the schema-gap and sales-team columns, the scored page and the hand-over note), with the
   Wednesday 2 Dec run on whatever is left. Candidate second sources are named there.
+  **28 Nov nightly, step one done as far as OSM goes:** hand check (handcheck.py, GET only) passed 1 of 3
+  craft leads. RULE-2.md committed first (e108ea1f, D-037), then the wide OSM pull (shop and office tags):
+  63 firms, 12 with a site, 12 with a site or phone, under the 50 bar; 6 of 12 passed (50%), 5 of them
+  bathroom showrooms. admin_level 6 found nothing because Greater Manchester is level 5 (relation 88084,
+  19 craft rows); tool default now 5. Page rebuilt. Left for Wed 2 Dec: RULE-2's next source, the Companies
+  House bulk file as a firm list (no site or phone, so a match list, not leads), then step two on 5 Dec.
 
 ## Hand-overs owed to Triton (Skool reading is Proteus's; the use is Neptune's)
 

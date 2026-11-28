@@ -1,0 +1,251 @@
+{
+ "source": "/Users/triton/PROTEUS/experiments/2026-11-23-lead-finder/run-2026-11-28-wide.json",
+ "seed": 20261128,
+ "leads": 12,
+ "sampled": 12,
+ "rows": [
+  {
+   "osm": "node/10861062641",
+   "name": "Bathrooms by Design",
+   "website": "https://bathroomsbd.co.uk/",
+   "osm_phone": "",
+   "pages": [],
+   "working": false,
+   "phone_match": false,
+   "why": "fetch failed: HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "osm": "node/10874119828",
+   "name": "Bubbles and Dreams",
+   "website": "https://www.bubblesanddreams.com/",
+   "osm_phone": "",
+   "pages": [
+    "https://www.bubblesanddreams.com/",
+    "https://www.bubblesanddreams.com/contact-us/"
+   ],
+   "title": "Bathrooms For Sale | Tile Warehouse | Bubbles &amp; Dreams Leigh",
+   "host": "www.bubblesanddreams.com",
+   "name_on_page": true,
+   "parked": false,
+   "site_phones": [
+    "1942601004"
+   ],
+   "working_auto": true,
+   "phone_match": false
+  },
+  {
+   "osm": "node/11633873499",
+   "name": "We Love Bathrooms",
+   "website": "https://welove.co.uk/pages/we-love-bathrooms-showroom-wigan",
+   "osm_phone": "+441942 311234",
+   "pages": [
+    "https://welove.co.uk/pages/we-love-bathrooms-showroom-wigan"
+   ],
+   "title": "We Love Bathrooms Showroom Wigan | welovecouk",
+   "host": "welove.co.uk",
+   "name_on_page": true,
+   "parked": false,
+   "site_phones": [
+    "1715780906",
+    "1726581629",
+    "1782450229",
+    "1808140341",
+    "1942311234",
+    "345557646",
+    "6779750569",
+    "7907395753",
+    "7907461289",
+    "7907625129"
+   ],
+   "working_auto": true,
+   "phone_match": true
+  },
+  {
+   "osm": "node/12474626369",
+   "name": "Bath To The Future",
+   "website": "https://bathtothefuture.co.uk/",
+   "osm_phone": "",
+   "pages": [
+    "https://bathtothefuture.co.uk/",
+    "https://bathtothefuture.co.uk/contact-us/"
+   ],
+   "title": "Bathroom fitters Lancashire - Bath To The Future",
+   "host": "bathtothefuture.co.uk",
+   "name_on_page": true,
+   "parked": false,
+   "site_phones": [
+    "1616332533"
+   ],
+   "working_auto": true,
+   "phone_match": false
+  },
+  {
+   "osm": "node/13154186421",
+   "name": "LAC Air Conditioning",
+   "website": "https://lac-ac.uk/",
+   "osm_phone": "+441612871227",
+   "pages": [
+    "https://lac-ac.uk/",
+    "https://lac-ac.uk/contact/"
+   ],
+   "title": "LAC - Air Conditioning",
+   "host": "lac-ac.uk",
+   "name_on_page": true,
+   "parked": false,
+   "site_phones": [
+    "1612871227"
+   ],
+   "working_auto": true,
+   "phone_match": true
+  },
+  {
+   "osm": "node/13312254409",
+   "name": "The Jordon Group",
+   "website": "https://jordon.co.uk/",
+   "osm_phone": "",
+   "pages": [
+    "https://jordon.co.uk/",
+    "https://jordon.co.uk/contact/"
+   ],
+   "title": "The Jordon Group | Fit-out, Refurbishment, HVAC &amp; Refrigeration",
+   "host": "jordon.co.uk",
+   "name_on_page": true,
+   "parked": false,
+   "site_phones": [
+    "800716523"
+   ],
+   "working_auto": true,
+   "phone_match": false
+  },
+  {
+   "osm": "node/14123783601",
+   "name": "The Bathroom Showroom",
+   "website": "https://bathrooms.com/pages/showroom-locator/4151",
+   "osm_phone": "+441744453874",
+   "pages": [
+    "https://bathrooms.com/pages/showroom-locator/4151",
+    "https://bathrooms.com/pages/contact-us"
+   ],
+   "title": "St Helens &ndash; The Bathroom Showroom",
+   "host": "bathrooms.com",
+   "name_on_page": true,
+   "parked": false,
+   "site_phones": [
+    "1744453874",
+    "1779206101",
+    "1785856170"
+   ],
+   "working_auto": true,
+   "phone_match": true
+  },
+  {
+   "osm": "node/14162296901",
+   "name": "Mersey Bathrooms",
+   "website": "https://www.merseybathrooms.net/",
+   "osm_phone": "+44 1744 411220",
+   "pages": [
+    "https://www.merseybathrooms.net/",
+    "https://www.merseybathrooms.net/pages/contact"
+   ],
+   "title": "Mersey Bathrooms Ltd",
+   "host": "www.merseybathrooms.net",
+   "name_on_page": true,
+   "parked": false,
+   "site_phones": [
+    "1744411220",
+    "1942014289",
+    "2450803025",
+    "2493368657",
+    "2715961681",
+    "2725300561",
+    "2735851857",
+    "2748565841",
+    "3104229713",
+    "3119667537",
+    "3121404241",
+    "3271805265",
+    "3287206225",
+    "3308046673",
+    "3359656273",
+    "6447804753",
+    "7532759377",
+    "7550781777",
+    "7602817361",
+    "7639353681",
+    "7668681041",
+    "7703677265",
+    "7928334673",
+    "8235338065"
+   ],
+   "working_auto": true,
+   "phone_match": true
+  },
+  {
+   "osm": "way/1099920945",
+   "name": "Harry Bates",
+   "website": "https://www.harrybates.co.uk/",
+   "osm_phone": "+44 161 292 2020",
+   "pages": [
+    "https://www.harrybates.co.uk/",
+    "https://www.harrybates.co.uk/contact/"
+   ],
+   "title": "Harry Bates - Quality Bathrooms for 60 Years",
+   "host": "www.harrybates.co.uk",
+   "name_on_page": true,
+   "parked": false,
+   "site_phones": [
+    "1612922020"
+   ],
+   "working_auto": true,
+   "phone_match": true
+  },
+  {
+   "osm": "way/496657615",
+   "name": "The Bathroom Studio",
+   "website": "https://www.bathroomstudiosale.com/",
+   "osm_phone": "+44 161 962 8866",
+   "pages": [
+    "https://bathroomstudiosale.com/",
+    "https://bathroomstudiosale.com/contact-us/"
+   ],
+   "title": "The Bathroom Studio Sale",
+   "host": "bathroomstudiosale.com",
+   "name_on_page": true,
+   "parked": false,
+   "site_phones": [
+    "1619628866"
+   ],
+   "working_auto": true,
+   "phone_match": true
+  },
+  {
+   "osm": "way/568901338",
+   "name": "Wetroom Steamroom Bathroom",
+   "website": "http://www.wetroomsteamroombathroom.co.uk/",
+   "osm_phone": "",
+   "pages": [],
+   "working": false,
+   "phone_match": false,
+   "why": "fetch failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+   "osm": "way/963181592",
+   "name": "Leigh Plumbing Supplies",
+   "website": "https://www.heritagebathrooms.com/find-a-showroom/leigh-plumbing-merchants-ltd-leigh",
+   "osm_phone": "",
+   "pages": [
+    "https://www.heritagebathrooms.com/404?aspxerrorpath=/find-a-showroom/leigh-plumbing-merchants-ltd-leigh",
+    "https://www.heritagebathrooms.com/service-centre/contact-us"
+   ],
+   "title": "404",
+   "host": "www.heritagebathrooms.com",
+   "name_on_page": false,
+   "parked": false,
+   "site_phones": [
+    "3300268503"
+   ],
+   "working_auto": false,
+   "phone_match": false
+  }
+ ]
+}
