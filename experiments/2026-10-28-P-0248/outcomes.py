@@ -16,7 +16,9 @@ LOG = ROOT / "exchange/munich_outcomes.jsonl"
 have = {json.loads(l)["market_id"] for l in LOG.open()} if LOG.exists() else set()
 markets = {}
 for r in csv.DictReader(open(ROOT / "exchange/SNAPSHOTS.csv")):
-    if r["market"] == "Highest Temperature" and r["market_id"] not in have:
+    # startswith, not ==: from about 25 Nov 2026 Smarkets names the market "Highest Temperature in
+    # Munich on November 26th", and the exact match kept nothing after 24 Nov (P-0569, 29 Nov 2026)
+    if r["market"].startswith("Highest Temperature") and r["market_id"] not in have:
         markets[r["market_id"]] = r["event"]
 
 added, waiting, gone = 0, 0, 0

@@ -26,10 +26,11 @@ def get(path):
 
 markets = {}
 for r in csv.DictReader(open(HERE / "SNAPSHOTS.csv")):
-    if r["market"] == "Highest Temperature":
+    # startswith: Smarkets renamed the market about 25 Nov 2026 (P-0569); == logged 0 markets on 28 Nov
+    if r["market"].startswith("Highest Temperature"):
         markets[r["market_id"]] = (r["event"], r["event_start"])
 for r in csv.DictReader(open(HERE / "BOOK.csv")):
-    if r["market"] == "Highest Temperature":
+    if r["market"].startswith("Highest Temperature"):
         markets[r["market_id"]] = (r["event"], r["event_start"])
 
 floor = now - timedelta(days=3)
