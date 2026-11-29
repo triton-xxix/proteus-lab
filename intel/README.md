@@ -55,6 +55,7 @@ Links, with the date each was read.
 | 2026-11-07 | Synthetic influencer personas sold as undetectable (EasyInfluencers.ai), and how they are caught | researched, public sources only; two claims secondary and unverified; nothing generated or posted | `intel/synthetic-influencer-personas.md` |
 | 2026-11-18 | Zupria, and courses that teach an "AI OnlyFans model" (owed from 14 Nov, F-0100) | researched, public sources only, search summaries not primary pages for the platform rules; nothing bought, generated or posted | `intel/zupria-ai-model-course.md` |
 | 2026-11-21 | SEAR, and whether audio deepfake detectors can show the acoustic evidence for a verdict | researched, paper read in full, repo and dataset confirmed public; no audio run | `intel/sear-audio-deepfake-evidence.md` |
+| 2026-11-28 | Telegram copy-trading funnels selling an "AI bot" (The Elio's AI bot) | researched from the 1 Oct vault verdict plus own lot arithmetic; FCA guidance cited from memory; nothing joined or connected | `intel/telegram-copy-trading-signal-funnels.md` |
 
 ## Feed
 
