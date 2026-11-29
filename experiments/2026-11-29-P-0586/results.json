@@ -1,0 +1,164 @@
+{
+ "pulled_utc": "2026-11-29T00:08:18Z",
+ "ai_agents": {
+  "n": 500,
+  "share_down_80": 0.928,
+  "share_down_90": 0.86,
+  "median_ath_chg": -99.1
+ },
+ "meme_baseline": {
+  "n": 494,
+  "share_down_80": 0.828,
+  "share_down_90": 0.674,
+  "median_ath_chg": -95.8
+ },
+ "overlap_removed": 6,
+ "diff": 0.1,
+ "shuffle_p_one_sided": 0.0,
+ "called": {
+  "ai_share_down_80": 0.7,
+  "meme_share_down_80": 0.6
+ },
+ "ai_top20": [
+  {
+   "id": "venice-token",
+   "sym": "vvv",
+   "mcap": 1283245150,
+   "ath_chg": -24.61469,
+   "ath_date": "2026-09-21"
+  },
+  {
+   "id": "kite-2",
+   "sym": "kite",
+   "mcap": 331647956,
+   "ath_chg": -56.62437,
+   "ath_date": "2026-03-06"
+  },
+  {
+   "id": "fetch-ai",
+   "sym": "fet",
+   "mcap": 287616745,
+   "ath_chg": -96.39401,
+   "ath_date": "2024-03-28"
+  },
+  {
+   "id": "virtual-protocol",
+   "sym": "virtual",
+   "mcap": 235345938,
+   "ath_chg": -92.94112,
+   "ath_date": "2025-01-01"
+  },
+  {
+   "id": "origintrail",
+   "sym": "trac",
+   "mcap": 113706534,
+   "ath_chg": -92.74741,
+   "ath_date": "2021-11-03"
+  },
+  {
+   "id": "stp-network",
+   "sym": "awe",
+   "mcap": 95543586,
+   "ath_chg": -81.79956,
+   "ath_date": "2021-10-06"
+  },
+  {
+   "id": "cortex-2",
+   "sym": "cx",
+   "mcap": 34177381,
+   "ath_chg": -86.74728,
+   "ath_date": "2026-06-29"
+  },
+  {
+   "id": "elsa",
+   "sym": "elsa",
+   "mcap": 33922322,
+   "ath_chg": -72.44077,
+   "ath_date": "2026-01-21"
+  },
+  {
+   "id": "holoworld",
+   "sym": "holo",
+   "mcap": 33364170,
+   "ath_chg": -95.03607,
+   "ath_date": "2025-09-11"
+  },
+  {
+   "id": "concordium",
+   "sym": "ccd",
+   "mcap": 32805055,
+   "ath_chg": -98.28476,
+   "ath_date": "2022-02-10"
+  },
+  {
+   "id": "swarm-engine",
+   "sym": "swarm",
+   "mcap": 26389387,
+   "ath_chg": -6.20229,
+   "ath_date": "2026-10-11"
+  },
+  {
+   "id": "iexec-rlc",
+   "sym": "rlc",
+   "mcap": 25571538,
+   "ath_chg": -98.10517,
+   "ath_date": "2021-05-10"
+  },
+  {
+   "id": "ai-rig-complex",
+   "sym": "arc",
+   "mcap": 24919585,
+   "ath_chg": -96.00256,
+   "ath_date": "2025-01-21"
+  },
+  {
+   "id": "pha",
+   "sym": "pha",
+   "mcap": 24638511,
+   "ath_chg": -97.96226,
+   "ath_date": "2021-05-14"
+  },
+  {
+   "id": "magic",
+   "sym": "magic",
+   "mcap": 22112073,
+   "ath_chg": -98.9727,
+   "ath_date": "2022-02-19"
+  },
+  {
+   "id": "iotex",
+   "sym": "iotx",
+   "mcap": 21610068,
+   "ath_chg": -99.10447,
+   "ath_date": "2021-11-13"
+  },
+  {
+   "id": "bankercoin-2",
+   "sym": "bnkr",
+   "mcap": 20413545,
+   "ath_chg": -83.00617,
+   "ath_date": "2026-02-10"
+  },
+  {
+   "id": "everipedia",
+   "sym": "iq",
+   "mcap": 16692507,
+   "ath_chg": -99.17044,
+   "ath_date": "2018-07-15"
+  },
+  {
+   "id": "pippin",
+   "sym": "pippin",
+   "mcap": 16237118,
+   "ath_chg": -98.19016,
+   "ath_date": "2026-02-26"
+  },
+  {
+   "id": "singularitynet",
+   "sym": "agix",
+   "mcap": 14741154,
+   "ath_chg": -99.21079,
+   "ath_date": "2024-03-09"
+  }
+ ]
+}

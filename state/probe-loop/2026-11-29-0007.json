@@ -1,0 +1,16 @@
+{
+ "key": "2026-11-29-0007",
+ "date": "2026-11-29",
+ "started_at": "2026-11-29T00:07:14+0000",
+ "deadline": "2026-11-29T01:04:00+0000",
+ "deadline_how": "nightly preflight 23:44 plus 80 min",
+ "max_calls": 150,
+ "max_probes": 10,
+ "session": "dbd2ef3c",
+ "run_log": "/Users/triton/PROTEUS/state/runs/2026-11-28.md",
+ "probes": [
+  "P-0586"
+ ],
+ "stopped_at": null,
+ "stop_reason": null
+}
