@@ -1,5 +1,5 @@
 {
- "next_id": 590,
+ "next_id": 591,
  "items": [
   {
    "id": "P-0001",
@@ -14988,6 +14988,30 @@
    "needs": "",
    "after": "",
    "est_minutes": 30,
+   "added": "2026-11-29",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-11-29T00:15:56+0000",
+   "verdict": "works",
+   "verdict_at": "2026-11-29T00:27:05+0000",
+   "note": "Deduped 2024 DVSA file: 33.3M class-4 first tests, 71.3pc pass outright, 76.7pc with PRS; lemonindex 72.7pc on 31.5M is 1.4 points off. The published file repeats about 36pc of its rows (66.9M raw v 42.6M distinct test ids), raw count 52.6M.",
+   "artefacts": [
+    "experiments/2026-11-29-P-0589"
+   ],
+   "minutes": 11,
+   "calls": 28,
+   "denied": [
+    "Bash `unzip -l /Users/triton/PROTEUS/sandbox/mot/results-2024.zip`"
+   ],
+   "luke": false
+  },
+  {
+   "id": "P-0590",
+   "title": "P-0588 replay: does the launch-buy +25pc ladder with a -10pc stop beat zero after costs on the 66 pump-fun launches saved 29 Nov 00:13Z (sniper.py, 1 h horizon, random-entry control)?",
+   "source": "desk",
+   "needs": "",
+   "after": "2026-12-01",
+   "est_minutes": 20,
    "added": "2026-11-29",
    "status": "open",
    "attempts": 0,

@@ -1,0 +1,70 @@
+{
+ "members": [
+  "MOT testing data results (2024)/test_result_202408.csv",
+  "MOT testing data results (2024)/test_result_202409.csv",
+  "MOT testing data results (2024)/test_result_202407.csv",
+  "MOT testing data results (2024)/test_result_202412.csv",
+  "MOT testing data results (2024)/test_result_202406.csv",
+  "MOT testing data results (2024)/test_result_202410.csv",
+  "MOT testing data results (2024)/test_result_202404.csv",
+  "MOT testing data results (2024)/test_result_202405.csv",
+  "MOT testing data results (2024)/test_result_202411.csv",
+  "MOT testing data results (2024)/test_result_202401.csv",
+  "MOT testing data results (2024)/test_result_202402.csv",
+  "MOT testing data results (2024)/test_result_202403.csv"
+ ],
+ "header": [
+  "test_id",
+  "vehicle_id",
+  "test_date",
+  "test_class_id",
+  "test_type",
+  "test_result",
+  "test_mileage",
+  "postcode_area",
+  "make",
+  "model",
+  "colour",
+  "fuel_type",
+  "cylinder_capacity",
+  "first_use_date",
+  "completed_date"
+ ],
+ "raw_rows": 66857355,
+ "rows_distinct_test_id_per_month": 42598624,
+ "nt_all": 35373011,
+ "class4_nt_total": 33262709,
+ "class4_nt_by_result": {
+  "P": 23711396,
+  "F": 7537346,
+  "PRS": 1811305,
+  "ABR": 177494,
+  "ABA": 25149,
+  "ABRVE": 19
+ },
+ "class4_nt_pass_P": 0.7129,
+ "class4_nt_pass_P_or_PRS": 0.7673,
+ "by_type_result": {
+  "EI|ABA": 1,
+  "EI|ABR": 3,
+  "EI|F": 268,
+  "EI|P": 29,
+  "ES|F": 32,
+  "ES|P": 30,
+  "NT|ABA": 26689,
+  "NT|ABR": 191882,
+  "NT|ABRVE": 21,
+  "NT|F": 7936539,
+  "NT|P": 25275808,
+  "NT|PRS": 1942072,
+  "RT|ABA": 676,
+  "RT|ABR": 35669,
+  "RT|F": 29611,
+  "RT|P": 7155950,
+  "RT|PRS": 3344
+ },
+ "claim": {
+  "tests": 31500000,
+  "first_time_pass": 0.727
+ }
+}

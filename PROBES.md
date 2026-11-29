@@ -7,7 +7,7 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 478 works, 14 broken, 53 blocked, 23 not worth it. Killed: 5.
+Verdicts so far: 479 works, 14 broken, 53 blocked, 23 not worth it. Killed: 5.
 
 ## Queue (16 open)
 
@@ -28,12 +28,14 @@ Verdicts so far: 478 works, 14 broken, 53 blocked, 23 not worth it. Killed: 5.
 | P-0569 | Munich void watch: after 28 Nov read Smarkets state for the 26 and 27 Nov ladders (gaps at 1 and 1 to 4); count voided v settled against METAR high distance to a missing degree, and check whether outcomes.py drops voided markets | desk | none | 2026-11-28 | 0 | 20 min |
 | P-0581 | Mayhem age cut, leg two (re-run of P-0572, blocked on the clock in Trials 27 Nov): read the newest burn of each of the 22 mints in experiments/2026-11-26-P-0571/results-1246.json with P-0545 sweep.py newest_burn; which went at 13:04Z and which at 14:04Z on 27 Nov, and the age cut to the minute | desk | none | 2026-11-28 | 0 | 15 min |
 | P-0582 | Yahoo 5-minute bar revisions, leg two (re-run of P-0574, blocked on the clock in Trials 27 Nov): run experiments/2026-11-26-P-0573/pull.py into a leg2 folder, diff bars by timestamp against leg1, changed share last five sessions v older than a week, and is the 5 Nov 17:15-18:30Z hole filled | desk | none | 2026-11-28 | 0 | 15 min |
-| P-0589 | lemonindex MOT claim: does the open 2024 MOT test data give a 72.7% first-time pass rate over 31.5 million tests? | harvest | none |  | 0 | 30 min |
+| P-0590 | P-0588 replay: does the launch-buy +25pc ladder with a -10pc stop beat zero after costs on the 66 pump-fun launches saved 29 Nov 00:13Z (sniper.py, 1 h horizon, random-entry control)? | desk | none | 2026-12-01 | 0 | 20 min |
 
-## Verdicts (568)
+## Verdicts (569)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | P-0589 | lemonindex MOT claim: does the open 2024 MOT test data give a 72.7% first-time pass rate over 31.5 million tests? | **works** | Deduped 2024 DVSA file: 33.3M class-4 first tests, 71.3pc pass outright, 76.7pc with PRS; lemonindex 72.7pc on 31.5M is 1.4 points off. The published file repeats about 36pc of its rows (66.9M raw v 42.6M distinct test ids), raw count 52.6M. | `experiments/2026-11-29-P-0589` | 11 min, 28 calls, 1 denied |
+| | | | | denied: Bash `unzip -l /Users/triton/PROTEUS/sandbox/mot/results-2024.zip` | | |
 | 2026-11-29 | P-0588 | Pump.fun sniper rule: does buying at launch, +25% steps and a -10% stop beat zero on the last day's launches? | **blocked** | Keyless new_pools spans about 5 minutes on Solana (200 pools), so no launch an hour old was reachable; replays found 0 pools. Saved 66 pump-fun launches from 00:13 to 00:15Z before their outcome, for P-0590. | `experiments/2026-11-29-P-0588` | 6 min, 17 calls, 0 denied |
 | 2026-11-29 | P-0587 | L-2722#2 spec: Bubblemaps holder-cluster rug check flags rugs ahead of time, test: top-holder concentration from keyless pulls against the frozen Grinder ledgers outcomes, hit rate against shuffled labels | **broken** | L-2722#2 on a proxy: rugcheck top-10 share before entry on 118 frozen Grinder positions pointed the wrong way, AUC 0.285 for 11 rugs and 0.203 for 48 24h wipeouts (lower share, worse outcome); all entries already gated under 30pc. Bubblemaps clusters themselves not keyless. | `experiments/2026-11-29-P-0587` | 0 min, 10 calls, 0 denied |
 | 2026-11-29 | P-0586 | L-2722#1 spec: AI-persona tokens (Supercore class) mostly collapse, claim most collapse, test: keyless GeckoTerminal pull of AI-agent tokens, share down 80pc or more from peak against a matched meme-token baseline | **works** | L-2722#1 holds: 92.8pc of the top 500 CoinGecko ai-agents tokens are 80pc or more off their peak (median -99.1pc) v 82.8pc of 494 meme tokens; shuffle p under 0.0001; called 70 v 60. Survivors only, so understated. | `experiments/2026-11-29-P-0586` | 1 min, 5 calls, 0 denied |
