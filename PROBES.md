@@ -7,9 +7,9 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 479 works, 14 broken, 53 blocked, 23 not worth it. Killed: 5.
+Verdicts so far: 479 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 
-## Queue (16 open)
+## Queue (15 open)
 
 | id | what | source | needs | after | attempts | est |
 |---|---|---|---|---|---|---|
@@ -21,7 +21,6 @@ Verdicts so far: 479 works, 14 broken, 53 blocked, 23 not worth it. Killed: 5.
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0427 | Munich November warm bias on Berlin days: city, airport and mean points against the EDDM METAR high for 1 to 30 Nov 2026, and would a November-only -0.5C have improved the exchange book's calls? | desk | none | 2026-12-01 | 0 | 20 min |
 | P-0435 | Munich favourite forward count: rerun experiments/2026-11-13-P-0434/fav.py on markets settled after 11 Nov only, same 0.40 cut, no other cut; does the favourite at 0.40 or more still win well above its mid (in sample 11 of 14 at 0.52), and what does backing it at the offer make on the new nights alone? | desk | none | 2026-12-08 | 0 | 15 min |
-| P-0458 | Widened ensemble band: rerun experiments/2026-11-17-P-0311/score_shifted.py with ICON-EPS and ECMWF 10-90 bands widened about p50 (scale chosen on days to 14 Nov) and scored only on days after 14 Nov, once 40 lead-1 band-days exist; number is out-of-sample capture v the 80 percent target and v the +1.0 shift's 59 percent | desk | none | 2026-11-28 | 0 | 20 min |
 | P-0460 | Munich low-cloud market at 40 days: rerun experiments/2026-11-17-P-0459/market.py from 1 Nov to the latest resolved day (about 40 events), with the 06Z price beside 09Z and a 10,000-shuffle permutation p on the low-cloud gap; number is the market gap and its p, set beside P-0459's -0.24 C on 16 days | desk | none | 2026-12-10 | 0 | 20 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
 | P-0486 | London City and Le Bourget on 30 days: re-run P-0484 cities.py and P-0485 icon.py for 1 to 30 Nov; is ICON still cold on low-cloud mornings at EGLC? | desk | none | 2026-12-01 | 0 | 20 min |
@@ -30,10 +29,11 @@ Verdicts so far: 479 works, 14 broken, 53 blocked, 23 not worth it. Killed: 5.
 | P-0582 | Yahoo 5-minute bar revisions, leg two (re-run of P-0574, blocked on the clock in Trials 27 Nov): run experiments/2026-11-26-P-0573/pull.py into a leg2 folder, diff bars by timestamp against leg1, changed share last five sessions v older than a week, and is the 5 Nov 17:15-18:30Z hole filled | desk | none | 2026-11-28 | 0 | 15 min |
 | P-0590 | P-0588 replay: does the launch-buy +25pc ladder with a -10pc stop beat zero after costs on the 66 pump-fun launches saved 29 Nov 00:13Z (sniper.py, 1 h horizon, random-entry control)? | desk | none | 2026-12-01 | 0 | 20 min |
 
-## Verdicts (569)
+## Verdicts (570)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | P-0458 | Widened ensemble band: rerun experiments/2026-11-17-P-0311/score_shifted.py with ICON-EPS and ECMWF 10-90 bands widened about p50 (scale chosen on days to 14 Nov) and scored only on days after 14 Nov, once 40 lead-1 band-days exist; number is out-of-sample capture v the 80 percent target and v the +1.0 shift's 59 percent | **blocked** | Precondition not met: 27 ICON-EPS and 26 ECMWF band-days scored, against the 40 the probe names, and about 14 after the 14 Nov cut-off. Not run early. | `experiments/2026-11-29-P-0458` | 0 min, 3 calls, 0 denied |
 | 2026-11-29 | P-0589 | lemonindex MOT claim: does the open 2024 MOT test data give a 72.7% first-time pass rate over 31.5 million tests? | **works** | Deduped 2024 DVSA file: 33.3M class-4 first tests, 71.3pc pass outright, 76.7pc with PRS; lemonindex 72.7pc on 31.5M is 1.4 points off. The published file repeats about 36pc of its rows (66.9M raw v 42.6M distinct test ids), raw count 52.6M. | `experiments/2026-11-29-P-0589` | 11 min, 28 calls, 1 denied |
 | | | | | denied: Bash `unzip -l /Users/triton/PROTEUS/sandbox/mot/results-2024.zip` | | |
 | 2026-11-29 | P-0588 | Pump.fun sniper rule: does buying at launch, +25% steps and a -10% stop beat zero on the last day's launches? | **blocked** | Keyless new_pools spans about 5 minutes on Solana (200 pools), so no launch an hour old was reachable; replays found 0 pools. Saved 66 pump-fun launches from 00:13 to 00:15Z before their outcome, for P-0590. | `experiments/2026-11-29-P-0588` | 6 min, 17 calls, 0 denied |
