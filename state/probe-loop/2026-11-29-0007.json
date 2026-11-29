@@ -17,6 +17,6 @@
   "P-0569",
   "P-0581"
  ],
- "stopped_at": null,
- "stop_reason": null
+ "stopped_at": "2026-11-29T00:32:18+0000",
+ "stop_reason": "seven probes done, 99 calls; stopping with 30 min left so step 7's board reports and close fit inside the 90-minute run"
 }
