@@ -9,7 +9,7 @@ interactive session).
 
 Verdicts so far: 477 works, 13 broken, 52 blocked, 23 not worth it. Killed: 5.
 
-## Queue (15 open)
+## Queue (19 open)
 
 | id | what | source | needs | after | attempts | est |
 |---|---|---|---|---|---|---|
@@ -28,6 +28,10 @@ Verdicts so far: 477 works, 13 broken, 52 blocked, 23 not worth it. Killed: 5.
 | P-0569 | Munich void watch: after 28 Nov read Smarkets state for the 26 and 27 Nov ladders (gaps at 1 and 1 to 4); count voided v settled against METAR high distance to a missing degree, and check whether outcomes.py drops voided markets | desk | none | 2026-11-28 | 0 | 20 min |
 | P-0581 | Mayhem age cut, leg two (re-run of P-0572, blocked on the clock in Trials 27 Nov): read the newest burn of each of the 22 mints in experiments/2026-11-26-P-0571/results-1246.json with P-0545 sweep.py newest_burn; which went at 13:04Z and which at 14:04Z on 27 Nov, and the age cut to the minute | desk | none | 2026-11-28 | 0 | 15 min |
 | P-0582 | Yahoo 5-minute bar revisions, leg two (re-run of P-0574, blocked on the clock in Trials 27 Nov): run experiments/2026-11-26-P-0573/pull.py into a leg2 folder, diff bars by timestamp against leg1, changed share last five sessions v older than a week, and is the 5 Nov 17:15-18:30Z hole filled | desk | none | 2026-11-28 | 0 | 15 min |
+| P-0586 | L-2722#1 spec: AI-persona tokens (Supercore class) mostly collapse, claim most collapse, test: keyless GeckoTerminal pull of AI-agent tokens, share down 80pc or more from peak against a matched meme-token baseline | board | none |  | 0 | 25 min |
+| P-0587 | L-2722#2 spec: Bubblemaps holder-cluster rug check flags rugs ahead of time, test: top-holder concentration from keyless pulls against the frozen Grinder ledgers outcomes, hit rate against shuffled labels | board | none |  | 0 | 25 min |
+| P-0588 | Pump.fun sniper rule: does buying at launch, +25% steps and a -10% stop beat zero on the last day's launches? | harvest | none |  | 0 | 25 min |
+| P-0589 | lemonindex MOT claim: does the open 2024 MOT test data give a 72.7% first-time pass rate over 31.5 million tests? | harvest | none |  | 0 | 30 min |
 
 ## Verdicts (565)
 

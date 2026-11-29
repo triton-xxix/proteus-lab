@@ -6,12 +6,22 @@ source says), whether it is **testable** keyless tonight, and since 29 Sep a **b
 what tools it takes; testable ones are queued in `PROBES.md` with source `harvest` (or `vault` for Luke's links).
 A vault verdict on a vendor does not stop the mechanism being recorded; the lens column says which is on record.
 
-784 judged over 55 harvest days, 516 kept, 154 testable, 148 queued as probes, 142 with a probe verdict.
+798 judged over 56 harvest days, 526 kept, 156 testable, 150 queued as probes, 142 with a probe verdict.
 
 ## Kept
 
 | id | date | source | what | lens | interest | testable | probe |
 |---|---|---|---|---|---|---|---|
+| H-0797 | 2026-11-29 | github | [Moh4696/inkworks-skill: Inkworks: an agent skill for interactive 3D how-it-works pages dra](https://github.com/Moh4696/inkworks-skill) | mechanism | tech | no: Installs by npx skills or a curl script and needs Node 22; t |  |
+| H-0795 | 2026-11-29 | vault | [lead magnet delivered as a daily email sequence, not a PDF](https://www.youtube.com/watch?v=nv1s7QrpUwQ) | mechanism | tools-for-strangers | no: Needs a real opt-in list and sending domain to measure opens |  |
+| H-0794 | 2026-11-29 | youtube | [MOT Pass Rates by Car: Best and Worst](https://www.youtube.com/watch?v=FWkkZxh3OLU) | mechanism | open-data | yes | P-0589 |
+| H-0792 | 2026-11-29 | github | [sol1560/Captae: Local media downloader and library for macOS, Windows and Linux, with a br](https://github.com/sol1560/Captae) | mechanism | tools-for-strangers | no: A Rust and Tauri app distributed as a prebuilt installer; it |  |
+| H-0791 | 2026-11-29 | hn | [Show HN: bouncemarket – a live prediction market game for a bouncing ball](https://bouncemarket.minhanhday.com/) | mechanism | forecasting | no: The stream endpoint and pricing rules are undocumented and w |  |
+| H-0790 | 2026-11-29 | vault | [qualifying application form](https://ai-vault-ochre.vercel.app/) | mechanism | tools-for-strangers | no: Needs a live funnel, a community and real prospects; there i |  |
+| H-0789 | 2026-11-29 | youtube | [PumpFun Sniper Bot Explained! / How to Use Solana AI Trading Bot Tutorial!](https://www.youtube.com/watch?v=1lxaIQfLurI) (intel) | mechanism | desk:grinder | yes | P-0588 |
+| H-0788 | 2026-11-29 | arxiv | [Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation](https://arxiv.org/abs/2611.34584) | mechanism | tech | no: Needs a GPU cluster serving a large model; there is nothing  |  |
+| H-0787 | 2026-11-29 | github | [DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that ](https://github.com/DeadInternetStudios/100x-engineer-skill) | mechanism | tools-for-strangers | no: It installs through npx or git clone and needs a Node toolch |  |
+| H-0785 | 2026-11-29 | vault | [Agent402 free tier](https://docs.google.com/document/d/1Oeeo6f3j8Rql5CMfcdV9mH4VWaR33dVQagUSY76Wx6c/edit) | mechanism | tools-for-strangers | no: Needs a source review and an install of an MCP package or bi |  |
 | H-0784 | 2026-11-26 | vault | [voice notes to long-form posts with a follow-up question pass](https://www.youtube.com/watch?v=hk9wTQAWhFY) | mechanism | tools-for-strangers | no: The question pass needs a model and there is no local LLM on |  |
 | H-0780 | 2026-11-26 | github | [nexu-io/opengame: The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral](https://github.com/nexu-io/opengame) | mechanism | tools-for-strangers | no: It needs a git clone with LFS, an npm install on Node 22 and |  |
 | H-0778 | 2026-11-26 | vault | [Zernio, one API posting to all social channels](https://www.instagram.com/reel/DgGhbe7jQE8/) | mechanism | tools-for-strangers | no: Every use needs an account with the service and connected so |  |
@@ -530,6 +540,127 @@ A vault verdict on a vendor does not stop the mechanism being recorded; the lens
 | H-0001 | 2026-09-26 | hn | [Show HN: Make cursed fonts like Times New Bastard](https://bastardica.mitpit.com) | mechanism | tools-for-strangers | no: It is judged by visual appearance in a browser, not by a hea |  |
 
 ## Entries
+
+### H-0797 Moh4696/inkworks-skill: Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.
+2026-11-29, github, https://github.com/Moh4696/inkworks-skill
+
+- **Mechanism:** An agent skill ships a no-build page kit with three.js vendored. Each machine is one file with its geometry and closed-form kinematics as functions of a single driver angle, so stepping, scrubbing and slow motion are exact. The kit draws toon parts with ink outlines and puts a sheet or figure layout round them. A smoke script clicks every control at three sizes and a recorder makes frame-exact clips.
+- **Claim:** Asks an agent for a 3D how-it-works page and gets an interactive engineering-drawing animation with scrub, step and phase controls.
+- **Testable:** no. Installs by npx skills or a curl script and needs Node 22; the smoke and record tools use a browser. Needs: Node 22 and a browser.
+- **Idea on its own:** sound. Deriving every part from a single angle makes the animation deterministic and easy to scrub, and a smoke test guards it.
+- **How it would be done:** Install the skill, ask for one machine such as a gearbox, and check the page with the bundled smoke script. Use the recorder to turn it into a clip. Pair the clip with ElevenLabs voice and HyperFrames captions for a showable explainer. A person would check the physics is right before anything is published.
+- **Stack already covers:** Claude Code with skills and sub-agents, HyperFrames (video compose, captions, render), ElevenLabs (voice)
+- **To fetch:** inkworks-skill https://github.com/Moh4696/inkworks-skill (The skill and its kit, smoke and record tools.); three.js https://github.com/mrdoob/three.js (The renderer the kit builds on, already vendored in the repo.)
+- **Missing:** Nobody has checked whether the generated mechanics are physically correct.
+- **Field Notes line:** Every motion in this 3D explainer skill comes from one driver angle, so scrub, step and slow motion stay exact; it renders engines and pumps as ink drawings.
+
+### H-0795 lead magnet delivered as a daily email sequence, not a PDF
+2026-11-29, vault, https://www.youtube.com/watch?v=nv1s7QrpUwQ
+
+- **Mechanism:** After sign-up the subscriber gets a welcome email and then one short email a day, each about 60 to 90 seconds to read. A sales pitch appears from about day five, and the sequence stops unless they buy. Delivering the lead magnet in pieces keeps the sender in the inbox daily instead of handing over a file that is read once.
+- **Claim:** A daily short email beats a PDF as a lead magnet; the evidence is the presenter's say-so.
+- **Testable:** no. Needs a real opt-in list and sending domain to measure opens or sales. Needs: an opt-in list and a sending domain.
+- **Idea on its own:** needs-a-run. Plausible and cheap, but the only evidence is the presenter's claim, so a split test against a PDF is needed.
+- **How it would be done:** Write seven short emails from the existing PDF content, one idea each, with a soft offer in day five and six. Load them into an email tool with a trigger on sign-up and a stop on purchase. Split new sign-ups between this and the PDF and compare reply and purchase rates. A person would write or approve the copy.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **Missing:** An own-opt-in list large enough to compare two versions.
+- **Field Notes line:** Replace the PDF lead magnet with a welcome email and one 60 second email a day, selling from about day five.
+
+### H-0794 MOT Pass Rates by Car: Best and Worst
+2026-11-29, youtube, https://www.youtube.com/watch?v=FWkkZxh3OLU
+
+- **Mechanism:** The figures come from the UK government's open MOT test results, which list each test with a result, first-use date and vehicle make and model. The tool groups tests by model, compares each model's pass rate with other cars of the same age, and ranks the gap in points. The overall rate is a count of first-time passes over all tests.
+- **Claim:** 31.5 million 2024 tests, 72.7% first-time pass, Mazda MX-5 10.4 points better than its age, Citroen DS3 15.5 points worse.
+- **Testable:** yes. Does the public 2024 MOT data give an overall first-time pass rate within 0.5 points of 72.7%? Queued as P-0589.
+- **Idea on its own:** sound. Comparing each model's pass rate against its age cohort is a standard and fair adjustment on public data.
+- **How it would be done:** Download the DVSA open MOT test results for 2024 from data.gov.uk, count tests and first-time passes, and compare with the quoted totals. Then group by model and age to see if the MX-5 and DS3 gaps reproduce. Excluding retests matters for the headline. A person would decide the minimum test count that makes a model's gap worth quoting.
+- **Stack already covers:** football-data and a Dixon-Coles paper desk (the Pitch)
+- **To fetch:** DVSA MOT test results open data https://www.data.gov.uk/dataset/e3939ef8-30c7-4ca8-9c7c-ad9475fc9b3b/anonymised-mot-tests-and-results (The public dataset the figures come from.)
+- **Field Notes line:** A channel ranks UK cars by MOT pass rate against their age; the open government data lets us check the 72.7% headline ourselves.
+
+### H-0792 sol1560/Captae: Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP ser
+2026-11-29, github, https://github.com/sol1560/Captae
+
+- **Mechanism:** A Tauri app wraps yt-dlp for the download step, faster-whisper for local transcripts and ffmpeg for edits, then indexes titles, tags and subtitles into a searchable library. An MCP server exposes download, convert, clip and search as tools, each call logged and individually switchable. It can also record a page's requests and replay them offline.
+- **Claim:** Local media downloader and library with a browser extension and an MCP server for AI assistants.
+- **Testable:** no. A Rust and Tauri app distributed as a prebuilt installer; it cannot be run unattended and a pip slice would not test it. Needs: a desktop install.
+- **Idea on its own:** sound. A logged, switchable MCP over proven open tools is a tidy way to give an agent media powers.
+- **How it would be done:** Our stack already has most of the parts: yt-dlp, local transcription and ffmpeg. The new piece is the MCP wrapper with an audit log and per-tool off switches. A small version could be written as a Python MCP server over those three tools. Someone would decide what is allowed to be downloaded, since the README leaves that to the user.
+- **Stack already covers:** A keyless YouTube search, oEmbed and transcript pipeline, local transcription
+- **To fetch:** yt-dlp https://github.com/yt-dlp/yt-dlp (The download engine the whole app rests on.); faster-whisper https://github.com/SYSTRAN/faster-whisper (Local speech to text used for the transcripts.)
+- **Missing:** A small MCP wrapper with an audit log, if we want one.
+- **Field Notes line:** Captae wraps yt-dlp, local whisper and ffmpeg behind an MCP server with a per-call log and per-tool switches.
+
+### H-0791 Show HN: bouncemarket – a live prediction market game for a bouncing ball
+2026-11-29, hn, https://bouncemarket.minhanhday.com/
+
+- **Mechanism:** The ball drop is simulated on the server from a starting position and streamed to clients as server-sent events with a small buffer. Each drop is deterministic from its start, so any round can be replayed exactly. Small start changes flip the outcome, and simple rule-based bots keep the market moving until more than five humans join.
+- **Claim:** A live prediction market on where a bouncing ball lands, with deterministic, replayable rounds.
+- **Testable:** no. The stream endpoint and pricing rules are undocumented and would need page inspection, with no clear question to answer.
+- **Idea on its own:** sound. Seeded deterministic simulation with streamed outcomes is a clean way to build a replayable toy market.
+- **How it would be done:** Write a physics function from a seed, run it on the server, push positions over server-sent events, and settle contracts from the final landing zone. Add rule-based bots to keep prices moving when few humans are present. Log seeds so rounds can be analysed later. A designer would be needed for the tutorial rounds commenters asked for.
+- **Missing:** Nothing to buy; it is a small build.
+- **Field Notes line:** A bouncing-ball prediction market simulates every drop server-side and streams it live, with seeded rounds that can be replayed exactly.
+
+### H-0790 qualifying application form
+2026-11-29, vault, https://ai-vault-ochre.vercel.app/. Vault verdict on the vendor exists (vault: tools and repos); mechanism recorded, vendor not re-judged.
+
+- **Mechanism:** A reel offers a free item in return for a keyword DM. That DM leads to a cheap Skool community, and members who want more fill in a qualifying application asking for revenue, budget tier and start date before any call. Only applicants who fit get offered done-for-you builds. The form is a filter that spends the seller's calls only on people who can pay.
+- **Claim:** A keyword DM, cheap community and qualifying form ladder leading to done-for-you builds; the reel's results are unverified.
+- **Testable:** no. Needs a live funnel, a community and real prospects; there is no keyless slice. Needs: an audience and a form tool.
+- **Idea on its own:** sound. Asking budget and timing before a call is an ordinary qualification filter that saves sales time.
+- **How it would be done:** Build the form with three required questions (monthly revenue, budget tier, start date) and a rule that scores answers into book, nurture or decline. Route the first group to a calendar link and the rest into an email sequence. Compare the questions with our own outbound intake. A salesperson would run the calls and judge whether the score matches who actually buys.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **Missing:** A real audience to send through the form.
+- **Field Notes line:** The reel is bait, but the ladder is reusable: keyword DM, cheap community, then a form asking revenue, budget and start date before any call.
+
+### H-0789 PumpFun Sniper Bot Explained! / How to Use Solana AI Trading Bot Tutorial!
+2026-11-29, youtube, https://www.youtube.com/watch?v=1lxaIQfLurI
+
+- **Mechanism:** The bot listens for new token creation events from the pump.fun program on Solana and buys at once. It then sells in steps at +25% and +50% and exits at -10% as a stop-loss. The 0.01 second detection and 0.05 second execution figures are quoted with no measurement shown. The 'open source, you keep control' pitch is the usual cover for tools that ask users to paste a private key or send funds to a hot wallet.
+- **Claim:** Detection in 0.01 s, execution in 0.05 s, 10,000 daily users, automatic profit-taking at +25% steps with a -10% stop.
+- **Testable:** yes. Across tokens that launched in the last 24 hours, what share reach +25% from the first priced candle before falling -10%, and does the rule's mean return beat zero? Queued as P-0588.
+- **Idea on its own:** unsound. Buying every launch with a fixed ladder faces rug pulls, fees and slippage, and the promo shows no results, only a few hand-picked wins.
+- **How it would be done:** The mechanism is a listener on the launch program feed plus a rule engine. The slice is a paper replay: pull recent pump.fun launches and their first candles from GeckoTerminal, apply the exit rule, and count outcomes after a fee and slippage assumption. Platforms and wallets detect this pattern as many buys landing in the same slot as creation. A person would only be needed if the idea turned out positive and needed real execution.
+- **Stack already covers:** GeckoTerminal, DexScreener and rugcheck readers and a Solana paper desk (the Grinder)
+- **Missing:** Any published log of the bot's real trades.
+- **Field Notes line:** A pump.fun sniper promo quotes 0.01 second detection and a +25% ladder with a -10% stop; no results shown, so we replay the rule on fresh launches.
+
+### H-0788 Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation
+2026-11-29, arxiv, https://arxiv.org/abs/2611.34584
+
+- **Mechanism:** Multi-turn agent sessions are treated as a resource-allocation problem. Each GPU endpoint gets shadow prices for compute and memory, and the controller (PARK) updates them online by projected subgradient steps. It decides routing and admission with a one-turn migration lookahead. On each replica a retention index ranks cached prefixes by expected reuse value per byte-epoch instead of last-used time.
+- **Claim:** On 16 H200 GPUs, PARK raised output throughput 24.2% over the best baseline on SWE trajectories and 40.0% on Terminal-Bench; the retention index alone cut prefix token loss from 13.26% to 2.17%.
+- **Testable:** no. Needs a GPU cluster serving a large model; there is nothing keyless to run. Needs: a multi-GPU inference cluster.
+- **Idea on its own:** sound. Evicting by expected reuse value instead of recency is a well-founded fix when agent turns are separated by long tool delays.
+- **How it would be done:** Only worth building for someone who runs their own inference fleet. A reader would reproduce the retention index in a simulator: replay agent trace timings, give each cached prefix an expected reuse value, and compare against LRU. The paper's real results need the serving engine plus 16 or more GPUs.
+- **Missing:** A GPU cluster and the authors' traces.
+- **Field Notes line:** Ranking cached prompt prefixes by expected reuse per byte rather than recency cut prefix loss from 13% to 2% for coding agents on a GPU cluster.
+
+### H-0787 DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally ve
+2026-11-29, github, https://github.com/DeadInternetStudios/100x-engineer-skill
+
+- **Mechanism:** The prompt answers six questions per code block (state, transitions, preconditions, postconditions, invariants, liveness). The skill then builds a small model that calls the real functions, and a model checker walks every reachable state and prints the shortest failing trace. A ledger file in the repo stores a hash of the covered code, so a change marks the row stale, and each property must fail once on a planted bug before it counts. A second model reviews the result.
+- **Claim:** Turns prompts into formally verified production code; the author claims over 1,000 PRs a month with a rollback rate below 2%.
+- **Testable:** no. It installs through npx or git clone and needs a Node toolchain, which unattended runs do not do; the author's numbers are self-reported. Needs: Node 22 and a repo to run it on.
+- **Idea on its own:** needs-a-run. Per-block state models with a mutation check on each property is a real technique; the 100x claims are untested.
+- **How it would be done:** Install the skill in a scratch repo and give it one small job, such as a rate limiter. Read the six answers it writes and the model it generates. Plant a bug in the real function and see whether the checker prints a trace. Compare the ledger behaviour after editing the covered code. A reviewer would judge whether the properties it picked were the ones that matter.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** 100x-engineer-skill https://github.com/DeadInternetStudios/100x-engineer-skill (The skill itself, to read the ledger and checker design.)
+- **Missing:** Independent evidence that the verification catches real bugs rather than ones the model wrote itself.
+- **Field Notes line:** A Claude Code skill checks each small code block against six written properties and keeps a hashed ledger, so stale proofs show up when code changes.
+
+### H-0785 Agent402 free tier
+2026-11-29, vault, https://docs.google.com/document/d/1Oeeo6f3j8Rql5CMfcdV9mH4VWaR33dVQagUSY76Wx6c/edit. Vault verdict on the vendor exists (vault verdict: Agent402); mechanism recorded, vendor not re-judged.
+
+- **Mechanism:** One MCP server fronts several hundred small tools. A free tier runs CPU-only tools locally or on the vendor's host, and paid web and data tools are billed per call. The agent sees a single tool catalogue and the server routes each call to the right backend.
+- **Claim:** 200+ free CPU tools and 500+ pay-per-call tools behind a single MCP.
+- **Testable:** no. Needs a source review and an install of an MCP package or binary, and the paid tools need an account and spend. Needs: an install, and an account for the paid tools.
+- **Idea on its own:** needs-a-run. Bundling tools behind one MCP is a sound shape, but what each call sends off the machine decides whether it is safe.
+- **How it would be done:** Read the repo source first and list every outbound network call in the free-tier tools. Then run it in a throwaway folder with network access logged and call five tools with dummy data. Compare the catalogue with what the stack already does (yt-dlp, ffmpeg, local transcription) to see what is genuinely new. A person would only be needed to decide whether to pay for any of the web or data tools.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **Missing:** Nobody has audited the server source or logged its outbound calls.
+- **Field Notes line:** One MCP server bundles hundreds of small tools, free CPU ones plus pay-per-call web ones; worth reading the source before trusting the free half.
 
 ### H-0784 voice notes to long-form posts with a follow-up question pass
 2026-11-26, vault, https://www.youtube.com/watch?v=hk9wTQAWhFY
@@ -6648,6 +6779,9 @@ is what its side decided about the vendor or Luke's time; the idea column is thi
 
 | id | date | theme | vault said | idea | testable | probe |
 |---|---|---|---|---|---|---|
+| H-0795 | 2026-11-29 | lead magnet delivered as a daily email sequence, not a PDF | open | needs-a-run | no |  |
+| H-0790 | 2026-11-29 | qualifying application form | open | sound | no |  |
+| H-0785 | 2026-11-29 | Agent402 free tier | open | needs-a-run | no |  |
 | H-0784 | 2026-11-26 | voice notes to long-form posts with a follow-up question pass | open | sound | no |  |
 | H-0778 | 2026-11-26 | Zernio, one API posting to all social channels | open | sound | no |  |
 | H-0772 | 2026-11-26 | free-website post in a town Facebook group, 19 rejected commenters get a discount | open | needs-a-run | no |  |
@@ -6818,6 +6952,9 @@ for a ran-it night: install it in `sandbox/`, run it, write the verdict.
 
 | id | date | tool | why | from | status |
 |---|---|---|---|---|---|
+| T-0454 | 2026-11-29 | [three.js](https://github.com/mrdoob/three.js) | The renderer the kit builds on, already vendored in the repo. | H-0797 (Moh4696/inkworks-skill: Inkworks: an agent skill f) | shelf |
+| T-0453 | 2026-11-29 | [inkworks-skill](https://github.com/Moh4696/inkworks-skill) | The skill and its kit, smoke and record tools. | H-0797 (Moh4696/inkworks-skill: Inkworks: an agent skill f) | shelf |
+| T-0452 | 2026-11-29 | [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | The skill itself, to read the ledger and checker design. | H-0787 (DeadInternetStudios/100x-engineer-skill: 100x is a) | shelf |
 | T-0451 | 2026-11-26 | [opengame](https://github.com/nexu-io/opengame) | The repo itself, to read how its headless playtest check is wired. | H-0780 (nexu-io/opengame: The Super Game Agent — the Unity) | shelf |
 | T-0450 | 2026-11-26 | Zernio | The service named in the reel; no URL was given in the source. | H-0778 (Zernio, one API posting to all social channels) | shelf |
 | T-0449 | 2026-11-26 | [docuclean-ledger-mcp](https://github.com/2848823170/docuclean-ledger-mcp) | Reference implementation of the layered matching to read before writing a Python version. | H-0777 (2848823170/docuclean-ledger-mcp (new in awesome-mc) | shelf |
@@ -7274,6 +7411,10 @@ for a ran-it night: install it in `sandbox/`, run it, write the verdict.
 
 | id | date | source | what | why |
 |---|---|---|---|---|
+| H-0798 | 2026-11-29 | youtube | [Lichess Or ChessCom?](https://www.youtube.com/watch?v=q8zfyY31I5k) | A short opinion clip about two sites with no mechanism. |
+| H-0796 | 2026-11-29 | hn | [Show HN: I wrote an entire Vim manual over 4 years](http://themouseless.dev/vim/) | A book launch with no mechanism to record. |
+| H-0793 | 2026-11-29 | arxiv | [Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments](https://arxiv.org/abs/2611.34254) | A chemistry agent benchmark with no mechanism useful to us beyond generic sandboxed grading. |
+| H-0786 | 2026-11-29 | hn | [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) | The body is only angry comments; no method or numbers from the study are visible. |
 | H-0783 | 2026-11-26 | awesome | [acedatacloud/fishmcp (new in awesome-mcp-servers)](https://github.com/acedatacloud/fishmcp) | A thin MCP wrapper over a paid text-to-speech API that needs an account; ElevenLabs already covers voice here. |
 | H-0782 | 2026-11-26 | youtube | [Don’t Buy a $10,000 Mac Studio for Local AI. Do the Math First.](https://www.youtube.com/watch?v=jd7sX61N3Rg) | Short opinion piece on buying hardware; the claims are cited headlines with no mechanism. |
 | H-0781 | 2026-11-26 | arxiv | [ADClaw: A Programmable Visual Agent for Industrial Anomaly Detection and Underst](https://arxiv.org/abs/2611.34591) | Industrial vision agent; same code-writing-agent pattern as the harness paper kept above, and no use here. |
