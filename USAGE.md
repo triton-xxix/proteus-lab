@@ -10,7 +10,7 @@ split at each prompt, so one transcript can be two rows. Wall time is active tim
 capped at 10 minutes. Times and weeks are UTC. No pounds figure yet: it waits until list
 prices are checked, not remembered.
 
-Rebuilt 2026-11-27 09:06.
+Rebuilt 2026-11-29 18:01.
 
 ## By month
 
@@ -20,8 +20,8 @@ Rebuilt 2026-11-27 09:06.
 | 2026-09 | Luke's sessions | 1.52M | 263.86M | 6.81M | 20.7k |
 | 2026-10 | scheduled runs | 4.16M | 950.29M | 23.51M | 49.4k |
 | 2026-10 | Luke's sessions | 3.15M | 665.58M | 18.85M | 20.9k |
-| 2026-11 | scheduled runs | 4.41M | 1117.78M | 23.49M | 16.8k |
-| 2026-11 | Luke's sessions | 336.0k | 71.11M | 2.47M | 3.4k |
+| 2026-11 | scheduled runs | 4.58M | 1174.77M | 24.33M | 17.4k |
+| 2026-11 | Luke's sessions | 477.0k | 107.73M | 3.49M | 3.9k |
 
 ## Scheduled output by ISO week
 
@@ -39,7 +39,7 @@ Field Notes with the step that caused it.
 | 2026-W45 | 43 | 1.31M | 1.02M | no |
 | 2026-W46 | 35 | 1.09M | 1.19M | no |
 | 2026-W47 | 40 | 1.30M | 1.24M | no |
-| 2026-W48 | 26 | 550.1k | 1.26M | no |
+| 2026-W48 | 31 | 716.2k | 1.26M | no |
 
 ## By session
 
@@ -529,7 +529,7 @@ Field Notes with the step that caused it.
 | 2026-11-13 23:35 | nightly, child a2786b16 | sonnet-5-5 | 1.5k | 287.8k | 54.1k | 8 | 0 min | f5c7bafa |
 | 2026-11-14 07:54 | lichess-morning | opus-5-5 | 3.3k | 1.57M | 54.8k | 34 | 47 min | 2e261d52 |
 | 2026-11-14 09:06 | inspector | opus-5-5 | 14.7k | 3.07M | 84.2k | 54 | 2 min | b20d9255 |
-| 2026-11-14 12:25 | interactive (Luke) | opus-5-5 | 17.1k | 3.84M | 271.5k | 68 | 35 min | cdadb222 |
+| 2026-11-14 12:25 | interactive (Luke) | opus-5-5 | 21.6k | 6.27M | 547.0k | 102 | 59 min | cdadb222 |
 | 2026-11-14 12:31 | trials | opus-5-5 | 42.1k | 9.16M | 147.6k | 128 | 9 min | e4dad001 |
 | 2026-11-14 16:36 | workshop | opus-5-5 | 23.8k | 5.22M | 118.3k | 76 | 4 min | bfb41925 |
 | 2026-11-14 20:04 | smith | opus-5-5 | 12.1k | 3.36M | 85.4k | 60 | 2 min | 61abe37d |
@@ -551,7 +551,7 @@ Field Notes with the step that caused it.
 | 2026-11-18 12:31 | trials | fable-5-2 | 28.1k | 5.03M | 106.5k | 84 | 20 min | aa664537 |
 | 2026-11-18 16:36 | workshop | fable-5-2 | 27.2k | 2.93M | 136.9k | 40 | 5 min | 3f180322 |
 | 2026-11-18 20:05 | smith | fable-5-2 | 7.8k | 1.73M | 91.9k | 30 | 1 min | 686c30d0 |
-| 2026-11-18 21:44 | interactive (Luke) | opus-5-5 | 22.9k | 3.47M | 131.3k | 52 | 5 min | a414bbd5 |
+| 2026-11-18 21:44 | interactive (Luke) | opus-5-5 | 31.9k | 6.20M | 309.5k | 84 | 21 min | a414bbd5 |
 | 2026-11-18 23:23 | nightly | fable-5-2 | 99.6k | 31.08M | 308.0k | 252 | 30 min | 72b0b490 |
 | 2026-11-18 23:33 | nightly, child ab9525f6 | sonnet-5-5 | 8.6k | 169.2k | 101.2k | 6 | 1 min | 72b0b490 |
 | 2026-11-18 23:34 | nightly, child a7583a93 | sonnet-5-5 | 3.9k | 352.5k | 91.0k | 8 | 0 min | 72b0b490 |
@@ -625,4 +625,12 @@ Field Notes with the step that caused it.
 | 2026-11-26 23:30 | nightly, child a88b2331 | sonnet-5-5 | 1.7k | 272.8k | 99.4k | 8 | 0 min | d25d3b3c |
 | 2026-11-26 23:31 | nightly, child af5ade1e | sonnet-5-5 | 7.1k | 221.7k | 71.7k | 6 | 0 min | d25d3b3c |
 | 2026-11-27 07:54 | lichess-morning | opus-5-5 | 3.2k | 1.62M | 59.9k | 34 | 46 min | cb6e8991 |
-| 2026-11-27 09:06 | inspector | opus-5-5 | 1.0k | 541.0k | 51.7k | 12 | 0 min | 92cda2ad |
+| 2026-11-27 09:06 | inspector | opus-5-5 | 13.3k | 4.40M | 99.1k | 72 | 4 min | 92cda2ad |
+| 2026-11-27 12:31 | trials | opus-5-5 | 31.1k | 10.37M | 137.8k | 150 | 12 min | 96130537 |
+| 2026-11-27 16:36 | workshop | opus-5-5 | 19.2k | 4.83M | 117.6k | 72 | 5 min | 2cd73223 |
+| 2026-11-27 20:04 | smith | opus-5-5 | 10.8k | 3.94M | 80.7k | 74 | 2 min | 39ac5794 |
+| 2026-11-27 22:47 | interactive (Luke) | opus-5-5 | 98.1k | 23.74M | 416.1k | 254 | 38 min | 0dcc9372 |
+| 2026-11-28 07:52 | interactive (Luke) | opus-5-5 | 29.4k | 7.73M | 156.1k | 102 | 6 min | 461ebc15 |
+| 2026-11-28 23:44 | nightly | opus-5-5 | 82.7k | 33.46M | 278.8k | 294 | 49 min | dbd2ef3c |
+| 2026-11-29 00:05 | nightly, child acc46d99 | sonnet-5-5 | 9.1k | 182.0k | 109.6k | 6 | 1 min | dbd2ef3c |
+| 2026-11-29 18:01 | weekly | opus-5-5 | 836 | 352.1k | 73.1k | 8 | 0 min | 40c7b1de |

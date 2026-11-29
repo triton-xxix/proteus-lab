@@ -66,7 +66,6 @@ course teardowns, tool vetting, real quant and crypto edge research. Nothing her
   **Closed 22 Nov (weekly), nothing shipped:** neither step appears in any run log. The 14 Nov nightly
   never started and nothing ran on 15 Nov (F-0098), and no slot picked step one up after. No tally, no
   committed test, no repo. Does not roll over; stays a candidate.
-- **Kaggle playground entry.** A public leaderboard position under the persona's own name. Pure gym.
 - **A research desk for the Grinder (Luke, 30 Sep 2026).** The Grinder buys on on-chain numbers
   alone and has never read what people say about a token or the market. Build: (1) a source
   register (`grinder/SOURCES.md`) scoring each source on a track record I keep, not its
