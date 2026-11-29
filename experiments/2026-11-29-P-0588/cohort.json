@@ -1,0 +1,335 @@
+{
+ "saved_utc": "2026-11-29T00:15:35Z",
+ "pools": [
+  {
+   "pool": "EEe6goy4oRiSF14v4fJKqBpXqkUhTuEEdLmj5L6p5b7r",
+   "name": "Fornite / SOL",
+   "created": "2026-11-29T00:15:02Z"
+  },
+  {
+   "pool": "DQPpgKbyj7ZRE7C5BAXxSKBfEyo199NrdZsUmfYWh7hE",
+   "name": "PTB / SOL",
+   "created": "2026-11-29T00:15:01Z"
+  },
+  {
+   "pool": "2bZkF1zY6TgNXSd6NkGTKq21Ugjz5YoNWqxSFWuKv1jB",
+   "name": "DICE / SOL",
+   "created": "2026-11-29T00:14:58Z"
+  },
+  {
+   "pool": "GtAfPMuvHPQCAE4VcWCiLKFDrdYAq3697X9JKE8rmKJm",
+   "name": "V-BUCKS 2 / SOL",
+   "created": "2026-11-29T00:14:58Z"
+  },
+  {
+   "pool": "B3P1ddanBBcADvsJkjkRtJTtnxJK4MiuuNqDvCC9dKRy",
+   "name": "PANANA / SOL",
+   "created": "2026-11-29T00:14:52Z"
+  },
+  {
+   "pool": "7M1tJAiSGsXjzyKgCHdWmDbTZQjckkogDpAsmkpHZbVt",
+   "name": "SCRVAN / SOL",
+   "created": "2026-11-29T00:14:51Z"
+  },
+  {
+   "pool": "9iaZmCaibvMKPJw12wB2o7CfNbSsvwQdLmVv8R71Gp8a",
+   "name": "Gemini / SOL",
+   "created": "2026-11-29T00:14:49Z"
+  },
+  {
+   "pool": "J78nPyWat5jgGxvxopQYA9KkD9ajzs4J6muLWbJGQA5M",
+   "name": "kittylick / SOL",
+   "created": "2026-11-29T00:14:49Z"
+  },
+  {
+   "pool": "ZirDUVyDP8hTphDuxQ5wCK6V46PKfG3qVYgjd1DZbxr",
+   "name": "TESTER / SOL",
+   "created": "2026-11-29T00:14:48Z"
+  },
+  {
+   "pool": "7597x288RJSiSmr3jV9PvmrMnNPHySLY84CCFpzgrQ9P",
+   "name": "BADCAT / SOL",
+   "created": "2026-11-29T00:14:48Z"
+  },
+  {
+   "pool": "7kuARYWpN5YUyXSUDvpzdcuJ2obZUiFE9hiRcMRNmiXb",
+   "name": "USD / SOL",
+   "created": "2026-11-29T00:14:48Z"
+  },
+  {
+   "pool": "BdkBbvhRk8ZKxSp9v7PoPnn8CvynPas4Yddkwph4EYPM",
+   "name": "PTB / SOL",
+   "created": "2026-11-29T00:14:46Z"
+  },
+  {
+   "pool": "72z4QZDDKYzcj7nJtERZK6W7gU4fRzuTUyi9NaBa65pV",
+   "name": "may hm / SOL",
+   "created": "2026-11-29T00:14:46Z"
+  },
+  {
+   "pool": "Av8aHVi4ay7j9xog8KSSueshuTZYNPpr49KHFm8zVRWh",
+   "name": "0x / WETH",
+   "created": "2026-11-29T00:14:44Z"
+  },
+  {
+   "pool": "3bo9oogiYFJPAbwHjwJxxPoMgWgWVJPaTXdntZPVi1b8",
+   "name": "TINU / SOL",
+   "created": "2026-11-29T00:14:37Z"
+  },
+  {
+   "pool": "6f2A5i8pvTttruVrb8GcPkQqM54gUoF9qTdDXf2uvqEb",
+   "name": "PTB / SOL",
+   "created": "2026-11-29T00:14:37Z"
+  },
+  {
+   "pool": "HqXTM4gFhdVh2eMzj6BP2dG8oja32bs2DwjBkpHN5JP",
+   "name": "MONYTKLSS / SOL",
+   "created": "2026-11-29T00:14:35Z"
+  },
+  {
+   "pool": "BoMPuqoP26V6c7AFcR3v6Z5B7BqS4renTDavngnAtnbV",
+   "name": "SAVPIR / SOL",
+   "created": "2026-11-29T00:14:35Z"
+  },
+  {
+   "pool": "D9Xi6ooq3c62TMH4YHYLpyYDH6orL3CDpWZaRaKjC9PT",
+   "name": "Bully / SOL",
+   "created": "2026-11-29T00:14:35Z"
+  },
+  {
+   "pool": "4taw59PvqzeVTTyJtJBE7ro3DaZRs1MbDLhsmTbaTzPm",
+   "name": "GORA / SOL",
+   "created": "2026-11-29T00:14:33Z"
+  },
+  {
+   "pool": "4arqkcaN6nZBehEyViNfzqVJ1Em9fqNMY1T6rnZbNVDJ",
+   "name": "FN2 / SOL",
+   "created": "2026-11-29T00:14:32Z"
+  },
+  {
+   "pool": "4Hb8gxiZUT2mb72yNKT5Vi5i94cc9YiUURGARLrhVSyJ",
+   "name": "FN2 / SOL",
+   "created": "2026-11-29T00:14:27Z"
+  },
+  {
+   "pool": "CKjkfm1wi6rQprJCgoF947trUoa7TpvucxCjxxNUnG8r",
+   "name": "WEIRDCAT / SOL",
+   "created": "2026-11-29T00:14:26Z"
+  },
+  {
+   "pool": "5QiAqv7vyh3KiReHyGSbESiVYQ2qpwNwzzexYckV25AS",
+   "name": "PTB / SOL",
+   "created": "2026-11-29T00:14:24Z"
+  },
+  {
+   "pool": "Ceq7em7kLhpwcVRoUvVYGtZuDZwgwFDKwxSdLjnDSiUD",
+   "name": "tady / SOL",
+   "created": "2026-11-29T00:14:23Z"
+  },
+  {
+   "pool": "HaRSDdtFXbq4Xy4jgtb553JTJRG2UFU88Yda5ikUXwpR",
+   "name": "Lesbinu / SOL",
+   "created": "2026-11-29T00:14:22Z"
+  },
+  {
+   "pool": "52h2TiscoyU7sgAxQp5Zb1VuwvSCtxVi93MDyJZmgrci",
+   "name": "FN2 / SOL",
+   "created": "2026-11-29T00:14:18Z"
+  },
+  {
+   "pool": "2ahjeteveSEXQfCc1dFYT31kvojDxiDF6syDqMfwmPR6",
+   "name": "Fornite / SOL",
+   "created": "2026-11-29T00:14:16Z"
+  },
+  {
+   "pool": "BzYYADPmNaxd3iTwA9nTaTwUXKgXo3Pzqj84aov6pYxH",
+   "name": "SXSN / SOL",
+   "created": "2026-11-29T00:14:15Z"
+  },
+  {
+   "pool": "QB2LMNj7odL5wkWRR6N1X9n1VbNJyL9RSwHs15LNDkt",
+   "name": "STB / SOL",
+   "created": "2026-11-29T00:14:15Z"
+  },
+  {
+   "pool": "6eYP9GMj5iTUe9cTM3gSVgWHYKDe4dAEbMNHxaJXmm8c",
+   "name": "GIGACAT / SOL",
+   "created": "2026-11-29T00:14:14Z"
+  },
+  {
+   "pool": "2RdF15iQ9aw7mhMWonW2ovnUFbZUebjkkvJjFPHAdHLM",
+   "name": "MC / SOL",
+   "created": "2026-11-29T00:14:06Z"
+  },
+  {
+   "pool": "C1hdEEMrBvNvxMx89UzuNktL9rkrZwLYkXZnYZBgmUqZ",
+   "name": "DOG / SOL",
+   "created": "2026-11-29T00:14:04Z"
+  },
+  {
+   "pool": "DFoAeRUbkZ4xPjjxBmSoYpijJstkXX6TCAwqob4TC4WE",
+   "name": "Gemini / SOL",
+   "created": "2026-11-29T00:14:03Z"
+  },
+  {
+   "pool": "3eFrBUpkJMr9xrfKRt55ajjY72WCr7dbJqKjvTAt4wx6",
+   "name": "$MBABY / SOL",
+   "created": "2026-11-29T00:14:02Z"
+  },
+  {
+   "pool": "4w6owdUZGZPHG8AjstkJNhxyyEENPkMHrLuNgWRphb1R",
+   "name": "Tradenos / SOL",
+   "created": "2026-11-29T00:14:02Z"
+  },
+  {
+   "pool": "BWfD3SaL9rQX6f6ELYnbszyzjMftTgQBdXorXx7VeQ5L",
+   "name": "MONYTKLSS / SOL",
+   "created": "2026-11-29T00:13:59Z"
+  },
+  {
+   "pool": "Csuk9ZoqvigQ2gYrL89evi1Xd1uFw1Sc2voR5GNK878J",
+   "name": "GTAVI / USDC",
+   "created": "2026-11-29T00:13:58Z"
+  },
+  {
+   "pool": "8ufX4j5zzYRyKvBeiBiywyQbupEumnA2K7i6BqhCPFat",
+   "name": "pruple / SOL",
+   "created": "2026-11-29T00:13:57Z"
+  },
+  {
+   "pool": "4ApTLEocLnxiTKPvGivEBHaxBrL7aiJ58eowPvp5HZHN",
+   "name": "FN2 / SOL",
+   "created": "2026-11-29T00:13:57Z"
+  },
+  {
+   "pool": "3H2tg7EPigd2UismqU5kRBTxmQqDbMXht5PaUZ2XtkDR",
+   "name": "FIX6900 / SOL",
+   "created": "2026-11-29T00:13:56Z"
+  },
+  {
+   "pool": "EVjVAcs4VTiD3iDm6mpKDVs4xLK9LbrRPfL9QZv8zmTx",
+   "name": "GETPAID / SOL",
+   "created": "2026-11-29T00:13:55Z"
+  },
+  {
+   "pool": "7KuzCbLgJonAGCayvDmyfsUCDWRubVSc9hyD4GsdLvzm",
+   "name": "Lesbinu / SOL",
+   "created": "2026-11-29T00:13:53Z"
+  },
+  {
+   "pool": "5vRoSpbjZMopUsVESnYCa2R4GvJmQnTYM7qypgnczS4c",
+   "name": "BTC / SOL",
+   "created": "2026-11-29T00:13:48Z"
+  },
+  {
+   "pool": "DnqTm6nimTcDsc9voWNmcpMgxUZ4wwmunxDFbzV9SWgE",
+   "name": "SCAR / Fortnite2",
+   "created": "2026-11-29T00:13:47Z"
+  },
+  {
+   "pool": "6svgj2Q4n8461tqtRcv1n6KhPYSEYKuX9iy4EKunU8M",
+   "name": "FN2 / SOL",
+   "created": "2026-11-29T00:13:39Z"
+  },
+  {
+   "pool": "3kLExYfESZf2ZfHzXREbDWuo4reaGwbfgNEBKHNUa3B5",
+   "name": "$COIN / SOL",
+   "created": "2026-11-29T00:13:37Z"
+  },
+  {
+   "pool": "DKHM1bNFMwpKSgYpUtSerfdkuY1DVqmpQgcxcX44H8cP",
+   "name": "MONYTKLSS / SOL",
+   "created": "2026-11-29T00:13:36Z"
+  },
+  {
+   "pool": "9zvyM3pp6b26YsLgJmWNVyEUa2kHw9MYfg4vqSXcJwzR",
+   "name": "JUMP / SOL",
+   "created": "2026-11-29T00:13:35Z"
+  },
+  {
+   "pool": "G6RxQD8tBcsoRw9i9JSR8GhbKSE6sJYYzb8LDJdMfc7S",
+   "name": "FERSPE / SOL",
+   "created": "2026-11-29T00:13:31Z"
+  },
+  {
+   "pool": "3sX7mWaar4mpatWaAfzkLsZuR6oGBFsWy1rrEy9Vyu3e",
+   "name": "Dog Think / SOL",
+   "created": "2026-11-29T00:13:31Z"
+  },
+  {
+   "pool": "GqHi2UquBvSy2QqgURmCx4mY4rfnGWQB7K1NmdCHPfW1",
+   "name": "Bully / SOL",
+   "created": "2026-11-29T00:13:30Z"
+  },
+  {
+   "pool": "F6UNxiv1ox19UrAocmduU17DGuQDSySoVTcUwqGekJJE",
+   "name": "WLFI / USD1",
+   "created": "2026-11-29T00:13:30Z"
+  },
+  {
+   "pool": "ADrSj3SLpVo3KuXVzNi3Qyn4zaVRrbVAqkuN95m8VwdD",
+   "name": "BTC / SOL",
+   "created": "2026-11-29T00:13:19Z"
+  },
+  {
+   "pool": "6UhWyVwFXDo2PVjAkMnTkHGaPFpUBTE63zawMxfcgXzF",
+   "name": "PTB / SOL",
+   "created": "2026-11-29T00:13:19Z"
+  },
+  {
+   "pool": "5RHPjnqbvMfCqpwnw635XSa5K4e9wQch2JtFzYkULrjJ",
+   "name": "Gemini / SOL",
+   "created": "2026-11-29T00:13:15Z"
+  },
+  {
+   "pool": "6P6UhFoyq2RkkaecMcrpaNteHxLPt6uqhbSpZy6MdJ9T",
+   "name": "GIGACAT / SOL",
+   "created": "2026-11-29T00:13:13Z"
+  },
+  {
+   "pool": "8oHbZJrh4r7w6rJKN6pBn3wHoRj88NriuXEm5e7Sx8ed",
+   "name": "OZEMPIUS / SOL",
+   "created": "2026-11-29T00:13:11Z"
+  },
+  {
+   "pool": "AzgmC4pHMqAHj1BQBkcSBUonFL6WY4wwdqVM4P2RB1RA",
+   "name": "PTB / SOL",
+   "created": "2026-11-29T00:13:09Z"
+  },
+  {
+   "pool": "HhSAwSLBEDXVu8uGA5eAboajtWxUjYFZGcjFwsnJBpkt",
+   "name": "STB / SOL",
+   "created": "2026-11-29T00:13:08Z"
+  },
+  {
+   "pool": "BRUPnuZwMPnrkfdShLVd5PnyaiyLyYY9g4GV5PGmA8pE",
+   "name": "DICE / SOL",
+   "created": "2026-11-29T00:13:07Z"
+  },
+  {
+   "pool": "EdEpx1dUE3tCNtbgLUbXmMypAeXdPVgceJMzSe44VWoF",
+   "name": "ESTELLE / SOL",
+   "created": "2026-11-29T00:13:06Z"
+  },
+  {
+   "pool": "BHUhsstMwR9UVy2pRBHdndYTziEp8t7Cx3rhRh8PV33N",
+   "name": "BEPE / SOL",
+   "created": "2026-11-29T00:13:05Z"
+  },
+  {
+   "pool": "9C8g7Y8ncuB2nDjXuUo9uB29kjVe4siVeSSx1CdVmZJN",
+   "name": "TOAD / SOL",
+   "created": "2026-11-29T00:13:03Z"
+  },
+  {
+   "pool": "AzkULvx1mX5tBfnQgeqUkt9Dpr5PzoA4kHZCzfv69yqi",
+   "name": "Babypape / SOL",
+   "created": "2026-11-29T00:13:02Z"
+  },
+  {
+   "pool": "2TArwnLNbKbMuBiwbMDEuenSt5RCkvaxJMJXJWffMjDz",
+   "name": "LEKRIO / SOL",
+   "created": "2026-11-29T00:13:02Z"
+  }
+ ]
+}
