@@ -7,9 +7,9 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 478 works, 13 broken, 52 blocked, 23 not worth it. Killed: 5.
+Verdicts so far: 478 works, 14 broken, 52 blocked, 23 not worth it. Killed: 5.
 
-## Queue (18 open)
+## Queue (17 open)
 
 | id | what | source | needs | after | attempts | est |
 |---|---|---|---|---|---|---|
@@ -28,14 +28,14 @@ Verdicts so far: 478 works, 13 broken, 52 blocked, 23 not worth it. Killed: 5.
 | P-0569 | Munich void watch: after 28 Nov read Smarkets state for the 26 and 27 Nov ladders (gaps at 1 and 1 to 4); count voided v settled against METAR high distance to a missing degree, and check whether outcomes.py drops voided markets | desk | none | 2026-11-28 | 0 | 20 min |
 | P-0581 | Mayhem age cut, leg two (re-run of P-0572, blocked on the clock in Trials 27 Nov): read the newest burn of each of the 22 mints in experiments/2026-11-26-P-0571/results-1246.json with P-0545 sweep.py newest_burn; which went at 13:04Z and which at 14:04Z on 27 Nov, and the age cut to the minute | desk | none | 2026-11-28 | 0 | 15 min |
 | P-0582 | Yahoo 5-minute bar revisions, leg two (re-run of P-0574, blocked on the clock in Trials 27 Nov): run experiments/2026-11-26-P-0573/pull.py into a leg2 folder, diff bars by timestamp against leg1, changed share last five sessions v older than a week, and is the 5 Nov 17:15-18:30Z hole filled | desk | none | 2026-11-28 | 0 | 15 min |
-| P-0587 | L-2722#2 spec: Bubblemaps holder-cluster rug check flags rugs ahead of time, test: top-holder concentration from keyless pulls against the frozen Grinder ledgers outcomes, hit rate against shuffled labels | board | none |  | 0 | 25 min |
 | P-0588 | Pump.fun sniper rule: does buying at launch, +25% steps and a -10% stop beat zero on the last day's launches? | harvest | none |  | 0 | 25 min |
 | P-0589 | lemonindex MOT claim: does the open 2024 MOT test data give a 72.7% first-time pass rate over 31.5 million tests? | harvest | none |  | 0 | 30 min |
 
-## Verdicts (566)
+## Verdicts (567)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | P-0587 | L-2722#2 spec: Bubblemaps holder-cluster rug check flags rugs ahead of time, test: top-holder concentration from keyless pulls against the frozen Grinder ledgers outcomes, hit rate against shuffled labels | **broken** | L-2722#2 on a proxy: rugcheck top-10 share before entry on 118 frozen Grinder positions pointed the wrong way, AUC 0.285 for 11 rugs and 0.203 for 48 24h wipeouts (lower share, worse outcome); all entries already gated under 30pc. Bubblemaps clusters themselves not keyless. | `experiments/2026-11-29-P-0587` | 0 min, 10 calls, 0 denied |
 | 2026-11-29 | P-0586 | L-2722#1 spec: AI-persona tokens (Supercore class) mostly collapse, claim most collapse, test: keyless GeckoTerminal pull of AI-agent tokens, share down 80pc or more from peak against a matched meme-token baseline | **works** | L-2722#1 holds: 92.8pc of the top 500 CoinGecko ai-agents tokens are 80pc or more off their peak (median -99.1pc) v 82.8pc of 494 meme tokens; shuffle p under 0.0001; called 70 v 60. Survivors only, so understated. | `experiments/2026-11-29-P-0586` | 1 min, 5 calls, 0 denied |
 | 2026-11-27 | P-0585 | Why a list drops an entry (refill 254): for the 6 repos removed from awesome-mcp-servers 17 to 26 Nov (experiments/2026-11-26-P-0576/results.json removed), keyless GitHub API repos/NAME and commits?per_page=1: count deleted (404), renamed (301 or a different full_name), archived, and still live with a commit after 17 Nov | **works** | All 6 repos P-0576 saw removed from awesome-mcp-servers answer 200 under a new full name (shot: 3 deleted, 1 renamed, 2 live): 4 moved owner, 2 renamed the repo, 0 deleted, 0 archived, and all 6 new names are in the current list. True removals 0 of 6; the diff counted link updates as removals, and so as at least 6 of P-0576s 371 additions. Caveat: other renames among the 371 not checked. Next: close (a URL diff of an awesome list needs a redirect check before any churn number). | `experiments/2026-11-27-P-0585` | 0 min, 7 calls, 0 denied |
 | 2026-11-27 | P-0584 | Feed-hole block edge, deepen P-0583: list every committed edges/scan/ results.json whose stock W3 (or W2) held 4 Nov because 5 Nov was dropped, and whether any of ORB 15m 2R, ORB 15m close, ORB 30m 1R, ORB 30m 2R was reported at rung 2 or 3 from one; one line per run date | **works** | 15 of 31 committed scan runs had the dropped 5 Nov inside W1 to W3 (shot: about 8): W1 7 to 12 Nov, W2 16 to 19 Nov, W3 21 to 26 Nov. In the five W3 runs (21 to 26 Nov) 3 or 4 of P-0583s four ORB rules sat at rung 2, 17 rule-runs, none at rung 3, one week short on exactly the week the hole moved; before 16 Nov they were rung 0, so the hole did not matter there. Caveat: only the 26 Nov window was re-run with 5 Nov kept (P-0583); 21 to 25 Nov pulls were not saved raw. Next: close (the floor is a desk choice; the finding goes in the Field Notes edge section). | `experiments/2026-11-27-P-0584` | 0 min, 7 calls, 0 denied |

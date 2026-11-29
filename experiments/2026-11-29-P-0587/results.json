@@ -1,0 +1,1101 @@
+{
+ "result": {
+  "joined": 118,
+  "by_book": {
+   "LEDGER.csv": 89,
+   "LEDGER-R01.csv": 29
+  },
+  "called_auc": 0.55,
+  "rugged": {
+   "label": "rugged",
+   "positives": 11,
+   "n": 118,
+   "auc": 0.285,
+   "shuffle_p": 0.9927,
+   "rate_top10_ge_30": null,
+   "n_ge_30": 0,
+   "rate_top10_lt_30": 0.093,
+   "n_lt_30": 118
+  },
+  "bad24": {
+   "label": "bad24",
+   "positives": 48,
+   "n": 118,
+   "auc": 0.203,
+   "shuffle_p": 1.0,
+   "rate_top10_ge_30": null,
+   "n_ge_30": 0,
+   "rate_top10_lt_30": 0.407,
+   "n_lt_30": 118
+  },
+  "top10_quartiles": [
+   3.181898866349625,
+   15.128767667655953,
+   18.95100895900334
+  ]
+ },
+ "rows": [
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0001",
+   "top10": 29.494390075495634,
+   "holders": 6236,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0002",
+   "top10": 6.2725542641261045,
+   "holders": 4714,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0003",
+   "top10": 22.54136426350511,
+   "holders": 9324,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0004",
+   "top10": 25.207955265433867,
+   "holders": 5159,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0005",
+   "top10": 1.9115136290719643,
+   "holders": 4831,
+   "rugged": true,
+   "bad24": true,
+   "exit_reason": "rug"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0006",
+   "top10": 17.490963575845566,
+   "holders": 4695,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0007",
+   "top10": 15.260225410875012,
+   "holders": 8572,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0008",
+   "top10": 1.8365954342192903,
+   "holders": 5267,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0009",
+   "top10": 16.553617730853077,
+   "holders": 2681,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0010",
+   "top10": 1.969430098180961,
+   "holders": 6907,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0011",
+   "top10": 12.155267527267078,
+   "holders": 11570,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0012",
+   "top10": 7.113663014390234,
+   "holders": 1417,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0013",
+   "top10": 17.832454286996217,
+   "holders": 13110,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0014",
+   "top10": 14.690597016740373,
+   "holders": 4030,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0015",
+   "top10": 19.547532785221847,
+   "holders": 10019,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0016",
+   "top10": 18.571183064981962,
+   "holders": 11406,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0017",
+   "top10": 13.173995863336998,
+   "holders": 11937,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0018",
+   "top10": 14.742473569462769,
+   "holders": 21444,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0019",
+   "top10": 13.703542742784217,
+   "holders": 13842,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0020",
+   "top10": 3.134563997279425,
+   "holders": 11663,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0021",
+   "top10": 16.45225440627218,
+   "holders": 8298,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0022",
+   "top10": 18.53612800294075,
+   "holders": 5800,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0023",
+   "top10": 1.497531681432766,
+   "holders": 2960,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0024",
+   "top10": 22.56103736268709,
+   "holders": 3447,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0025",
+   "top10": 17.584525634104455,
+   "holders": 25102,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0026",
+   "top10": 19.70937425493972,
+   "holders": 10340,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0027",
+   "top10": 18.95100895900334,
+   "holders": 24053,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0028",
+   "top10": 4.836687092711505,
+   "holders": 3388,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0029",
+   "top10": 14.695482232844906,
+   "holders": 14827,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0030",
+   "top10": 19.73003033842033,
+   "holders": 2435,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0031",
+   "top10": 17.40837418262374,
+   "holders": 5384,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0032",
+   "top10": 3.380116640469202,
+   "holders": 9061,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0033",
+   "top10": 18.621460559235974,
+   "holders": 9106,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0034",
+   "top10": 18.82788668066369,
+   "holders": 2265,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0035",
+   "top10": 26.394862460381052,
+   "holders": 13369,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0036",
+   "top10": 5.129278343055673,
+   "holders": 2766,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0037",
+   "top10": 19.582435398047547,
+   "holders": 9790,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0038",
+   "top10": 17.880567156556236,
+   "holders": 3180,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0039",
+   "top10": 2.2265018959987057,
+   "holders": 2205,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0040",
+   "top10": 22.672610403970154,
+   "holders": 14573,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0041",
+   "top10": 14.564760434611221,
+   "holders": 12418,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0042",
+   "top10": 1.3139748115505103,
+   "holders": 13307,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0043",
+   "top10": 12.924528406660738,
+   "holders": 9412,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0044",
+   "top10": 20.517170082153328,
+   "holders": 11443,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0045",
+   "top10": 15.362947970423148,
+   "holders": 13321,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0046",
+   "top10": 2.8375403479007315,
+   "holders": 4089,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0047",
+   "top10": 1.817217232203498,
+   "holders": 4613,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0048",
+   "top10": 3.9278964063013806,
+   "holders": 17685,
+   "rugged": true,
+   "bad24": true,
+   "exit_reason": "rug"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0049",
+   "top10": 13.427359414407967,
+   "holders": 30320,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0050",
+   "top10": 2.039642756462975,
+   "holders": 6391,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0051",
+   "top10": 14.763372786112582,
+   "holders": 8067,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0052",
+   "top10": 2.2929055258822517,
+   "holders": 7942,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0053",
+   "top10": 26.464760392535595,
+   "holders": 2023,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0054",
+   "top10": 15.128767667655953,
+   "holders": 4244,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0055",
+   "top10": 15.519908371826588,
+   "holders": 1906,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0056",
+   "top10": 14.750322362325413,
+   "holders": 4513,
+   "rugged": true,
+   "bad24": true,
+   "exit_reason": "rug"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0057",
+   "top10": 0.8361838117148653,
+   "holders": 4290,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0058",
+   "top10": 20.69270655451765,
+   "holders": 4870,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0059",
+   "top10": 1.374387311621262,
+   "holders": 5746,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0060",
+   "top10": 2.041502640002145,
+   "holders": 7075,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0061",
+   "top10": 2.409607970929204,
+   "holders": 10341,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0062",
+   "top10": 22.408765170519036,
+   "holders": 3986,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0063",
+   "top10": 1.5922244666691008,
+   "holders": 8087,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0064",
+   "top10": 21.69436806281931,
+   "holders": 7284,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0065",
+   "top10": 14.849409664194512,
+   "holders": 2349,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0066",
+   "top10": 3.181898866349625,
+   "holders": 5997,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0067",
+   "top10": 3.5353322479791593,
+   "holders": 8929,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0068",
+   "top10": 4.00411325664413,
+   "holders": 8256,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0069",
+   "top10": 17.01992116201692,
+   "holders": 3352,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0070",
+   "top10": 16.14150082110362,
+   "holders": 17781,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0071",
+   "top10": 1.1655407355685825,
+   "holders": 3989,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0072",
+   "top10": 21.431278532152007,
+   "holders": 3710,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0073",
+   "top10": 18.681315981439877,
+   "holders": 8743,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0074",
+   "top10": 15.451250915420811,
+   "holders": 9273,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0078",
+   "top10": 1.7365937994409226,
+   "holders": 6722,
+   "rugged": true,
+   "bad24": false,
+   "exit_reason": "rug"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0079",
+   "top10": 1.691062436869408,
+   "holders": 12668,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0080",
+   "top10": 2.3416571743495327,
+   "holders": 9323,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0081",
+   "top10": 15.99745757011576,
+   "holders": 13844,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0082",
+   "top10": 17.27146928580163,
+   "holders": 4672,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0083",
+   "top10": 20.517554363408824,
+   "holders": 1891,
+   "rugged": true,
+   "bad24": true,
+   "exit_reason": "rug"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0084",
+   "top10": 13.306316326607574,
+   "holders": 8576,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0085",
+   "top10": 16.893658895507524,
+   "holders": 7589,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "time_stop"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0086",
+   "top10": 4.806463741790822,
+   "holders": 4359,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0087",
+   "top10": 2.663810568434315,
+   "holders": 11980,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0088",
+   "top10": 4.894596735737756,
+   "holders": 4264,
+   "rugged": true,
+   "bad24": true,
+   "exit_reason": "rug"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0089",
+   "top10": 3.7253915366476376,
+   "holders": 5329,
+   "rugged": false,
+   "bad24": true,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0090",
+   "top10": 2.185698663843441,
+   "holders": 4772,
+   "rugged": true,
+   "bad24": true,
+   "exit_reason": "rug"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0091",
+   "top10": 2.7549118459981172,
+   "holders": 4538,
+   "rugged": true,
+   "bad24": true,
+   "exit_reason": "rug"
+  },
+  {
+   "book": "LEDGER.csv",
+   "id": "G-0092",
+   "top10": 22.455961995836816,
+   "holders": 7962,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0001",
+   "top10": 2.041502640002145,
+   "holders": 7075,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0002",
+   "top10": 2.409607970929204,
+   "holders": 10341,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0003",
+   "top10": 24.368313593373713,
+   "holders": 9793,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0004",
+   "top10": 22.655264032355692,
+   "holders": 10797,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0005",
+   "top10": 21.69436806281931,
+   "holders": 7284,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0006",
+   "top10": 3.181898866349625,
+   "holders": 5997,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0007",
+   "top10": 20.625947076745152,
+   "holders": 10629,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0008",
+   "top10": 13.94967503358977,
+   "holders": 16991,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0009",
+   "top10": 3.5353322479791593,
+   "holders": 8929,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0010",
+   "top10": 17.01992116201692,
+   "holders": 3352,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0011",
+   "top10": 22.631056180399234,
+   "holders": 9981,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0012",
+   "top10": 23.654863365261207,
+   "holders": 2440,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0013",
+   "top10": 18.681315981439877,
+   "holders": 8743,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0014",
+   "top10": 15.451250915420811,
+   "holders": 9273,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0015",
+   "top10": 21.882300214298656,
+   "holders": 4164,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0016",
+   "top10": 15.99745757011576,
+   "holders": 13844,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0017",
+   "top10": 16.89564351143691,
+   "holders": 3890,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0018",
+   "top10": 17.27146928580163,
+   "holders": 4672,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "take_profit"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0019",
+   "top10": 3.7253915366476376,
+   "holders": 5329,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0020",
+   "top10": 2.185698663843441,
+   "holders": 4772,
+   "rugged": true,
+   "bad24": false,
+   "exit_reason": "rug"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0021",
+   "top10": 2.7549118459981172,
+   "holders": 4538,
+   "rugged": true,
+   "bad24": false,
+   "exit_reason": "rug"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0022",
+   "top10": 22.455961995836816,
+   "holders": 7962,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0023",
+   "top10": 27.481770640418492,
+   "holders": 9970,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0024",
+   "top10": 19.960560224470594,
+   "holders": 12142,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0025",
+   "top10": 20.670677489787273,
+   "holders": 14598,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0026",
+   "top10": 1.6951089005820001,
+   "holders": 9600,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0027",
+   "top10": 22.349343548945797,
+   "holders": 7115,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0028",
+   "top10": 3.1462461146692187,
+   "holders": 4870,
+   "rugged": false,
+   "bad24": false,
+   "exit_reason": "stop_loss"
+  },
+  {
+   "book": "LEDGER-R01.csv",
+   "id": "R-0029",
+   "top10": 15.967074231255435,
+   "holders": 2639,
+   "rugged": true,
+   "bad24": false,
+   "exit_reason": "rug"
+  }
+ ]
+}
