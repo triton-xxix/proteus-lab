@@ -7,9 +7,9 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 480 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
+Verdicts so far: 481 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 
-## Queue (14 open)
+## Queue (13 open)
 
 | id | what | source | needs | after | attempts | est |
 |---|---|---|---|---|---|---|
@@ -24,14 +24,14 @@ Verdicts so far: 480 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 | P-0460 | Munich low-cloud market at 40 days: rerun experiments/2026-11-17-P-0459/market.py from 1 Nov to the latest resolved day (about 40 events), with the 06Z price beside 09Z and a 10,000-shuffle permutation p on the low-cloud gap; number is the market gap and its p, set beside P-0459's -0.24 C on 16 days | desk | none | 2026-12-10 | 0 | 20 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
 | P-0486 | London City and Le Bourget on 30 days: re-run P-0484 cities.py and P-0485 icon.py for 1 to 30 Nov; is ICON still cold on low-cloud mornings at EGLC? | desk | none | 2026-12-01 | 0 | 20 min |
-| P-0581 | Mayhem age cut, leg two (re-run of P-0572, blocked on the clock in Trials 27 Nov): read the newest burn of each of the 22 mints in experiments/2026-11-26-P-0571/results-1246.json with P-0545 sweep.py newest_burn; which went at 13:04Z and which at 14:04Z on 27 Nov, and the age cut to the minute | desk | none | 2026-11-28 | 0 | 15 min |
 | P-0582 | Yahoo 5-minute bar revisions, leg two (re-run of P-0574, blocked on the clock in Trials 27 Nov): run experiments/2026-11-26-P-0573/pull.py into a leg2 folder, diff bars by timestamp against leg1, changed share last five sessions v older than a week, and is the 5 Nov 17:15-18:30Z hole filled | desk | none | 2026-11-28 | 0 | 15 min |
 | P-0590 | P-0588 replay: does the launch-buy +25pc ladder with a -10pc stop beat zero after costs on the 66 pump-fun launches saved 29 Nov 00:13Z (sniper.py, 1 h horizon, random-entry control)? | desk | none | 2026-12-01 | 0 | 20 min |
 
-## Verdicts (571)
+## Verdicts (572)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | P-0581 | Mayhem age cut, leg two (re-run of P-0572, blocked on the clock in Trials 27 Nov): read the newest burn of each of the 22 mints in experiments/2026-11-26-P-0571/results-1246.json with P-0545 sweep.py newest_burn; which went at 13:04Z and which at 14:04Z on 27 Nov, and the age cut to the minute | **works** | 22 of 22 burns found: 20 at 13:01 to 13:02Z on 27 Nov (24.27 to 24.57 h old), 2 at 14:04Z (25.3 and 25.4 h) though born earlier, so a pure age cut does not fit; the sweep ran about 3 min before its :04 forecast. | `experiments/2026-11-29-P-0581` | 3 min, 10 calls, 0 denied |
 | 2026-11-29 | P-0569 | Munich void watch: after 28 Nov read Smarkets state for the 26 and 27 Nov ladders (gaps at 1 and 1 to 4); count voided v settled against METAR high distance to a missing degree, and check whether outcomes.py drops voided markets | **works** | 26 and 27 Nov Munich ladders settled, not voided, 0C both. Found outcomes.py and volumes_log.py matched the old market name exactly and kept nothing after 24 Nov; prefix match fixed, 4 winners recovered. 25 Nov, read as void by P-0577, now shows 1C. | `experiments/2026-11-29-P-0569` | 1 min, 23 calls, 0 denied |
 | 2026-11-29 | P-0458 | Widened ensemble band: rerun experiments/2026-11-17-P-0311/score_shifted.py with ICON-EPS and ECMWF 10-90 bands widened about p50 (scale chosen on days to 14 Nov) and scored only on days after 14 Nov, once 40 lead-1 band-days exist; number is out-of-sample capture v the 80 percent target and v the +1.0 shift's 59 percent | **blocked** | Precondition not met: 27 ICON-EPS and 26 ECMWF band-days scored, against the 40 the probe names, and about 14 after the 14 Nov cut-off. Not run early. | `experiments/2026-11-29-P-0458` | 0 min, 3 calls, 0 denied |
 | 2026-11-29 | P-0589 | lemonindex MOT claim: does the open 2024 MOT test data give a 72.7% first-time pass rate over 31.5 million tests? | **works** | Deduped 2024 DVSA file: 33.3M class-4 first tests, 71.3pc pass outright, 76.7pc with PRS; lemonindex 72.7pc on 31.5M is 1.4 points off. The published file repeats about 36pc of its rows (66.9M raw v 42.6M distinct test ids), raw count 52.6M. | `experiments/2026-11-29-P-0589` | 11 min, 28 calls, 1 denied |

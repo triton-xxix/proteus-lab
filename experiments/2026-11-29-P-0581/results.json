@@ -1,0 +1,389 @@
+{
+ "summary": {
+  "mints": 22,
+  "burn_found": 22,
+  "at_13_04": 20,
+  "at_14_04": 2,
+  "other": 0,
+  "max_age_at_13": 24.567,
+  "min_age_at_14": 25.312,
+  "youngest_birth_burned_at_13": "2026-11-26T12:45:53Z",
+  "oldest_birth_burned_at_14": "2026-11-26T12:41:16Z"
+ },
+ "rows": [
+  {
+   "mint": "ESPkoUt4WSi2D1tvN4cmZAvm9Fipnuq3fR9VveUjpump",
+   "birth": 1795697141,
+   "birth_utc": "2026-11-26T12:45:41Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T14:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784495,
+   "burn_blockTime": 1795784495,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:01:35Z",
+   "burn_age_h": 24.265,
+   "slot": "13:01"
+  },
+  {
+   "mint": "6Saw1ZfrYZF8z1piN1NETJoxoDfUFSb9oB6xZvBXpump",
+   "birth": 1795697153,
+   "birth_utc": "2026-11-26T12:45:53Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T14:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784535,
+   "burn_blockTime": 1795784535,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:02:15Z",
+   "burn_age_h": 24.273,
+   "slot": "13:02"
+  },
+  {
+   "mint": "9Qk8BQKs65zuQ2nQFYUVBjkg5YL7ABGwXxyfkHpspump",
+   "birth": 1795697107,
+   "birth_utc": "2026-11-26T12:45:07Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T14:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784523,
+   "burn_blockTime": 1795784523,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:02:03Z",
+   "burn_age_h": 24.282,
+   "slot": "13:02"
+  },
+  {
+   "mint": "DEQewaBDyWqgoJPcyjiVvBRuUBwCu7w44jRmyeFnpump",
+   "birth": 1795697124,
+   "birth_utc": "2026-11-26T12:45:24Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T14:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795814532,
+   "burn_blockTime": 1795788246,
+   "burn_index": 2,
+   "burn_utc": "2026-11-27T14:04:06Z",
+   "burn_age_h": 25.312,
+   "slot": "14:04"
+  },
+  {
+   "mint": "2cWXDwwXAczReKiDLQTekFn4pfD1tF5RQ9fjFNQRpump",
+   "birth": 1795697088,
+   "birth_utc": "2026-11-26T12:44:48Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T14:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784498,
+   "burn_blockTime": 1795784498,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:01:38Z",
+   "burn_age_h": 24.281,
+   "slot": "13:01"
+  },
+  {
+   "mint": "4THygFCnquMU6bWAs7bRL7n6T7FBStrUbvGTLgpvpump",
+   "birth": 1795696534,
+   "birth_utc": "2026-11-26T12:35:34Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T13:04:00Z",
+    "24.4": "2026-11-27T13:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784518,
+   "burn_blockTime": 1795784518,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:01:58Z",
+   "burn_age_h": 24.44,
+   "slot": "13:01"
+  },
+  {
+   "mint": "66kJi1uVar4funU5FDSj3puX4AQyy5Td4SatMyFgpump",
+   "birth": 1795697099,
+   "birth_utc": "2026-11-26T12:44:59Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T14:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784509,
+   "burn_blockTime": 1795784509,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:01:49Z",
+   "burn_age_h": 24.281,
+   "slot": "13:01"
+  },
+  {
+   "mint": "5TvhTqanmoRaGCCE4JnReWsuY5w8DvyspCqFgyNJpump",
+   "birth": 1795697091,
+   "birth_utc": "2026-11-26T12:44:51Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T14:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784485,
+   "burn_blockTime": 1795784485,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:01:25Z",
+   "burn_age_h": 24.276,
+   "slot": "13:01"
+  },
+  {
+   "mint": "ASWUCPV1Yn6CpU3w5NeGggBL3hwrmQ6WGzkdRAK1pump",
+   "birth": 1795697107,
+   "birth_utc": "2026-11-26T12:45:07Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T14:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784485,
+   "burn_blockTime": 1795784485,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:01:25Z",
+   "burn_age_h": 24.272,
+   "slot": "13:01"
+  },
+  {
+   "mint": "9CZTmDu9Xym6dVEEiLhunzf5ZFpfcyrifGFwu1FMpump",
+   "birth": 1795697067,
+   "birth_utc": "2026-11-26T12:44:27Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T14:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784488,
+   "burn_blockTime": 1795784488,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:01:28Z",
+   "burn_age_h": 24.284,
+   "slot": "13:01"
+  },
+  {
+   "mint": "4k3apVhCDVw4bxMAQh7BAAfRdBSd5xNpAqHWq564pump",
+   "birth": 1795697104,
+   "birth_utc": "2026-11-26T12:45:04Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T14:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784481,
+   "burn_blockTime": 1795784481,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:01:21Z",
+   "burn_age_h": 24.271,
+   "slot": "13:01"
+  },
+  {
+   "mint": "9XJu4ndyw3XpX3T2qPEJEAGNwGVygRFteh1rWG9wpump",
+   "birth": 1795697072,
+   "birth_utc": "2026-11-26T12:44:32Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T14:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784537,
+   "burn_blockTime": 1795784537,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:02:17Z",
+   "burn_age_h": 24.296,
+   "slot": "13:02"
+  },
+  {
+   "mint": "JqKvkqupKPjWCSCmH9gQMMkkpKy52AY4Y1B2KWPpump",
+   "birth": 1795696876,
+   "birth_utc": "2026-11-26T12:41:16Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T13:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795880602,
+   "burn_blockTime": 1795788246,
+   "burn_index": 3,
+   "burn_utc": "2026-11-27T14:04:06Z",
+   "burn_age_h": 25.381,
+   "slot": "14:04"
+  },
+  {
+   "mint": "2LgpVZkTGqX9QJ9rGNxszCG9yHbA3TWWwYBMiq56pump",
+   "birth": 1795696103,
+   "birth_utc": "2026-11-26T12:28:23Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T13:04:00Z",
+    "24.4": "2026-11-27T13:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784544,
+   "burn_blockTime": 1795784544,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:02:24Z",
+   "burn_age_h": 24.567,
+   "slot": "13:02"
+  },
+  {
+   "mint": "F2b1Q1zknGkw3gqszoa4RmbUe7y9QBVHjEH1F7qfpump",
+   "birth": 1795697057,
+   "birth_utc": "2026-11-26T12:44:17Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T14:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784546,
+   "burn_blockTime": 1795784546,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:02:26Z",
+   "burn_age_h": 24.302,
+   "slot": "13:02"
+  },
+  {
+   "mint": "8Wm5p3ucVNwXss2FwKYVQLC24bb4o9SPSCCyn9ZPpump",
+   "birth": 1795696948,
+   "birth_utc": "2026-11-26T12:42:28Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T13:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784543,
+   "burn_blockTime": 1795784543,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:02:23Z",
+   "burn_age_h": 24.332,
+   "slot": "13:02"
+  },
+  {
+   "mint": "3KK5Y4WMARCvBgXHDMKjERrm7mk8w7QkyZn9Mmz6pump",
+   "birth": 1795696916,
+   "birth_utc": "2026-11-26T12:41:56Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T13:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784505,
+   "burn_blockTime": 1795784505,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:01:45Z",
+   "burn_age_h": 24.33,
+   "slot": "13:01"
+  },
+  {
+   "mint": "G2HFeByRTgus3QXXiVfurvuci6ygSViWYbz9EsPzpump",
+   "birth": 1795697044,
+   "birth_utc": "2026-11-26T12:44:04Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T13:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784525,
+   "burn_blockTime": 1795784525,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:02:05Z",
+   "burn_age_h": 24.3,
+   "slot": "13:02"
+  },
+  {
+   "mint": "8xJKZ3D9aShxMJW8FDAaEa2t7UpiSbTGNjTvPzAMpump",
+   "birth": 1795696838,
+   "birth_utc": "2026-11-26T12:40:38Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T13:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784539,
+   "burn_blockTime": 1795784539,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:02:19Z",
+   "burn_age_h": 24.361,
+   "slot": "13:02"
+  },
+  {
+   "mint": "HxziyCprdrAxBugT5rXHVofAPaUxVpA36SBJygSdpump",
+   "birth": 1795697043,
+   "birth_utc": "2026-11-26T12:44:03Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T13:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784475,
+   "burn_blockTime": 1795784475,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:01:15Z",
+   "burn_age_h": 24.287,
+   "slot": "13:01"
+  },
+  {
+   "mint": "tXGDQMACdYPQRFJ3dNJk5v36NZsJG75b8jWx6Zhpump",
+   "birth": 1795697033,
+   "birth_utc": "2026-11-26T12:43:53Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T13:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784528,
+   "burn_blockTime": 1795784528,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:02:08Z",
+   "burn_age_h": 24.304,
+   "slot": "13:02"
+  },
+  {
+   "mint": "aJP4dDVjNER81nbfS2ErJt76uLTNSP947eFABHSpump",
+   "birth": 1795696971,
+   "birth_utc": "2026-11-26T12:42:51Z",
+   "slots": {
+    "24.25": "2026-11-27T13:04:00Z",
+    "24.33": "2026-11-27T13:04:00Z",
+    "24.4": "2026-11-27T14:04:00Z"
+   },
+   "n_recent": 20,
+   "newest_blockTime": 1795784504,
+   "burn_blockTime": 1795784504,
+   "burn_index": 0,
+   "burn_utc": "2026-11-27T13:01:44Z",
+   "burn_age_h": 24.315,
+   "slot": "13:01"
+  }
+ ]
+}
