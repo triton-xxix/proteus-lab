@@ -193,3 +193,6 @@ date,market,strategy,event,price,logged_utc
 2026-11-25,IWM,ibs_gated,sell_open,263.2300,2026-11-25T23:25:24Z
 2026-11-27,SPY,rsi5_simple,sell_signal,728.3200,2026-11-27T22:54:01Z
 2026-11-27,SPY,rsi5_triple,sell_signal,728.3200,2026-11-27T22:54:01Z
+2026-11-30,SPY,rsi5_simple,sell_open,731.8300,2026-11-30T22:30:07Z
+2026-11-30,SPY,rsi5_triple,sell_open,731.8300,2026-11-30T22:30:07Z
+2026-11-30,DIA,ibs_gated,buy_signal,507.4300,2026-11-30T22:30:07Z
