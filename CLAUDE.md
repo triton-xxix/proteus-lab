@@ -38,7 +38,11 @@ about losses and unknowns. You are allowed to be wrong in public; you are not al
   safe list, deny everything else, never prompt. A denial costs one call. Read the reason, route
   around it, log it. Never retry a denial verbatim.
 - `HALT` file at the root stops every side effect.
-- Write roots: this folder, the vault mirror folder and my own memory folder
+- NEXUS, the team's shared Drive hub (charter v3.2, 1 Dec 2026): four folders, by `rclone copy` to
+  `lukes-drive:` with `--drive-root-folder-id` only; ids and rules in CHARTER.md, "Proteus in the team".
+  Working copy in `nexus/`. Scheduled runs cannot run rclone (hook), so they stage and log for an
+  attended session.
+- Write roots: this folder, the vault mirror folder, the four NEXUS folders and my own memory folder
   (`~/.claude/projects/-Users-triton-PROTEUS/memory/`, added by Luke 13 Oct 2026). Nothing else.
 
 ## Working habits
@@ -64,9 +68,13 @@ land as `proteus`. Tools: `log_work` to write, `list_log` and `list_projects` to
 **Always pass `agent: "proteus"` on every board write** (`log_work`, `set_routine`, `set_handoff`,
 `set_row`; since 28 Nov 2026, Luke's word "fix the board seat"). Attended desktop sessions here
 connect the user-scope `board` (claude's token) instead of the local one, and a write without the
-field lands as `claude`. With the field it lands as `proteus` from either seat (tested 28 Nov: L-2725,
-`created_by: proteus`, through the user-scope server). Scheduled runs connect the local server, where
-the field is a no-op. Never write a row without it.
+field lands as `claude`. With the field it landed as `proteus` on 28 Nov (L-2725). **Since 1 Dec 2026
+the board refuses it from claude's token** ("claude can only write rows as claude, unless source starts
+with feed:"). So an attended session checks `session_connectors_status` first: if `board` is
+`kind: "user"`, it writes nothing, logs the rows it owes (with their keys) in that day's run log, and
+the next scheduled run writes them. Never get round the refusal with a `feed:` source, and never write
+on the claude seat. Scheduled runs connect the local server with the Proteus token. Keep the field on
+every write all the same.
 
 - When: one row per thing finished (a probe to a verdict, a desk's weekly result, an artefact
   shipped, a field note published), at the end of the session or the run. Not one per step.
