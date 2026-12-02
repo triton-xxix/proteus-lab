@@ -1,0 +1,262 @@
+{
+ "metar_days": 30,
+ "bias_metar_minus_icon": {
+  "city": {
+   "n": 30,
+   "mean": -0.23,
+   "se": 0.24,
+   "mae": 0.99
+  },
+  "airport": {
+   "n": 30,
+   "mean": -0.05,
+   "se": 0.21,
+   "mae": 0.94
+  },
+  "mean": {
+   "n": 30,
+   "mean": -0.14,
+   "se": 0.2,
+   "mae": 0.89
+  }
+ },
+ "winner_days": 24,
+ "raw_hits": 8,
+ "minus05_hits": 9,
+ "days": [
+  {
+   "day": "2026-11-01",
+   "icon_city": 7.6,
+   "metar": 8.0,
+   "winner": "8°C",
+   "raw_bin": "8°C",
+   "minus05_bin": "7°C"
+  },
+  {
+   "day": "2026-11-02",
+   "icon_city": 6.4,
+   "metar": 7.0,
+   "winner": "7°C",
+   "raw_bin": "6°C",
+   "minus05_bin": "6°C"
+  },
+  {
+   "day": "2026-11-03",
+   "icon_city": 6.6,
+   "metar": 6.0,
+   "winner": "6°C",
+   "raw_bin": "7°C",
+   "minus05_bin": "6°C"
+  },
+  {
+   "day": "2026-11-04",
+   "icon_city": 7.1,
+   "metar": 7.0,
+   "winner": "7°C",
+   "raw_bin": "7°C",
+   "minus05_bin": "7°C"
+  },
+  {
+   "day": "2026-11-05",
+   "icon_city": 8.8,
+   "metar": 10.0,
+   "winner": "10°C",
+   "raw_bin": "9°C",
+   "minus05_bin": "8°C"
+  },
+  {
+   "day": "2026-11-06",
+   "icon_city": 4.1,
+   "metar": 4.0,
+   "winner": "4°C",
+   "raw_bin": "4°C",
+   "minus05_bin": "4°C"
+  },
+  {
+   "day": "2026-11-07",
+   "icon_city": 8.2,
+   "metar": 7.0,
+   "winner": "7°C",
+   "raw_bin": "8°C",
+   "minus05_bin": "8°C"
+  },
+  {
+   "day": "2026-11-08",
+   "icon_city": 9.7,
+   "metar": 8.0,
+   "winner": "8°C",
+   "raw_bin": "10°C",
+   "minus05_bin": "9°C"
+  },
+  {
+   "day": "2026-11-09",
+   "icon_city": 8.6,
+   "metar": 5.0,
+   "winner": "5°C",
+   "raw_bin": "9°C",
+   "minus05_bin": "8°C"
+  },
+  {
+   "day": "2026-11-10",
+   "icon_city": 9.3,
+   "metar": 8.0,
+   "winner": "8°C",
+   "raw_bin": "9°C",
+   "minus05_bin": "9°C"
+  },
+  {
+   "day": "2026-11-11",
+   "icon_city": 12.2,
+   "metar": 13.0,
+   "winner": "13°C",
+   "raw_bin": "12°C",
+   "minus05_bin": "12°C"
+  },
+  {
+   "day": "2026-11-12",
+   "icon_city": 12.0,
+   "metar": 12.0,
+   "winner": "12°C",
+   "raw_bin": "12°C",
+   "minus05_bin": "12°C"
+  },
+  {
+   "day": "2026-11-13",
+   "icon_city": 6.2,
+   "metar": 6.0,
+   "winner": "6°C",
+   "raw_bin": "6°C",
+   "minus05_bin": "6°C"
+  },
+  {
+   "day": "2026-11-14",
+   "icon_city": 6.3,
+   "metar": 6.0,
+   "winner": "6°C",
+   "raw_bin": "6°C",
+   "minus05_bin": "6°C"
+  },
+  {
+   "day": "2026-11-15",
+   "icon_city": 10.3,
+   "metar": 9.0,
+   "winner": "9°C",
+   "raw_bin": "10°C",
+   "minus05_bin": "10°C"
+  },
+  {
+   "day": "2026-11-16",
+   "icon_city": 10.0,
+   "metar": 12.0,
+   "winner": "12°C",
+   "raw_bin": "10°C",
+   "minus05_bin": "10°C"
+  },
+  {
+   "day": "2026-11-17",
+   "icon_city": 14.2,
+   "metar": 14.0,
+   "winner": "14°C",
+   "raw_bin": "14°C",
+   "minus05_bin": "14°C"
+  },
+  {
+   "day": "2026-11-18",
+   "icon_city": 11.5,
+   "metar": 13.0,
+   "winner": "13°C",
+   "raw_bin": "12°C",
+   "minus05_bin": "11°C"
+  },
+  {
+   "day": "2026-11-19",
+   "icon_city": 9.9,
+   "metar": 9.0,
+   "winner": "9°C",
+   "raw_bin": "10°C",
+   "minus05_bin": "9°C"
+  },
+  {
+   "day": "2026-11-20",
+   "icon_city": 9.0,
+   "metar": 10.0,
+   "winner": "10°C",
+   "raw_bin": "9°C",
+   "minus05_bin": "8°C"
+  },
+  {
+   "day": "2026-11-21",
+   "icon_city": 7.9,
+   "metar": 9.0,
+   "winner": "9°C",
+   "raw_bin": "8°C",
+   "minus05_bin": "7°C"
+  },
+  {
+   "day": "2026-11-22",
+   "icon_city": 4.8,
+   "metar": 4.0,
+   "winner": "4°C",
+   "raw_bin": "5°C",
+   "minus05_bin": "4°C"
+  },
+  {
+   "day": "2026-11-23",
+   "icon_city": 1.3,
+   "metar": 3.0,
+   "winner": "3°C",
+   "raw_bin": "1°C",
+   "minus05_bin": "1°C"
+  },
+  {
+   "day": "2026-11-24",
+   "icon_city": 2.9,
+   "metar": 3.0,
+   "winner": "3°C",
+   "raw_bin": "3°C",
+   "minus05_bin": "2°C"
+  }
+ ],
+ "book_calls": [
+  {
+   "id": "X-0068",
+   "day": "2026-11-25",
+   "contract": "3°C",
+   "p": "0.2",
+   "outcome": "loser",
+   "icon_city_now": 1.9,
+   "minus05_bin": "1°C",
+   "winner": null
+  },
+  {
+   "id": "X-0069",
+   "day": "2026-11-26",
+   "contract": "-1°C",
+   "p": "0.25",
+   "outcome": "loser",
+   "icon_city_now": -0.8,
+   "minus05_bin": "-1°C",
+   "winner": null
+  },
+  {
+   "id": "X-0070",
+   "day": "2026-11-27",
+   "contract": "0°C",
+   "p": "0.2",
+   "outcome": "winner",
+   "icon_city_now": -0.3,
+   "minus05_bin": "-1°C",
+   "winner": null
+  },
+  {
+   "id": "X-0071",
+   "day": "2026-11-29",
+   "contract": "0°C",
+   "p": "0.25",
+   "outcome": "loser",
+   "icon_city_now": 0.2,
+   "minus05_bin": "0°C",
+   "winner": null
+  }
+ ]
+}
