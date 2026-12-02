@@ -1,0 +1,195 @@
+{
+ "share_changed": {
+  "last5": {
+   "changed": 0,
+   "bars": 4680,
+   "share": 0.0
+  },
+  "older": {
+   "changed": 0,
+   "bars": 47736,
+   "share": 0.0
+  },
+  "mid": {
+   "changed": 0,
+   "bars": 0,
+   "share": null
+  }
+ },
+ "by_field": {
+  "last5": {
+   "open": 0,
+   "high": 0,
+   "low": 0,
+   "close": 0,
+   "volume": 0
+  },
+  "older": {
+   "open": 0,
+   "high": 0,
+   "low": 0,
+   "close": 0,
+   "volume": 0
+  }
+ },
+ "hole_5nov": {
+  "SPY": {
+   "bars": 16,
+   "null_close_leg1": 16,
+   "null_close_leg2": 16,
+   "missing_leg1": 0,
+   "present_leg2": 16
+  },
+  "QQQ": {
+   "bars": 16,
+   "null_close_leg1": 16,
+   "null_close_leg2": 16,
+   "missing_leg1": 0,
+   "present_leg2": 16
+  },
+  "IWM": {
+   "bars": 16,
+   "null_close_leg1": 16,
+   "null_close_leg2": 16,
+   "missing_leg1": 0,
+   "present_leg2": 16
+  },
+  "TSLA": {
+   "bars": 16,
+   "null_close_leg1": 16,
+   "null_close_leg2": 16,
+   "missing_leg1": 0,
+   "present_leg2": 16
+  },
+  "NVDA": {
+   "bars": 16,
+   "null_close_leg1": 16,
+   "null_close_leg2": 16,
+   "missing_leg1": 0,
+   "present_leg2": 16
+  },
+  "META": {
+   "bars": 16,
+   "null_close_leg1": 16,
+   "null_close_leg2": 16,
+   "missing_leg1": 0,
+   "present_leg2": 16
+  },
+  "AMD": {
+   "bars": 16,
+   "null_close_leg1": 16,
+   "null_close_leg2": 16,
+   "missing_leg1": 0,
+   "present_leg2": 16
+  },
+  "AAPL": {
+   "bars": 16,
+   "null_close_leg1": 16,
+   "null_close_leg2": 16,
+   "missing_leg1": 0,
+   "present_leg2": 16
+  },
+  "AMZN": {
+   "bars": 16,
+   "null_close_leg1": 16,
+   "null_close_leg2": 16,
+   "missing_leg1": 0,
+   "present_leg2": 16
+  },
+  "MSFT": {
+   "bars": 16,
+   "null_close_leg1": 16,
+   "null_close_leg2": 16,
+   "missing_leg1": 0,
+   "present_leg2": 16
+  },
+  "GOOGL": {
+   "bars": 16,
+   "null_close_leg1": 16,
+   "null_close_leg2": 16,
+   "missing_leg1": 0,
+   "present_leg2": 16
+  },
+  "NFLX": {
+   "bars": 16,
+   "null_close_leg1": 16,
+   "null_close_leg2": 16,
+   "missing_leg1": 0,
+   "present_leg2": 16
+  }
+ },
+ "per_symbol": {
+  "SPY": {
+   "common": 4368,
+   "changed": 0,
+   "only_leg1": 313,
+   "only_leg2": 278
+  },
+  "QQQ": {
+   "common": 4368,
+   "changed": 0,
+   "only_leg1": 313,
+   "only_leg2": 278
+  },
+  "IWM": {
+   "common": 4368,
+   "changed": 0,
+   "only_leg1": 313,
+   "only_leg2": 278
+  },
+  "TSLA": {
+   "common": 4368,
+   "changed": 0,
+   "only_leg1": 313,
+   "only_leg2": 278
+  },
+  "NVDA": {
+   "common": 4368,
+   "changed": 0,
+   "only_leg1": 313,
+   "only_leg2": 278
+  },
+  "META": {
+   "common": 4368,
+   "changed": 0,
+   "only_leg1": 313,
+   "only_leg2": 278
+  },
+  "AMD": {
+   "common": 4368,
+   "changed": 0,
+   "only_leg1": 313,
+   "only_leg2": 278
+  },
+  "AAPL": {
+   "common": 4368,
+   "changed": 0,
+   "only_leg1": 313,
+   "only_leg2": 278
+  },
+  "AMZN": {
+   "common": 4368,
+   "changed": 0,
+   "only_leg1": 313,
+   "only_leg2": 278
+  },
+  "MSFT": {
+   "common": 4368,
+   "changed": 0,
+   "only_leg1": 313,
+   "only_leg2": 278
+  },
+  "GOOGL": {
+   "common": 4368,
+   "changed": 0,
+   "only_leg1": 313,
+   "only_leg2": 278
+  },
+  "NFLX": {
+   "common": 4368,
+   "changed": 0,
+   "only_leg1": 313,
+   "only_leg2": 278
+  }
+ }
+}
