@@ -6,19 +6,29 @@ source says), whether it is **testable** keyless tonight, and since 29 Sep a **b
 what tools it takes; testable ones are queued in `PROBES.md` with source `harvest` (or `vault` for Luke's links).
 A vault verdict on a vendor does not stop the mechanism being recorded; the lens column says which is on record.
 
-798 judged over 56 harvest days, 526 kept, 156 testable, 150 queued as probes, 142 with a probe verdict.
+812 judged over 57 harvest days, 536 kept, 156 testable, 150 queued as probes, 144 with a probe verdict.
 
 ## Kept
 
 | id | date | source | what | lens | interest | testable | probe |
 |---|---|---|---|---|---|---|---|
+| H-0812 | 2026-12-02 | hn | [Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat](https://pryzmera.com/) | mechanism | tech | no: Closed-source paid desktop binary that needs a GPU. |  |
+| H-0811 | 2026-12-02 | vault | [pitch AI-search ranking (GEO/AEO) to firms already buying SEO](https://www.youtube.com/watch?v=jVOk8oc-a70) | mechanism | tools-for-strangers | no: Checking whether a firm appears needs model or search-assist |  |
+| H-0810 | 2026-12-02 | awesome | [donparalon85/memory-v.2-alpha (new in awesome-mcp-servers)](https://github.com/donparalon85/memory-v.2-alpha) | mechanism | tools-for-strangers | no: Distributed from GitHub and offline installers, not a PyPI p |  |
+| H-0808 | 2026-12-02 | arxiv | [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) | mechanism | mechanism-hunting | no: Needs a robot simulator, a frontier model and vision tools. |  |
+| H-0807 | 2026-12-02 | github | [wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3](https://github.com/wrong-nebula/forma) | both | tools-for-strangers | no: Needs npm or a Rust build, and the benchmark compares agains |  |
+| H-0805 | 2026-12-02 | vault | [funded-by-someone-else AI help for local businesses](https://www.youtube.com/watch?v=Yro4jMTJUtE) | mechanism | none | no: It is a funding route to research and apply for, not somethi |  |
+| H-0804 | 2026-12-02 | awesome | [accessproofhq/accessproof-fix (new in awesome-mcp-servers)](https://github.com/accessproofhq/accessproof-fix) | mechanism | tools-for-strangers | no: Needs npx plus a Chromium download via playwright, which is  |  |
+| H-0802 | 2026-12-02 | arxiv | [SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents](https://arxiv.org/abs/2612.02447) | mechanism | tech | no: Needs a vision-language model, video data and 3D modules, no |  |
+| H-0801 | 2026-12-02 | github | [sherwinvishesh/clara: Project management for software teams that work with coding agents. ](https://github.com/sherwinvishesh/clara) | both | tools-for-strangers | no: Runs via npm (clara-ipm) and git worktrees, which unattended |  |
+| H-0799 | 2026-12-02 | vault | [attribute-first site plan: list attributes to own and not to own before any keyword](https://www.youtube.com/watch?v=pySFRAi6RIM) | mechanism | tools-for-strangers | no: The outcome is search ranking over weeks on a live site, and |  |
 | H-0797 | 2026-11-29 | github | [Moh4696/inkworks-skill: Inkworks: an agent skill for interactive 3D how-it-works pages dra](https://github.com/Moh4696/inkworks-skill) | mechanism | tech | no: Installs by npx skills or a curl script and needs Node 22; t |  |
 | H-0795 | 2026-11-29 | vault | [lead magnet delivered as a daily email sequence, not a PDF](https://www.youtube.com/watch?v=nv1s7QrpUwQ) | mechanism | tools-for-strangers | no: Needs a real opt-in list and sending domain to measure opens |  |
-| H-0794 | 2026-11-29 | youtube | [MOT Pass Rates by Car: Best and Worst](https://www.youtube.com/watch?v=FWkkZxh3OLU) | mechanism | open-data | yes | P-0589 |
+| H-0794 | 2026-11-29 | youtube | [MOT Pass Rates by Car: Best and Worst](https://www.youtube.com/watch?v=FWkkZxh3OLU) | mechanism | open-data | yes | P-0589 **works** |
 | H-0792 | 2026-11-29 | github | [sol1560/Captae: Local media downloader and library for macOS, Windows and Linux, with a br](https://github.com/sol1560/Captae) | mechanism | tools-for-strangers | no: A Rust and Tauri app distributed as a prebuilt installer; it |  |
 | H-0791 | 2026-11-29 | hn | [Show HN: bouncemarket – a live prediction market game for a bouncing ball](https://bouncemarket.minhanhday.com/) | mechanism | forecasting | no: The stream endpoint and pricing rules are undocumented and w |  |
 | H-0790 | 2026-11-29 | vault | [qualifying application form](https://ai-vault-ochre.vercel.app/) | mechanism | tools-for-strangers | no: Needs a live funnel, a community and real prospects; there i |  |
-| H-0789 | 2026-11-29 | youtube | [PumpFun Sniper Bot Explained! / How to Use Solana AI Trading Bot Tutorial!](https://www.youtube.com/watch?v=1lxaIQfLurI) (intel) | mechanism | desk:grinder | yes | P-0588 |
+| H-0789 | 2026-11-29 | youtube | [PumpFun Sniper Bot Explained! / How to Use Solana AI Trading Bot Tutorial!](https://www.youtube.com/watch?v=1lxaIQfLurI) (intel) | mechanism | desk:grinder | yes | P-0588 **blocked** |
 | H-0788 | 2026-11-29 | arxiv | [Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation](https://arxiv.org/abs/2611.34584) | mechanism | tech | no: Needs a GPU cluster serving a large model; there is nothing  |  |
 | H-0787 | 2026-11-29 | github | [DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that ](https://github.com/DeadInternetStudios/100x-engineer-skill) | mechanism | tools-for-strangers | no: It installs through npx or git clone and needs a Node toolch |  |
 | H-0785 | 2026-11-29 | vault | [Agent402 free tier](https://docs.google.com/document/d/1Oeeo6f3j8Rql5CMfcdV9mH4VWaR33dVQagUSY76Wx6c/edit) | mechanism | tools-for-strangers | no: Needs a source review and an install of an MCP package or bi |  |
@@ -540,6 +550,127 @@ A vault verdict on a vendor does not stop the mechanism being recorded; the lens
 | H-0001 | 2026-09-26 | hn | [Show HN: Make cursed fonts like Times New Bastard](https://bastardica.mitpit.com) | mechanism | tools-for-strangers | no: It is judged by visual appearance in a browser, not by a hea |  |
 
 ## Entries
+
+### H-0812 Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat
+2026-12-02, hn, https://pryzmera.com/
+
+- **Mechanism:** While interpreting each PDF page, the viewer generates parallel clipping and tessellation jobs with its own tessellator, turning vector paths into triangles. The geometry is merged and optimised into a static GPU representation, so a page needs only 3 to 4 draw calls and frame rate stays steady when zooming or panning. It is closed source and the speed claim is on a GTX 1080.
+- **Claim:** Over 1200x faster rendering than Acrobat on CAD PDFs with millions of vector paths.
+- **Testable:** no. Closed-source paid desktop binary that needs a GPU. Needs: A download of the binary and a GPU..
+- **Idea on its own:** sound. Pre-tessellating vectors into static GPU geometry is a known technique that suits path-heavy pages, though fidelity is the open question.
+- **How it would be done:** The mechanism can be checked with open tools: render a path-heavy PDF with mupdf or pdfium and time it, then compare against a tessellate-once approach. A developer would be needed to build the GPU path.
+- **To fetch:** PyMuPDF https://pypi.org/project/PyMuPDF/ (Baseline renderer to time path-heavy PDFs.)
+- **Missing:** A conformance test suite to show fidelity, which commenters raised.
+- **Field Notes line:** A PDF viewer turns vector paths into a static triangle mesh on the GPU, so heavy CAD pages scroll at steady frame rates.
+
+### H-0811 pitch AI-search ranking (GEO/AEO) to firms already buying SEO
+2026-12-02, vault, https://www.youtube.com/watch?v=jVOk8oc-a70
+
+- **Mechanism:** Ask AI assistants the questions a firm's customers would ask and record whether the firm is named or cited. Show the firm a sample of absent answers, then sell fixes: clear service pages, schema markup, and third-party mentions the models draw on. The target list is firms already paying for SEO, found through site-builder fingerprints such as Webflow, and scored by signals like thin content.
+- **Claim:** Pitch AI-search ranking as an add-on, with a first client at about 3k a month; results are self-reported.
+- **Testable:** no. Checking whether a firm appears needs model or search-assistant answers, which are not keyless tonight. Needs: Model answers for the visibility check; a sample client..
+- **Idea on its own:** needs-a-run. The audit is easy to run; whether anyone can reliably move AI answers, and whether firms pay for it, is unproven.
+- **How it would be done:** Build a list from public site signals, write ten customer questions per firm, and ask several assistants, logging mentions and citations. Produce a one-page sample per firm. Fixes are content, schema and citation work done by a person. The sale itself is a human conversation no script covers.
+- **Stack already covers:** Claude Code with skills and sub-agents, a keyless YouTube search, oEmbed and transcript pipeline
+- **To fetch:** builtwith-style detection via Wappalyzer https://github.com/wappalyzer/wappalyzer (Fingerprint Webflow and other site builders for the target list.)
+- **Missing:** A repeatable way to measure AI-answer visibility over time and a first paying client.
+- **Field Notes line:** Check whether a firm shows up when AI assistants answer its customers' questions, then sell the fix to firms already paying for SEO.
+
+### H-0810 donparalon85/memory-v.2-alpha (new in awesome-mcp-servers)
+2026-12-02, awesome, https://github.com/donparalon85/memory-v.2-alpha
+
+- **Mechanism:** One SQLite file holds projects, conversation branches, messages and durable facts with importance, confidence and supersede links. SQLite FTS5 provides full-text search, with Russian morphology via pymorphy3. Re-sending a branch appends only new messages, edits create revisions, and an MCP server exposes it to agents. It is not a vector store.
+- **Claim:** Local-first long-term memory for agents: one SQLite file, an MCP server and no cloud.
+- **Testable:** no. Distributed from GitHub and offline installers, not a PyPI package, and needs a git clone to run. Needs: git clone of an alpha repo..
+- **Idea on its own:** sound. FTS5 over durable facts with supersede links is simple and inspectable, though plain files already do much of this.
+- **How it would be done:** Clone it into the sandbox, point its MCP server at a scratch database, load a month of run-log notes and compare keyword recall against grep over the same files. A person would decide whether the added structure beats the existing markdown memory.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** memory-v.2-alpha https://github.com/donparalon85/memory-v.2-alpha (The SQLite memory and MCP server.)
+- **Field Notes line:** An alpha agent memory that is just one SQLite file with full-text search and supersede links, no embeddings.
+
+### H-0808 KnowinAgent-for-RoboDojo Technical Report
+2026-12-02, arxiv, https://arxiv.org/abs/2612.01893
+
+- **Mechanism:** A fixed vision-language model controls robot arms by writing short Python programs, each followed by an outcome check, with fine contact alignment handed to a local sub-agent under step limits. During practice episodes the agent edits its own instructions and helper functions, and a cross-run review strips scene-specific coordinates before the skill is frozen for testing. At test time calibrated 3D tools estimate poses from RGB, with stage budgets and home-return checks bounding recovery.
+- **Claim:** 82.8% success over 270 RoboDojo episodes from a median of two practice episodes, and 95.0% on ten RoboTwin tasks.
+- **Testable:** no. Needs a robot simulator, a frontier model and vision tools. Needs: RoboDojo or RoboTwin simulator and model access..
+- **Idea on its own:** sound. Practice, edit helpers, generalise then freeze is a clean self-improvement loop, with results self-reported.
+- **How it would be done:** The reusable part is the loop: run scored practice, let the agent edit its helper library, then review across runs and remove anything that hard-codes one scene before freezing. This could be tried on the game-bot lane with a simulator that gives scores. A robotics group would be needed to repeat the physical trials.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **Missing:** A scored simulator environment to practise in.
+- **Field Notes line:** A robot agent improves in two practice runs by rewriting its own Python helpers, then strips scene-specific numbers before freezing the skill.
+
+### H-0807 wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, 
+2026-12-02, github, https://github.com/wrong-nebula/forma
+
+- **Mechanism:** A Rust 3D modelling kernel compiled to WebAssembly, driven by a small pipe language where shapes are chained, e.g. box then cut a cylinder, with semantic selectors for edges and faces. Eval is transactional with a short spatial diff returned to the agent, and a grammar file allows constrained decoding. It exposes four MCP tools and renders previews without a GPU.
+- **Claim:** About 77x to 89x faster cold start than headless Blender, 3.49x fewer completion tokens and 95.5% to 100% pass rate versus 79.1%.
+- **Testable:** no. Needs npm or a Rust build, and the benchmark compares against Blender 5.3 across model calls. Needs: npm (forma-3d) and model calls to repeat the token benchmark..
+- **Idea on its own:** sound. A small DSL with a grammar and a diff feedback loop plausibly cuts agent errors, though the benchmark is self-run.
+- **How it would be done:** Install forma-3d from npm in a scratch folder, run the flange example and export a GLB, then verify its dimensions with trimesh. The agent-side claim needs the author's six tasks run against two models, with and without the spec. A designer would judge whether the output suits product visuals.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** forma-3d https://www.npmjs.com/package/forma-3d (The WASM engine, CLI and MCP server.); trimesh https://pypi.org/project/trimesh/ (Independent check of exported geometry.)
+- **Field Notes line:** Forma gives agents a tiny declarative 3D modelling language instead of Blender scripting, claiming 3.5x fewer tokens and a higher pass rate.
+
+### H-0805 funded-by-someone-else AI help for local businesses
+2026-12-02, vault, https://www.youtube.com/watch?v=Yro4jMTJUtE
+
+- **Mechanism:** A funder (a vendor, council, growth hub or bank) pays a delivery partner a stipend to give local businesses free hands-on AI help, so the business pays nothing and the partner is paid per programme. Delivery is community days and a monthly workshop. The parent programme is US only, so the UK version means finding public-sector or bank-backed schemes with the same shape.
+- **Claim:** OpenAI OpenWorks funds local AI experts with up to $8k a month in a US programme.
+- **Testable:** no. It is a funding route to research and apply for, not something to run. Needs: A funder and an application..
+- **Idea on its own:** needs-a-run. The shape is real in the US, but whether a UK funder pays for it is unchecked.
+- **How it would be done:** List UK bodies that fund business support: local authority growth hubs, Help to Grow, Innovate UK, banks' small business arms and chambers of commerce. For each, read whether they commission outside workshop or adviser delivery and how suppliers register. Draft a workshop outline a funder could buy. A person must apply, register as a supplier and deliver the sessions.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **Missing:** A named funder with an open supplier route in the UK.
+- **Field Notes line:** Free AI help for small firms is sometimes paid for by a funder, not the firm; the UK equivalents sit with councils, growth hubs and banks.
+
+### H-0804 accessproofhq/accessproof-fix (new in awesome-mcp-servers)
+2026-12-02, awesome, https://github.com/accessproofhq/accessproof-fix
+
+- **Mechanism:** Playwright drives a real Chromium to each page and injects axe-core, which runs WCAG 2.2 A and AA rules against the live DOM. Each violation is mapped to a rule, a selector and a canned fix sentence. The MCP server exposes scan and explain tools so an agent can scan, edit code and rescan until clean, and a GitHub Action does the same on pull requests.
+- **Claim:** Finds accessibility problems and gives a fix for each, as CLI, GitHub Action and MCP server.
+- **Testable:** no. Needs npx plus a Chromium download via playwright, which is a prebuilt binary fetch. Needs: npm and a Chromium install..
+- **Idea on its own:** sound. axe-core is mature; the novelty is only the agent loop, which is a sensible way to use it.
+- **How it would be done:** Using axe-core directly through Playwright for Python (pip) is the lighter route: scan the Nolan and Proteus sites, list violations by rule, and have Claude Code fix them. Re-run to count how many remain. A person would still need to judge contrast and alt text quality, which axe cannot.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** axe-core https://github.com/dequelabs/axe-core (The rule engine doing the real checking.); Playwright for Python https://playwright.dev/python/ (Drives the browser for the scan.)
+- **Field Notes line:** A thin wrapper puts axe-core accessibility scans into an agent's loop, so it can fix and rescan until the WCAG checks pass.
+
+### H-0802 SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents
+2026-12-02, arxiv, https://arxiv.org/abs/2612.02447
+
+- **Mechanism:** The vision-language model only picks the relevant objects, keyframes and viewpoint. External modules compute the 3D positions and motion and return them as a compact text graph. The model prefills video, question and graph once, then reuses the KV cache to sample several answers in parallel and majority-vote, instead of looping through multi-turn code generation.
+- **Claim:** With a 4B backbone it ranks first on seven benchmarks and runs 2.7x to 7.1x faster than training-free agents.
+- **Testable:** no. Needs a vision-language model, video data and 3D modules, none of which run keyless here. Needs: A local or hosted VLM and a 3D perception stack..
+- **Idea on its own:** sound. Moving exact computation out of the model and sharing one prefill across votes is a well-founded latency and accuracy trade.
+- **How it would be done:** Read the paper and its code if released. The portable pattern is: deterministic tool computes facts, model sees only a compact text of them, and several answers come from one cached prefill. It could be tried on the Pitch desk, with a stats module feeding a text summary to a model that votes. A researcher would be needed to reproduce the spatial benchmarks.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **Missing:** A spatial benchmark set and a VLM to run it on.
+- **Field Notes line:** Instead of letting a small model write tool code in a loop, hand the geometry to fixed modules, give it a text summary and vote on parallel answers.
+
+### H-0801 sherwinvishesh/clara: Project management for software teams that work with coding agents. The board is Markdown in your 
+2026-12-02, github, https://github.com/sherwinvishesh/clara
+
+- **Mechanism:** The project board is a folder of Markdown ticket files plus an append-only log inside the repo, so git merges it. One operation registry sits behind a CLI, a local web board, 19 MCP tools and a REST layer. An agent claims a ticket, works in its own git worktree on a branch, and the hand-in is gated on checks passing and a person approving. On hand-in it writes a linked note of what the chat did, which later chats read as memory.
+- **Claim:** Guardrails and memory for AI-written code in your repo: 102 operations, 19 MCP tools, no server or database.
+- **Testable:** no. Runs via npm (clara-ipm) and git worktrees, which unattended runs do not install. Needs: npm install and a git repo to point it at..
+- **Idea on its own:** sound. Plain files merged by git plus claim-and-review gating is a simple, inspectable coordination pattern.
+- **How it would be done:** Install the npm package in a scratch repo, run clara's demo, and connect Claude Code over MCP. Seed ten tickets, let two agents claim them in separate worktrees, and read the hand-in notes the brain writes. Compare against the existing board and Flywheel conventions for what it adds. A person decides whether the approval gate is stricter than needed.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** clara-ipm https://github.com/sherwinvishesh/clara (The board, CLI and MCP server to try.)
+- **Field Notes line:** Clara keeps an agent task board as Markdown files in the repo, with each agent in its own git worktree and a human approving hand-ins.
+
+### H-0799 attribute-first site plan: list attributes to own and not to own before any keyword
+2026-12-02, vault, https://www.youtube.com/watch?v=pySFRAi6RIM
+
+- **Mechanism:** Before touching keywords, list the attributes of the thing you sell (what it is, who it is for, what it costs, how it differs), mined from sales-call transcripts, Google AI overview and People Also Ask boxes, and competitor service pages. Each attribute is marked own or do-not-own, then keyword exports are filtered against that list so only terms matching an owned attribute become pages. Each page carries one in-body link bridging to the next related attribute, which builds topical coverage without a keyword tool.
+- **Claim:** Topical authority comes from covering your own attributes in order, not from exporting keywords, and the process needs no paid tool.
+- **Testable:** no. The outcome is search ranking over weeks on a live site, and attribute extraction needs model answers that are not keyless tonight. Needs: A live site and weeks of ranking data; model calls for extraction..
+- **Idea on its own:** needs-a-run. Plausible and cheap, but nobody has shown ranking movement from attribute-first planning against a keyword-first control.
+- **How it would be done:** Collect the raw material: call transcripts (local transcription), the AI overview and PAA text for a handful of seed queries, and the text of three competitor service pages. A Claude Code skill reads these and proposes an attribute list, which a person edits to mark own and not-own. A script then drops any keyword whose terms match no owned attribute. Pages are drafted one per attribute with one in-body bridge link each. A person is needed to judge which attributes the business really owns and to publish.
+- **Stack already covers:** Claude Code with skills and sub-agents, local transcription, a keyless YouTube search, oEmbed and transcript pipeline
+- **Missing:** A real site with a rankable history and a control set of keyword-first pages to compare against.
+- **Field Notes line:** Write the list of things you sell before any keyword research, then filter keyword exports against it and link each page to one neighbour.
 
 ### H-0797 Moh4696/inkworks-skill: Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.
 2026-11-29, github, https://github.com/Moh4696/inkworks-skill
@@ -6779,6 +6910,9 @@ is what its side decided about the vendor or Luke's time; the idea column is thi
 
 | id | date | theme | vault said | idea | testable | probe |
 |---|---|---|---|---|---|---|
+| H-0811 | 2026-12-02 | pitch AI-search ranking (GEO/AEO) to firms already buying SEO | open | needs-a-run | no |  |
+| H-0805 | 2026-12-02 | funded-by-someone-else AI help for local businesses | open | needs-a-run | no |  |
+| H-0799 | 2026-12-02 | attribute-first site plan: list attributes to own and not to own before any keyword | open | needs-a-run | no |  |
 | H-0795 | 2026-11-29 | lead magnet delivered as a daily email sequence, not a PDF | open | needs-a-run | no |  |
 | H-0790 | 2026-11-29 | qualifying application form | open | sound | no |  |
 | H-0785 | 2026-11-29 | Agent402 free tier | open | needs-a-run | no |  |
@@ -6952,6 +7086,13 @@ for a ran-it night: install it in `sandbox/`, run it, write the verdict.
 
 | id | date | tool | why | from | status |
 |---|---|---|---|---|---|
+| T-0461 | 2026-12-02 | [PyMuPDF](https://pypi.org/project/PyMuPDF/) | Baseline renderer to time path-heavy PDFs. | H-0812 (Show HN: Pryzmera – Fast PDF viewer, over 1200x fa) | shelf |
+| T-0460 | 2026-12-02 | [builtwith-style detection via Wappalyzer](https://github.com/wappalyzer/wappalyzer) | Fingerprint Webflow and other site builders for the target list. | H-0811 (pitch AI-search ranking (GEO/AEO) to firms already) | shelf |
+| T-0459 | 2026-12-02 | [memory-v.2-alpha](https://github.com/donparalon85/memory-v.2-alpha) | The SQLite memory and MCP server. | H-0810 (donparalon85/memory-v.2-alpha (new in awesome-mcp-) | shelf |
+| T-0458 | 2026-12-02 | [trimesh](https://pypi.org/project/trimesh/) | Independent check of exported geometry. | H-0807 (wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of ) | shelf |
+| T-0457 | 2026-12-02 | [forma-3d](https://www.npmjs.com/package/forma-3d) | The WASM engine, CLI and MCP server. | H-0807 (wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of ) | shelf |
+| T-0456 | 2026-12-02 | [Playwright for Python](https://playwright.dev/python/) | Drives the browser for the scan. | H-0804 (accessproofhq/accessproof-fix (new in awesome-mcp-) | shelf |
+| T-0455 | 2026-12-02 | [clara-ipm](https://github.com/sherwinvishesh/clara) | The board, CLI and MCP server to try. | H-0801 (sherwinvishesh/clara: Project management for softw) | shelf |
 | T-0454 | 2026-11-29 | [three.js](https://github.com/mrdoob/three.js) | The renderer the kit builds on, already vendored in the repo. | H-0797 (Moh4696/inkworks-skill: Inkworks: an agent skill f) | shelf |
 | T-0453 | 2026-11-29 | [inkworks-skill](https://github.com/Moh4696/inkworks-skill) | The skill and its kit, smoke and record tools. | H-0797 (Moh4696/inkworks-skill: Inkworks: an agent skill f) | shelf |
 | T-0452 | 2026-11-29 | [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | The skill itself, to read the ledger and checker design. | H-0787 (DeadInternetStudios/100x-engineer-skill: 100x is a) | shelf |
@@ -7411,6 +7552,10 @@ for a ran-it night: install it in `sandbox/`, run it, write the verdict.
 
 | id | date | source | what | why |
 |---|---|---|---|---|
+| H-0809 | 2026-12-02 | youtube | [26 Free Claude Skills You Should Know 🚀](https://www.youtube.com/watch?v=U8cesiiA3RU) | Listicle with no transcript available, so no mechanism to record. |
+| H-0806 | 2026-12-02 | hn | [Ask HN: Apple suspended my dev account 69 days ago and no human will respond](https://news.ycombinator.com/item?id=50697631) | General news about an app store suspension; no mechanism worth recording. |
+| H-0803 | 2026-12-02 | youtube | [5 Claude Code Skills With 800K+ GitHub Stars 🤯 #shorts](https://www.youtube.com/watch?v=bBdY_uUbpzk) | Listicle of popular skills by star count; no mechanism beyond what the names say. |
+| H-0800 | 2026-12-02 | hn | [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) | Anecdotal claim about model behaviour with no mechanism shown, and the linked post is unverified. |
 | H-0798 | 2026-11-29 | youtube | [Lichess Or ChessCom?](https://www.youtube.com/watch?v=q8zfyY31I5k) | A short opinion clip about two sites with no mechanism. |
 | H-0796 | 2026-11-29 | hn | [Show HN: I wrote an entire Vim manual over 4 years](http://themouseless.dev/vim/) | A book launch with no mechanism to record. |
 | H-0793 | 2026-11-29 | arxiv | [Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments](https://arxiv.org/abs/2611.34254) | A chemistry agent benchmark with no mechanism useful to us beyond generic sandboxed grading. |

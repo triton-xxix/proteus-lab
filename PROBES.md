@@ -9,7 +9,7 @@ interactive session).
 
 Verdicts so far: 481 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 
-## Queue (13 open)
+## Queue (15 open)
 
 | id | what | source | needs | after | attempts | est |
 |---|---|---|---|---|---|---|
@@ -26,6 +26,8 @@ Verdicts so far: 481 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 | P-0486 | London City and Le Bourget on 30 days: re-run P-0484 cities.py and P-0485 icon.py for 1 to 30 Nov; is ICON still cold on low-cloud mornings at EGLC? | desk | none | 2026-12-01 | 0 | 20 min |
 | P-0582 | Yahoo 5-minute bar revisions, leg two (re-run of P-0574, blocked on the clock in Trials 27 Nov): run experiments/2026-11-26-P-0573/pull.py into a leg2 folder, diff bars by timestamp against leg1, changed share last five sessions v older than a week, and is the 5 Nov 17:15-18:30Z hole filled | desk | none | 2026-11-28 | 0 | 15 min |
 | P-0590 | P-0588 replay: does the launch-buy +25pc ladder with a -10pc stop beat zero after costs on the 66 pump-fun launches saved 29 Nov 00:13Z (sniper.py, 1 h horizon, random-entry control)? | desk | none | 2026-12-01 | 0 | 20 min |
+| P-0591 | D-031 read: E-020 Gap fade 0.5% on its registered sessions 23 24 25 27 30 Nov; scan.py never holds 27 Nov (half day), so read per-session trades from tag 2026-12-02 without 1 Dec and say what 27 Nov holds; W1 on 23-25,30 Nov,1 Dec was +29.08% v control -0.02% | desk | none |  | 0 | 20 min |
+| P-0592 | Split scan.py's crypto Asian range sweep fade by a 20-day EMA trend (with v against), the test arXiv 2610.35887 says carries the AMD signal on NQ; three weeks, luck figure, costs in | desk | none |  | 0 | 20 min |
 
 ## Verdicts (572)
 
