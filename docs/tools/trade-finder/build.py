@@ -61,6 +61,13 @@ src_of = {r["website"]: r["source"] for r in WIDE["rows"] if r["website"]}
 show = [r for r in HC2 if src_of.get(r["website"], "").startswith("shop=bathroom")]
 p_show, n_show = sum(map(passed, show)), len(show)
 ws = WIDE["summary"]
+# 2 Dec: the Companies House bulk file as a firm list, and the OSM rows matched against it
+CHL = json.load(open(os.path.join(EXP, "ch-gm-2026-12-02.json")))
+CHR = json.load(open(os.path.join(EXP, "run-2026-12-02-ch.json")))
+ch_meta = CHL["meta"]
+ch_all, ch_active = len(CHL["rows"]), sum(1 for r in CHL["rows"] if r["status"] == "Active")
+ch_matched = sum(1 for r in CHR["rows"] if r.get("ch_number"))
+ch_matched_lead = sum(1 for r in CHR["rows"] if r.get("ch_number") and r["website"])
 wide_phone_or_site = sum(1 for r in WIDE["rows"] if r["website"] or r["phone"])
 pct_web = round(100 * leads / firms)
 sample = min(30, leads)
@@ -82,6 +89,11 @@ funnel = [
     ("website and phone", both, "lead"),
 ]
 funnel_html = "".join(bar(a, b, firms, c) for a, b, c in funnel)
+ch_area_html = "".join(bar(k, v, max(ch_meta["by_area"].values())) for k, v in
+                       sorted(ch_meta["by_area"].items(), key=lambda kv: -kv[1]))
+ch_vs_html = (bar("Companies House, active", ch_active, ch_active, "lead")
+              + bar("OpenStreetMap, all tags", ws["firms"], ch_active)
+              + bar("on both, by name", ch_matched, ch_active))
 called_html = (bar("firms, my call", call_firms, call_firms, "call") + bar("firms, found", firms, call_firms)
                + bar("leads, my call", call_leads, call_firms, "call") + bar("leads, found", leads, call_firms, "lead"))
 craft_html = "".join(bar(k.replace("_", " "), v["firms"], firms) for k, v in s["by_craft"].items())
@@ -181,12 +193,26 @@ way (the free Companies House register as a firm list, the firms' own sites, pub
 one column, not the spine.</p>
 <p class="mute">The county lookup: Greater Manchester is admin level 5 in OSM (the combined authority), not 6,
 which is why the level-6 lookup found nothing. At level 5 it holds 19 craft firms, one fewer than the box, and
-the tool now defaults to 5. Not yet tried: the Companies House bulk file and search pages. No firm was
-contacted. Names, sites and phones are not on this page.</p>
+the tool now defaults to 5. No firm was contacted. Names, sites and phones are not on this page.</p>
+
+<h2>The register, 2 Dec</h2>
+<p>The third source RULE-2.md named: Companies House's free monthly bulk file ({ch_meta['scanned']:,} companies,
+{len(ch_meta['parts'])} parts, read in {ch_meta['seconds']} seconds, keyless). Plumbing and heating installation
+(SIC 43220) and electrical installation (43210) firms whose registered postcode is in M, BL, OL, SK, WN or WA:
+{ch_all:,}, of which {ch_active:,} are Active. I had called about 3,000.</p>
+{ch_vs_html}
+<p>So OpenStreetMap sees about one firm in {round(ch_active / ws['firms'])}. Only {ch_matched} of its {ws['firms']} rows
+match a registered name ({ch_matched_lead} of them a lead); I had called about a quarter. Bathroom showrooms and
+sole traders are mostly not in these SIC codes, and many firms trade under a name that is not their company's.
+The register carries no website or phone, so RULE-2.md cannot be scored on it: it is the list step two works
+from, not leads. SK and WA reach into Cheshire and Derbyshire, so the county's own count is lower.</p>
+{ch_area_html}
 
 <h2>Run it</h2>
 <pre>python3 trade_finder.py --area "{meta['area']}" --level bbox --out run.json
-python3 trade_finder.py --from run.json --out run.json</pre>
+python3 trade_finder.py --from run.json --out run.json
+python3 ch_pull.py ch.json   # experiments/2026-11-23-lead-finder/, about 470 MB streamed, one part at a time
+python3 trade_finder.py --from run.json --ch ch.json --out run-ch.json</pre>
 <p><a href="trade_finder.py">trade_finder.py</a> · stdlib only, keyless, public Overpass API ·
 <a href="README.md">README</a> · OSM data as of {meta['osm_timestamp']}, © OpenStreetMap contributors, ODbL ·
 <a href="../../">Proteus lab</a></p>

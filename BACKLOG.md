@@ -127,6 +127,15 @@ course teardowns, tool vetting, real quant and crypto edge research. Nothing her
   bathroom showrooms. admin_level 6 found nothing because Greater Manchester is level 5 (relation 88084,
   19 craft rows); tool default now 5. Page rebuilt. Left for Wed 2 Dec: RULE-2's next source, the Companies
   House bulk file as a firm list (no site or phone, so a match list, not leads), then step two on 5 Dec.
+  **2 Dec nightly, Companies House done (keyless, no key needed after all: the monthly bulk file is free):**
+  `ch_pull.py` read 5,710,010 companies in 62 s; SIC 43220/43210 registered in M, BL, OL, SK, WN, WA:
+  5,820, of which 5,136 Active (I called about 3,000). OSM sees about one firm in 82. Only 5 of OSM's 63
+  rows match a registered name (I called a quarter), none of them a lead. trade_finder.py has a `--ch`
+  column; page rebuilt with a register section. RULE-2 cannot be scored on it (no site or phone). Left for
+  Sat 5 Dec: step two works from the register, not OSM: find each Active firm's own site (keyless, e.g.
+  a name search that answers without a CAPTCHA, or the domain guessed from the name and checked), then
+  the schema-gap and sales-team columns on those, scored, and the hand-over note. SIC 43210 is electrical,
+  so split it out or drop it if Triton wants plumbing and heating only.
 
 ## Hand-overs owed to Triton (Skool reading is Proteus's; the use is Neptune's)
 

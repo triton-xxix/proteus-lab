@@ -81,6 +81,34 @@ def row(el):
     }
 
 
+CH_DROP = r"\b(the|ltd|limited|plc|llp|uk|co|company|and|sons|son|group|services|service)\b"
+
+
+def ch_norm(s):
+    import re
+    s = s.lower().replace("&", " and ")
+    s = re.sub(r"[^a-z0-9 ]", " ", s)
+    return " ".join(re.sub(CH_DROP, " ", s).split())
+
+
+def add_ch(rows, ch_file):
+    """Companies House column (2 Dec 2026): a row whose normalised name is a SIC 43220/43210 firm
+    registered in the area gets its company number and status. Build the list with
+    experiments/2026-11-23-lead-finder/ch_pull.py (the free monthly bulk file, keyless)."""
+    idx = {}
+    for f in json.load(open(ch_file))["rows"]:
+        k = ch_norm(f["name"])
+        if k:
+            idx.setdefault(k, []).append(f)
+    for r in rows:
+        m = idx.get(ch_norm(r["name"]), []) if r["name"] else []
+        pc = r["postcode"].replace(" ", "").upper()
+        best = next((f for f in m if f["postcode"].replace(" ", "").upper() == pc), m[0] if m else None)
+        r["ch_number"] = best["number"] if best else ""
+        r["ch_status"] = best["status"] if best else ""
+    return rows
+
+
 def summarise(rows):
     s = {"firms": len(rows)}
     s["with_website"] = sum(1 for r in rows if r["website"])
@@ -114,6 +142,7 @@ def main():
     ap.add_argument("--from", dest="src")
     ap.add_argument("--wide", action="store_true",
                     help="bbox only: add shop=plumbing|bathroom_furnishing|boiler|heating and trade-named offices (RULE-2.md)")
+    ap.add_argument("--ch", help="Companies House list from ch_pull.py: adds ch_number and ch_status columns")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
     if a.src:
@@ -142,12 +171,17 @@ def main():
             "pulled_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
             "seconds": round(time.time() - t0, 1),
         }
+    if a.ch:
+        add_ch(rows, a.ch)
+        meta["ch_list"] = a.ch.rsplit("/", 1)[-1]
     out = {"meta": meta, "summary": summarise(rows), "rows": rows}
+    if a.ch:
+        out["summary"]["ch_matched"] = sum(1 for r in rows if r["ch_number"])
     with open(a.out, "w") as f:
         json.dump(out, f, indent=1)
     s = out["summary"]
     print(f'{s["firms"]} firms, {s["with_website"]} with a website, {s["with_phone"]} with a phone, '
-          f'{s["with_both"]} both; crafts {json.dumps({k: v["firms"] for k, v in s["by_craft"].items()})}')
+          f'{s["with_both"]} both; {s.get("ch_matched", "-")} on Companies House; crafts {json.dumps({k: v["firms"] for k, v in s["by_craft"].items()})}')
     if not rows:
         sys.exit("no rows: check the area name and admin level")
 

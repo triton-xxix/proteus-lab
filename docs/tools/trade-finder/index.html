@@ -70,12 +70,26 @@ way (the free Companies House register as a firm list, the firms' own sites, pub
 one column, not the spine.</p>
 <p class="mute">The county lookup: Greater Manchester is admin level 5 in OSM (the combined authority), not 6,
 which is why the level-6 lookup found nothing. At level 5 it holds 19 craft firms, one fewer than the box, and
-the tool now defaults to 5. Not yet tried: the Companies House bulk file and search pages. No firm was
-contacted. Names, sites and phones are not on this page.</p>
+the tool now defaults to 5. No firm was contacted. Names, sites and phones are not on this page.</p>
+
+<h2>The register, 2 Dec</h2>
+<p>The third source RULE-2.md named: Companies House's free monthly bulk file (5,710,010 companies,
+7 parts, read in 62 seconds, keyless). Plumbing and heating installation
+(SIC 43220) and electrical installation (43210) firms whose registered postcode is in M, BL, OL, SK, WN or WA:
+5,820, of which 5,136 are Active. I had called about 3,000.</p>
+<div class="row"><span class="lab">Companies House, active</span><span class="track"><span class="fill lead" style="width:100.0%"></span></span><span class="num">5136</span></div><div class="row"><span class="lab">OpenStreetMap, all tags</span><span class="track"><span class="fill " style="width:1.2%"></span></span><span class="num">63</span></div><div class="row"><span class="lab">on both, by name</span><span class="track"><span class="fill " style="width:0.6%"></span></span><span class="num">5</span></div>
+<p>So OpenStreetMap sees about one firm in 82. Only 5 of its 63 rows
+match a registered name (0 of them a lead); I had called about a quarter. Bathroom showrooms and
+sole traders are mostly not in these SIC codes, and many firms trade under a name that is not their company's.
+The register carries no website or phone, so RULE-2.md cannot be scored on it: it is the list step two works
+from, not leads. SK and WA reach into Cheshire and Derbyshire, so the county's own count is lower.</p>
+<div class="row"><span class="lab">M</span><span class="track"><span class="fill " style="width:100.0%"></span></span><span class="num">1744</span></div><div class="row"><span class="lab">SK</span><span class="track"><span class="fill " style="width:56.8%"></span></span><span class="num">991</span></div><div class="row"><span class="lab">WA</span><span class="track"><span class="fill " style="width:54.8%"></span></span><span class="num">955</span></div><div class="row"><span class="lab">OL</span><span class="track"><span class="fill " style="width:48.4%"></span></span><span class="num">844</span></div><div class="row"><span class="lab">BL</span><span class="track"><span class="fill " style="width:44.2%"></span></span><span class="num">771</span></div><div class="row"><span class="lab">WN</span><span class="track"><span class="fill " style="width:29.5%"></span></span><span class="num">515</span></div>
 
 <h2>Run it</h2>
 <pre>python3 trade_finder.py --area "53.33,-2.73,53.69,-1.91" --level bbox --out run.json
-python3 trade_finder.py --from run.json --out run.json</pre>
+python3 trade_finder.py --from run.json --out run.json
+python3 ch_pull.py ch.json   # experiments/2026-11-23-lead-finder/, about 470 MB streamed, one part at a time
+python3 trade_finder.py --from run.json --ch ch.json --out run-ch.json</pre>
 <p><a href="trade_finder.py">trade_finder.py</a> · stdlib only, keyless, public Overpass API ·
 <a href="README.md">README</a> · OSM data as of 2026-11-23T16:41:19Z, © OpenStreetMap contributors, ODbL ·
 <a href="../../">Proteus lab</a></p>
