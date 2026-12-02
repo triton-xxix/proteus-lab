@@ -7,9 +7,9 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 482 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
+Verdicts so far: 483 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 
-## Queue (14 open)
+## Queue (13 open)
 
 | id | what | source | needs | after | attempts | est |
 |---|---|---|---|---|---|---|
@@ -22,16 +22,16 @@ Verdicts so far: 482 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 | P-0435 | Munich favourite forward count: rerun experiments/2026-11-13-P-0434/fav.py on markets settled after 11 Nov only, same 0.40 cut, no other cut; does the favourite at 0.40 or more still win well above its mid (in sample 11 of 14 at 0.52), and what does backing it at the offer make on the new nights alone? | desk | none | 2026-12-08 | 0 | 15 min |
 | P-0460 | Munich low-cloud market at 40 days: rerun experiments/2026-11-17-P-0459/market.py from 1 Nov to the latest resolved day (about 40 events), with the 06Z price beside 09Z and a 10,000-shuffle permutation p on the low-cloud gap; number is the market gap and its p, set beside P-0459's -0.24 C on 16 days | desk | none | 2026-12-10 | 0 | 20 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
-| P-0486 | London City and Le Bourget on 30 days: re-run P-0484 cities.py and P-0485 icon.py for 1 to 30 Nov; is ICON still cold on low-cloud mornings at EGLC? | desk | none | 2026-12-01 | 0 | 20 min |
 | P-0582 | Yahoo 5-minute bar revisions, leg two (re-run of P-0574, blocked on the clock in Trials 27 Nov): run experiments/2026-11-26-P-0573/pull.py into a leg2 folder, diff bars by timestamp against leg1, changed share last five sessions v older than a week, and is the 5 Nov 17:15-18:30Z hole filled | desk | none | 2026-11-28 | 0 | 15 min |
 | P-0590 | P-0588 replay: does the launch-buy +25pc ladder with a -10pc stop beat zero after costs on the 66 pump-fun launches saved 29 Nov 00:13Z (sniper.py, 1 h horizon, random-entry control)? | desk | none | 2026-12-01 | 0 | 20 min |
 | P-0591 | D-031 read: E-020 Gap fade 0.5% on its registered sessions 23 24 25 27 30 Nov; scan.py never holds 27 Nov (half day), so read per-session trades from tag 2026-12-02 without 1 Dec and say what 27 Nov holds; W1 on 23-25,30 Nov,1 Dec was +29.08% v control -0.02% | desk | none |  | 0 | 20 min |
 | P-0592 | Split scan.py's crypto Asian range sweep fade by a 20-day EMA trend (with v against), the test arXiv 2610.35887 says carries the AMD signal on NQ; three weeks, luck figure, costs in | desk | none |  | 0 | 20 min |
 
-## Verdicts (573)
+## Verdicts (574)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-02 | P-0486 | London City and Le Bourget on 30 days: re-run P-0484 cities.py and P-0485 icon.py for 1 to 30 Nov; is ICON still cold on low-cloud mornings at EGLC? | **works** | Over 1 to 30 Nov ICON ran 0.76C too cold on London City's 10 low-cloud mornings and 0.15C warm on the other 20, gap +0.91C (permutation p 0.002), so P-0485's sign held; Le Bourget gap -0.39C on 5 days, p 0.45; the 09Z market keeps +0.37C of it. | `experiments/2026-12-02-P-0486` | 3 min, 17 calls, 0 denied |
 | 2026-12-02 | P-0427 | Munich November warm bias on Berlin days: city, airport and mean points against the EDDM METAR high for 1 to 30 Nov 2026, and would a November-only -0.5C have improved the exchange book's calls? | **works** | November ICON city point ran 0.23C warm against the EDDM METAR high (se 0.24, airport 0.05C), half my called 0.5C; a -0.5C shift wins 9 of 24 bins v 8 raw and would have turned X-0070, the only November winner, into a loss, so no correction. | `experiments/2026-12-02-P-0427` | 1 min, 13 calls, 0 denied |
 | 2026-11-29 | P-0581 | Mayhem age cut, leg two (re-run of P-0572, blocked on the clock in Trials 27 Nov): read the newest burn of each of the 22 mints in experiments/2026-11-26-P-0571/results-1246.json with P-0545 sweep.py newest_burn; which went at 13:04Z and which at 14:04Z on 27 Nov, and the age cut to the minute | **works** | 22 of 22 burns found: 20 at 13:01 to 13:02Z on 27 Nov (24.27 to 24.57 h old), 2 at 14:04Z (25.3 and 25.4 h) though born earlier, so a pure age cut does not fit; the sweep ran about 3 min before its :04 forecast. | `experiments/2026-11-29-P-0581` | 3 min, 10 calls, 0 denied |
 | 2026-11-29 | P-0569 | Munich void watch: after 28 Nov read Smarkets state for the 26 and 27 Nov ladders (gaps at 1 and 1 to 4); count voided v settled against METAR high distance to a missing degree, and check whether outcomes.py drops voided markets | **works** | 26 and 27 Nov Munich ladders settled, not voided, 0C both. Found outcomes.py and volumes_log.py matched the old market name exactly and kept nothing after 24 Nov; prefix match fixed, 4 winners recovered. 25 Nov, read as void by P-0577, now shows 1C. | `experiments/2026-11-29-P-0569` | 1 min, 23 calls, 0 denied |

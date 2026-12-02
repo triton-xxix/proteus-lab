@@ -1,0 +1,14 @@
+{
+ "london": {
+  "gap": 0.91,
+  "low_n": 10,
+  "days": 30,
+  "p_two_sided": 0.0019
+ },
+ "paris": {
+  "gap": -0.392,
+  "low_n": 5,
+  "days": 30,
+  "p_two_sided": 0.4538
+ }
+}
