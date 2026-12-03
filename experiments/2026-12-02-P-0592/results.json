@@ -1,0 +1,226 @@
+{
+ "rule": "Asian range sweep fade",
+ "weeks": [
+  [
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29",
+   "2026-11-30",
+   "2026-12-01"
+  ],
+  [
+   "2026-11-18",
+   "2026-11-19",
+   "2026-11-20",
+   "2026-11-21",
+   "2026-11-22",
+   "2026-11-23",
+   "2026-11-24"
+  ],
+  [
+   "2026-11-11",
+   "2026-11-12",
+   "2026-11-13",
+   "2026-11-14",
+   "2026-11-15",
+   "2026-11-16",
+   "2026-11-17"
+  ]
+ ],
+ "groups": {
+  "with": {
+   "pooled_W1_W3": {
+    "n": 46,
+    "total_pct": 2.572,
+    "mean_pct": 0.0559,
+    "win_pct": 23.9,
+    "control_mean_pct": -0.1219,
+    "p": 0.09
+   },
+   "by_week": [
+    {
+     "n": 17,
+     "total_pct": 11.505,
+     "mean_pct": 0.6768,
+     "win_pct": 58.8,
+     "control_mean_pct": -0.1235,
+     "p": 0.0
+    },
+    {
+     "n": 18,
+     "total_pct": -7.412,
+     "mean_pct": -0.4118,
+     "win_pct": 0.0,
+     "control_mean_pct": -0.1152,
+     "p": 0.917
+    },
+    {
+     "n": 11,
+     "total_pct": -1.521,
+     "mean_pct": -0.1382,
+     "win_pct": 9.1,
+     "control_mean_pct": -0.1082,
+     "p": 0.563
+    }
+   ],
+   "wins": 11,
+   "sides": {
+    "long": 0,
+    "short": 46
+   }
+  },
+  "against": {
+   "pooled_W1_W3": {
+    "n": 62,
+    "total_pct": -15.901,
+    "mean_pct": -0.2565,
+    "win_pct": 11.3,
+    "control_mean_pct": -0.1189,
+    "p": 0.97
+   },
+   "by_week": [
+    {
+     "n": 24,
+     "total_pct": -7.576,
+     "mean_pct": -0.3157,
+     "win_pct": 8.3,
+     "control_mean_pct": -0.1174,
+     "p": 0.967
+    },
+    {
+     "n": 16,
+     "total_pct": -5.609,
+     "mean_pct": -0.3505,
+     "win_pct": 12.5,
+     "control_mean_pct": -0.1296,
+     "p": 0.913
+    },
+    {
+     "n": 22,
+     "total_pct": -2.716,
+     "mean_pct": -0.1235,
+     "win_pct": 13.6,
+     "control_mean_pct": -0.1167,
+     "p": 0.523
+    }
+   ],
+   "wins": 7,
+   "sides": {
+    "long": 62,
+    "short": 0
+   }
+  },
+  "ranging": {
+   "pooled_W1_W3": {
+    "n": 0,
+    "total_pct": 0.0,
+    "mean_pct": null,
+    "win_pct": null,
+    "p": null
+   },
+   "by_week": [
+    {
+     "n": 0,
+     "total_pct": 0.0,
+     "mean_pct": null,
+     "win_pct": null,
+     "p": null
+    },
+    {
+     "n": 0,
+     "total_pct": 0.0,
+     "mean_pct": null,
+     "win_pct": null,
+     "p": null
+    },
+    {
+     "n": 0,
+     "total_pct": 0.0,
+     "mean_pct": null,
+     "win_pct": null,
+     "p": null
+    }
+   ],
+   "wins": 0,
+   "sides": {
+    "long": 0,
+    "short": 0
+   }
+  },
+  "all": {
+   "pooled_W1_W3": {
+    "n": 108,
+    "total_pct": -13.329,
+    "mean_pct": -0.1234,
+    "win_pct": 16.7,
+    "control_mean_pct": -0.1222,
+    "p": 0.497
+   },
+   "by_week": [
+    {
+     "n": 41,
+     "total_pct": 3.929,
+     "mean_pct": 0.0958,
+     "win_pct": 29.3,
+     "control_mean_pct": -0.1152,
+     "p": 0.023
+    },
+    {
+     "n": 34,
+     "total_pct": -13.021,
+     "mean_pct": -0.383,
+     "win_pct": 5.9,
+     "control_mean_pct": -0.128,
+     "p": 0.963
+    },
+    {
+     "n": 33,
+     "total_pct": -4.237,
+     "mean_pct": -0.1284,
+     "win_pct": 12.1,
+     "control_mean_pct": -0.1141,
+     "p": 0.57
+    }
+   ],
+   "wins": 18,
+   "sides": {
+    "long": 62,
+    "short": 46
+   }
+  }
+ },
+ "trend_days": {
+  "BTCUSDT": {
+   "up": 15,
+   "down": 49,
+   "flat": 5
+  },
+  "ETHUSDT": {
+   "up": 14,
+   "down": 55,
+   "flat": 0
+  },
+  "SOLUSDT": {
+   "up": 13,
+   "down": 55,
+   "flat": 1
+  },
+  "BNBUSDT": {
+   "up": 13,
+   "down": 47,
+   "flat": 9
+  },
+  "XRPUSDT": {
+   "up": 13,
+   "down": 55,
+   "flat": 1
+  },
+  "DOGEUSDT": {
+   "up": 13,
+   "down": 56,
+   "flat": 0
+  }
+ }
+}

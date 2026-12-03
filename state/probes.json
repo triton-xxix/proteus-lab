@@ -15069,15 +15069,17 @@
    "after": "",
    "est_minutes": 20,
    "added": "2026-12-02",
-   "status": "open",
-   "attempts": 0,
-   "started_at": null,
-   "verdict": null,
-   "verdict_at": null,
-   "note": "",
-   "artefacts": [],
-   "minutes": null,
-   "calls": null,
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-02T23:58:40+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-03T00:00:08+0000",
+   "note": "Sweep fade with the 20-day EMA trend +0.056% a trade on 46 (p 0.09) v against -0.257% on 62, as arXiv 2610.35887 found on NQ, but every coin was in a downtrend so with is exactly the shorts and against the longs; all 108 trades -0.123% v random -0.122%.",
+   "artefacts": [
+    "experiments/2026-12-02-P-0592"
+   ],
+   "minutes": 1,
+   "calls": 10,
    "denied": [],
    "luke": false
   }
