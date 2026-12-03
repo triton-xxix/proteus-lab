@@ -7,9 +7,9 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 489 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
+Verdicts so far: 490 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 
-## Queue (10 open)
+## Queue (9 open)
 
 | id | what | source | needs | after | attempts | est |
 |---|---|---|---|---|---|---|
@@ -22,12 +22,12 @@ Verdicts so far: 489 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 | P-0435 | Munich favourite forward count: rerun experiments/2026-11-13-P-0434/fav.py on markets settled after 11 Nov only, same 0.40 cut, no other cut; does the favourite at 0.40 or more still win well above its mid (in sample 11 of 14 at 0.52), and what does backing it at the offer make on the new nights alone? | desk | none | 2026-12-08 | 0 | 15 min |
 | P-0460 | Munich low-cloud market at 40 days: rerun experiments/2026-11-17-P-0459/market.py from 1 Nov to the latest resolved day (about 40 events), with the 06Z price beside 09Z and a 10,000-shuffle permutation p on the low-cloud gap; number is the market gap and its p, set beside P-0459's -0.24 C on 16 days | desk | none | 2026-12-10 | 0 | 20 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
-| P-0595 | Regime Lab (HMM 4-state, 0.80 posterior gate): does it beat buy-and-hold and a random-exposure baseline out of sample on BTC, ETH, SOL hourly, net of costs? From Luke 3 Dec via Discord doc (Prosper AI guide). | board | none |  | 0 | 30 min |
 
-## Verdicts (580)
+## Verdicts (581)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-03 | P-0595 | Regime Lab (HMM 4-state, 0.80 posterior gate): does it beat buy-and-hold and a random-exposure baseline out of sample on BTC, ETH, SOL hourly, net of costs? From Luke 3 Dec via Discord doc (Prosper AI guide). | **works** | The 0.80-gated four-state HMM shows no edge out of sample: 15 coin-and-variant tests on BTC, ETH, SOL (hourly 2 years, 15 minute 130 days), none beats random timing at 0.05 (closest ETH 15m long only, 0.09); shot hit. The gate is open on 91 to 94 percent of bars, so UNCLEAR almost never fires. Test window fell 16 to 45 percent, every net is negative. Caveats: my own simplified HMM, one window, guide playbooks not tested. Next: close. | `experiments/2026-12-03-P-0595` | not run |
 | 2026-12-03 | P-0594 | Smarkets Munich ladders at the minute (refill 256): read state, reason and modified for the 1 to 4 Dec daily-high markets at about 00:05 and 00:15 UTC on 3 Dec; is the 2 Dec ladder settled or voided in the first quarter hour, and when | **works** | At 00:02Z on 3 Dec the 30 Nov and 2 Dec Munich ladders were already settled, stamped 23:44:13Z and 23:44:58Z on their own day; 30 Nov never traded and still settled (winner 1C), so P-0577's no-trade void is not the rule; 3 Dec reads live (in play) from midnight. | `experiments/2026-12-02-P-0594` | 0 min, 6 calls, 0 denied |
 | 2026-12-03 | P-0593 | awesome-mcp-servers additions since 17 Nov, seeded random 40 (not P-0576's first 40 alphabetically): dead share on the GitHub API and how many created after 10 Nov | **works** | Seeded random 40 of awesome-mcp-servers' 375 additions since 17 Nov: 40 of 40 live on the GitHub API (with P-0576, 1 dead in 75), none archived; only 8 of 40 created after 10 Nov, so the list mostly adds months-old repos; 4 homepage 403s are npm and bot blocks. | `experiments/2026-12-02-P-0593` | 1 min, 8 calls, 0 denied |
 | 2026-12-03 | P-0592 | Split scan.py's crypto Asian range sweep fade by a 20-day EMA trend (with v against), the test arXiv 2610.35887 says carries the AMD signal on NQ; three weeks, luck figure, costs in | **works** | Sweep fade with the 20-day EMA trend +0.056% a trade on 46 (p 0.09) v against -0.257% on 62, as arXiv 2610.35887 found on NQ, but every coin was in a downtrend so with is exactly the shorts and against the longs; all 108 trades -0.123% v random -0.122%. | `experiments/2026-12-02-P-0592` | 1 min, 10 calls, 0 denied |

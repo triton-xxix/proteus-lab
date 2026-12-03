@@ -1,0 +1,83 @@
+{
+ "BTCUSDT": {
+  "n_test": 6998,
+  "gate_open_frac": 0.9246927693626751,
+  "state_means_ret_pct": [
+   0.0041,
+   0.0021,
+   -0.0129,
+   -0.007
+  ],
+  "buy_hold_pct": -15.796652700174363,
+  "long_only": {
+   "net_pct": -14.284558320482606,
+   "round_trips": 72.0,
+   "exposure": 0.24006859102600744,
+   "baseline_mean_pct": -18.32961884021639,
+   "baseline_sd_pct": 14.184919367213405,
+   "p_ge_actual": 0.3935
+  },
+  "long_short": {
+   "net_pct": -32.581974592466544,
+   "round_trips": 117.0,
+   "exposure": 0.3853958273792512,
+   "baseline_mean_pct": -24.265541307845652,
+   "baseline_sd_pct": 21.888606658350103,
+   "p_ge_actual": 0.642
+  }
+ },
+ "ETHUSDT": {
+  "n_test": 6998,
+  "gate_open_frac": 0.9259788511003144,
+  "state_means_ret_pct": [
+   0.0043,
+   -0.0183,
+   -0.0291,
+   0.018
+  ],
+  "buy_hold_pct": -21.795176173327224,
+  "long_only": {
+   "net_pct": -38.091478591441174,
+   "round_trips": 97.0,
+   "exposure": 0.3961131751929123,
+   "baseline_mean_pct": -28.015812888180815,
+   "baseline_sd_pct": 23.312502368958636,
+   "p_ge_actual": 0.6615
+  },
+  "long_short": {
+   "net_pct": -38.418326976019856,
+   "round_trips": 129.0,
+   "exposure": 0.4661331809088311,
+   "baseline_mean_pct": -33.06618079143393,
+   "baseline_sd_pct": 30.342022800045054,
+   "p_ge_actual": 0.568
+  }
+ },
+ "SOLUSDT": {
+  "n_test": 6998,
+  "gate_open_frac": 0.9411260360102887,
+  "state_means_ret_pct": [
+   -0.0246,
+   -0.0203,
+   -0.0006,
+   0.0086
+  ],
+  "buy_hold_pct": -19.316467208232613,
+  "long_only": {
+   "net_pct": -13.47084359362658,
+   "round_trips": 117.0,
+   "exposure": 0.2592169191197485,
+   "baseline_mean_pct": -29.19360045079879,
+   "baseline_sd_pct": 23.783176724805923,
+   "p_ge_actual": 0.261
+  },
+  "long_short": {
+   "net_pct": -14.252271387858094,
+   "round_trips": 145.0,
+   "exposure": 0.3249499857102029,
+   "baseline_mean_pct": -32.61450558659648,
+   "baseline_sd_pct": 28.458892181209134,
+   "p_ge_actual": 0.2575
+  }
+ }
+}

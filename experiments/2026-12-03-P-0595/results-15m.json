@@ -1,0 +1,107 @@
+{
+ "BTCUSDT": {
+  "n_test": 4954,
+  "gate_open_frac": 0.927129592248688,
+  "state_means_ret_pct": [
+   0.0169,
+   0.0107,
+   -0.0104,
+   0.0022
+  ],
+  "buy_hold_pct": -33.87023903202433,
+  "long_only": {
+   "net_pct": -23.121742655498505,
+   "round_trips": 68.0,
+   "exposure": 0.3373031893419459,
+   "baseline_mean_pct": -25.594215027557794,
+   "baseline_sd_pct": 8.783208683321297,
+   "p_ge_actual": 0.403
+  },
+  "long_short": {
+   "net_pct": -29.4761292828857,
+   "round_trips": 132.5,
+   "exposure": 0.5968914008881712,
+   "baseline_mean_pct": -29.691518993266776,
+   "baseline_sd_pct": 13.729096331830567,
+   "p_ge_actual": 0.485
+  },
+  "contrarian": {
+   "net_pct": -23.523870717114328,
+   "round_trips": 132.5,
+   "exposure": 0.5968914008881712,
+   "baseline_mean_pct": -23.604403471596886,
+   "baseline_sd_pct": 13.332850184501188,
+   "p_ge_actual": 0.496
+  }
+ },
+ "ETHUSDT": {
+  "n_test": 4954,
+  "gate_open_frac": 0.9339927331449334,
+  "state_means_ret_pct": [
+   0.0046,
+   0.0009,
+   0.0114,
+   -0.0003
+  ],
+  "buy_hold_pct": -42.53155330755929,
+  "long_only": {
+   "net_pct": -11.045940596231382,
+   "round_trips": 63.0,
+   "exposure": 0.32418247880500606,
+   "baseline_mean_pct": -26.146102467478432,
+   "baseline_sd_pct": 11.043554431466243,
+   "p_ge_actual": 0.09
+  },
+  "long_short": {
+   "net_pct": -10.472182099212143,
+   "round_trips": 160.5,
+   "exposure": 0.6289866774323779,
+   "baseline_mean_pct": -32.32395738860115,
+   "baseline_sd_pct": 18.763757610940704,
+   "p_ge_actual": 0.123
+  },
+  "contrarian": {
+   "net_pct": -53.72781790078789,
+   "round_trips": 160.5,
+   "exposure": 0.6289866774323779,
+   "baseline_mean_pct": -31.182046748867947,
+   "baseline_sd_pct": 19.4943949023751,
+   "p_ge_actual": 0.881
+  }
+ },
+ "SOLUSDT": {
+  "n_test": 4954,
+  "gate_open_frac": 0.9144125958821154,
+  "state_means_ret_pct": [
+   0.0177,
+   0.0017,
+   -0.0166,
+   0.0149
+  ],
+  "buy_hold_pct": -44.511109859913134,
+  "long_only": {
+   "net_pct": -34.77984202714764,
+   "round_trips": 72.0,
+   "exposure": 0.24848607186112232,
+   "baseline_mean_pct": -25.752462361908307,
+   "baseline_sd_pct": 10.923618247409175,
+   "p_ge_actual": 0.793
+  },
+  "long_short": {
+   "net_pct": -37.84927637772885,
+   "round_trips": 144.5,
+   "exposure": 0.5056519983851433,
+   "baseline_mean_pct": -28.708893772283695,
+   "baseline_sd_pct": 17.751883515982907,
+   "p_ge_actual": 0.695
+  },
+  "contrarian": {
+   "net_pct": -19.95072362227117,
+   "round_trips": 144.5,
+   "exposure": 0.5056519983851433,
+   "baseline_mean_pct": -29.169498594193055,
+   "baseline_sd_pct": 16.919652897862058,
+   "p_ge_actual": 0.295
+  }
+ }
+}

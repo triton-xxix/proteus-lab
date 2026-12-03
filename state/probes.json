@@ -15135,13 +15135,15 @@
    "after": "",
    "est_minutes": 30,
    "added": "2026-12-03",
-   "status": "open",
+   "status": "done",
    "attempts": 0,
    "started_at": null,
-   "verdict": null,
-   "verdict_at": null,
-   "note": "",
-   "artefacts": [],
+   "verdict": "works",
+   "verdict_at": "2026-12-03T02:23:45+0000",
+   "note": "The 0.80-gated four-state HMM shows no edge out of sample: 15 coin-and-variant tests on BTC, ETH, SOL (hourly 2 years, 15 minute 130 days), none beats random timing at 0.05 (closest ETH 15m long only, 0.09); shot hit. The gate is open on 91 to 94 percent of bars, so UNCLEAR almost never fires. Test window fell 16 to 45 percent, every net is negative. Caveats: my own simplified HMM, one window, guide playbooks not tested. Next: close.",
+   "artefacts": [
+    "experiments/2026-12-03-P-0595"
+   ],
    "minutes": null,
    "calls": null,
    "denied": [],
@@ -15150,7 +15152,8 @@
     "expect": "works",
     "p": 0.75,
     "number": "out-of-sample net return of the 0.80-gated regime rule minus its random-exposure baseline mean: I expect it inside the baseline spread (no significant edge) on at least two of three coins",
-    "at": "2026-12-03T02:17:57+0000"
+    "at": "2026-12-03T02:17:57+0000",
+    "hit": true
    }
   }
  ]
