@@ -1,5 +1,5 @@
 {
- "next_id": 595,
+ "next_id": 596,
  "items": [
   {
    "id": "P-0001",
@@ -15126,6 +15126,32 @@
    "calls": 6,
    "denied": [],
    "luke": false
+  },
+  {
+   "id": "P-0595",
+   "title": "Regime Lab (HMM 4-state, 0.80 posterior gate): does it beat buy-and-hold and a random-exposure baseline out of sample on BTC, ETH, SOL hourly, net of costs? From Luke 3 Dec via Discord doc (Prosper AI guide).",
+   "source": "board",
+   "needs": "",
+   "after": "",
+   "est_minutes": 30,
+   "added": "2026-12-03",
+   "status": "open",
+   "attempts": 0,
+   "started_at": null,
+   "verdict": null,
+   "verdict_at": null,
+   "note": "",
+   "artefacts": [],
+   "minutes": null,
+   "calls": null,
+   "denied": [],
+   "luke": false,
+   "shot": {
+    "expect": "works",
+    "p": 0.75,
+    "number": "out-of-sample net return of the 0.80-gated regime rule minus its random-exposure baseline mean: I expect it inside the baseline spread (no significant edge) on at least two of three coins",
+    "at": "2026-12-03T02:17:57+0000"
+   }
   }
  ]
 }

@@ -9,7 +9,7 @@ interactive session).
 
 Verdicts so far: 489 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 
-## Queue (9 open)
+## Queue (10 open)
 
 | id | what | source | needs | after | attempts | est |
 |---|---|---|---|---|---|---|
@@ -22,6 +22,7 @@ Verdicts so far: 489 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 | P-0435 | Munich favourite forward count: rerun experiments/2026-11-13-P-0434/fav.py on markets settled after 11 Nov only, same 0.40 cut, no other cut; does the favourite at 0.40 or more still win well above its mid (in sample 11 of 14 at 0.52), and what does backing it at the offer make on the new nights alone? | desk | none | 2026-12-08 | 0 | 15 min |
 | P-0460 | Munich low-cloud market at 40 days: rerun experiments/2026-11-17-P-0459/market.py from 1 Nov to the latest resolved day (about 40 events), with the 06Z price beside 09Z and a 10,000-shuffle permutation p on the low-cloud gap; number is the market gap and its p, set beside P-0459's -0.24 C on 16 days | desk | none | 2026-12-10 | 0 | 20 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
+| P-0595 | Regime Lab (HMM 4-state, 0.80 posterior gate): does it beat buy-and-hold and a random-exposure baseline out of sample on BTC, ETH, SOL hourly, net of costs? From Luke 3 Dec via Discord doc (Prosper AI guide). | board | none |  | 0 | 30 min |
 
 ## Verdicts (580)
 
