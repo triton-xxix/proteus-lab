@@ -18,7 +18,7 @@
   "P-0593",
   "P-0594"
  ],
- "stopped_at": null,
- "stop_reason": null,
+ "stopped_at": "2026-12-03T00:02:58+0000",
+ "stop_reason": "8 probes to verdicts and 116 of 150 calls used; stopping with 31 min left so step 7's board writes and close fit inside the night",
  "refills": 2
 }
