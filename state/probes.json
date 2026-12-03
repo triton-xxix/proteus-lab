@@ -1,5 +1,5 @@
 {
- "next_id": 593,
+ "next_id": 594,
  "items": [
   {
    "id": "P-0001",
@@ -15080,6 +15080,28 @@
    ],
    "minutes": 1,
    "calls": 10,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0593",
+   "title": "awesome-mcp-servers additions since 17 Nov, seeded random 40 (not P-0576's first 40 alphabetically): dead share on the GitHub API and how many created after 10 Nov",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 15,
+   "added": "2026-12-03",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-03T00:00:31+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-03T00:01:43+0000",
+   "note": "Seeded random 40 of awesome-mcp-servers' 375 additions since 17 Nov: 40 of 40 live on the GitHub API (with P-0576, 1 dead in 75), none archived; only 8 of 40 created after 10 Nov, so the list mostly adds months-old repos; 4 homepage 403s are npm and bot blocks.",
+   "artefacts": [
+    "experiments/2026-12-02-P-0593"
+   ],
+   "minutes": 1,
+   "calls": 8,
    "denied": [],
    "luke": false
   }
