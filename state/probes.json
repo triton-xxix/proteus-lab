@@ -1,5 +1,5 @@
 {
- "next_id": 594,
+ "next_id": 595,
  "items": [
   {
    "id": "P-0001",
@@ -15102,6 +15102,28 @@
    ],
    "minutes": 1,
    "calls": 8,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0594",
+   "title": "Smarkets Munich ladders at the minute (refill 256): read state, reason and modified for the 1 to 4 Dec daily-high markets at about 00:05 and 00:15 UTC on 3 Dec; is the 2 Dec ladder settled or voided in the first quarter hour, and when",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 15,
+   "added": "2026-12-03",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-03T00:02:19+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-03T00:02:51+0000",
+   "note": "At 00:02Z on 3 Dec the 30 Nov and 2 Dec Munich ladders were already settled, stamped 23:44:13Z and 23:44:58Z on their own day; 30 Nov never traded and still settled (winner 1C), so P-0577's no-trade void is not the rule; 3 Dec reads live (in play) from midnight.",
+   "artefacts": [
+    "experiments/2026-12-02-P-0594"
+   ],
+   "minutes": 0,
+   "calls": 6,
    "denied": [],
    "luke": false
   }

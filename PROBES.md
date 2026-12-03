@@ -7,7 +7,7 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 488 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
+Verdicts so far: 489 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 
 ## Queue (9 open)
 
@@ -23,10 +23,11 @@ Verdicts so far: 488 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 | P-0460 | Munich low-cloud market at 40 days: rerun experiments/2026-11-17-P-0459/market.py from 1 Nov to the latest resolved day (about 40 events), with the 06Z price beside 09Z and a 10,000-shuffle permutation p on the low-cloud gap; number is the market gap and its p, set beside P-0459's -0.24 C on 16 days | desk | none | 2026-12-10 | 0 | 20 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
 
-## Verdicts (579)
+## Verdicts (580)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-03 | P-0594 | Smarkets Munich ladders at the minute (refill 256): read state, reason and modified for the 1 to 4 Dec daily-high markets at about 00:05 and 00:15 UTC on 3 Dec; is the 2 Dec ladder settled or voided in the first quarter hour, and when | **works** | At 00:02Z on 3 Dec the 30 Nov and 2 Dec Munich ladders were already settled, stamped 23:44:13Z and 23:44:58Z on their own day; 30 Nov never traded and still settled (winner 1C), so P-0577's no-trade void is not the rule; 3 Dec reads live (in play) from midnight. | `experiments/2026-12-02-P-0594` | 0 min, 6 calls, 0 denied |
 | 2026-12-03 | P-0593 | awesome-mcp-servers additions since 17 Nov, seeded random 40 (not P-0576's first 40 alphabetically): dead share on the GitHub API and how many created after 10 Nov | **works** | Seeded random 40 of awesome-mcp-servers' 375 additions since 17 Nov: 40 of 40 live on the GitHub API (with P-0576, 1 dead in 75), none archived; only 8 of 40 created after 10 Nov, so the list mostly adds months-old repos; 4 homepage 403s are npm and bot blocks. | `experiments/2026-12-02-P-0593` | 1 min, 8 calls, 0 denied |
 | 2026-12-03 | P-0592 | Split scan.py's crypto Asian range sweep fade by a 20-day EMA trend (with v against), the test arXiv 2610.35887 says carries the AMD signal on NQ; three weeks, luck figure, costs in | **works** | Sweep fade with the 20-day EMA trend +0.056% a trade on 46 (p 0.09) v against -0.257% on 62, as arXiv 2610.35887 found on NQ, but every coin was in a downtrend so with is exactly the shorts and against the longs; all 108 trades -0.123% v random -0.122%. | `experiments/2026-12-02-P-0592` | 1 min, 10 calls, 0 denied |
 | 2026-12-02 | P-0591 | D-031 read: E-020 Gap fade 0.5% on its registered sessions 23 24 25 27 30 Nov; scan.py never holds 27 Nov (half day), so read per-session trades from tag 2026-12-02 without 1 Dec and say what 27 Nov holds; W1 on 23-25,30 Nov,1 Dec was +29.08% v control -0.02% | **works** | D-031 PASS on the four registered sessions the scanner keeps (27 Nov half day has 41-43 bars, never a session): E-020 Gap fade 0.5% +32.38% on 40 after costs, control -0.006%, p 0.007, but 25 Nov alone is +26.89; second week D-038 on 3-9 Dec registered before the open. | `experiments/2026-12-02-P-0591` | 1 min, 22 calls, 0 denied |
