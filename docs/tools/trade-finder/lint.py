@@ -63,6 +63,12 @@ for r in run["rows"]:
     if r["name"] and len(r["name"]) > 4 and r["name"] in body:
         errs.append("a firm name is on the page")
         break
+sites = os.path.join(HERE, "..", "..", "..", "experiments", "2026-11-23-lead-finder", "sites-2026-12-05.json")
+if os.path.exists(sites):  # step two rows: no registered name or found host on the page
+    for r in json.load(open(sites))["rows"]:
+        if (len(r["name"]) > 8 and r["name"].lower() in body.lower()) or (r.get("host") and r["host"] in body):
+            errs.append("a step-two firm name or host is on the page")
+            break
 if "—" in body:
     errs.append("em dash")
 if "undefined" in body or "None" in body:

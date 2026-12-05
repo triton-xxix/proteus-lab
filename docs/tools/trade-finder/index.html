@@ -85,12 +85,45 @@ The register carries no website or phone, so RULE-2.md cannot be scored on it: i
 from, not leads. SK and WA reach into Cheshire and Derbyshire, so the county's own count is lower.</p>
 <div class="row"><span class="lab">M</span><span class="track"><span class="fill " style="width:100.0%"></span></span><span class="num">1744</span></div><div class="row"><span class="lab">SK</span><span class="track"><span class="fill " style="width:56.8%"></span></span><span class="num">991</span></div><div class="row"><span class="lab">WA</span><span class="track"><span class="fill " style="width:54.8%"></span></span><span class="num">955</span></div><div class="row"><span class="lab">OL</span><span class="track"><span class="fill " style="width:48.4%"></span></span><span class="num">844</span></div><div class="row"><span class="lab">BL</span><span class="track"><span class="fill " style="width:44.2%"></span></span><span class="num">771</span></div><div class="row"><span class="lab">WN</span><span class="track"><span class="fill " style="width:29.5%"></span></span><span class="num">515</span></div>
 
+<h2>Step two, 5 Dec: from the register to a site</h2>
+<p>The pass mark and my call went in first (<code>RULE-3.md</code>). <a href="site_find.py">site_find.py</a>
+takes 400 of the register's 2,452 Active plumbing and heating firms (SIC 43220,
+seeded), turns each registered name into up to six web addresses, and keeps a guess when it answers, is not
+parked and carries the firm's name words. 85 seconds, GET requests only.</p>
+<div class="row"><span class="lab">firms sampled</span><span class="track"><span class="fill " style="width:100.0%"></span></span><span class="num">400</span></div><div class="row"><span class="lab">a guessed name resolves</span><span class="track"><span class="fill " style="width:41.5%"></span></span><span class="num">166</span></div><div class="row"><span class="lab">found site (name on page)</span><span class="track"><span class="fill lead" style="width:25.5%"></span></span><span class="num">102</span></div><div class="row"><span class="lab">found, my call</span><span class="track"><span class="fill call" style="width:12.5%"></span></span><span class="num">50</span></div><div class="row"><span class="lab">with a phone</span><span class="track"><span class="fill " style="width:19.2%"></span></span><span class="num">77</span></div><div class="row"><span class="lab">confirmed (place and phone)</span><span class="track"><span class="fill lead" style="width:11.8%"></span></span><span class="num">47</span></div>
+<p>102 found, against my call of about 50. Then I read 30 of them, drawn by seed, against the rule:
+is this the registered firm's own site, and does it show a phone?</p>
+<div class="row"><span class="lab">passed</span><span class="track"><span class="fill lead" style="width:40.0%"></span></span><span class="num">12</span></div><div class="row"><span class="lab">my call</span><span class="track"><span class="fill call" style="width:56.7%"></span></span><span class="num">17</span></div><div class="row"><span class="lab">pass line</span><span class="track"><span class="fill " style="width:60.0%"></span></span><span class="num">18</span></div><div class="row"><span class="lab">kill line</span><span class="track"><span class="fill " style="width:36.7%"></span></span><span class="num">11</span></div><div class="row"><span class="lab">failed: another firm or business elsewhere</span><span class="track"><span class="fill " style="width:40.0%"></span></span><span class="num">12</span></div><div class="row"><span class="lab">failed: no location on the page</span><span class="track"><span class="fill " style="width:16.7%"></span></span><span class="num">5</span></div><div class="row"><span class="lab">failed: a UK-wide directory page, no phone</span><span class="track"><span class="fill " style="width:3.3%"></span></span><span class="num">1</span></div>
+<p><b>12 of 30: needs work, at the bottom edge.</b> One pass is borderline, and without it the line
+is kill. I had called 17. A name is not an address: twelve of the thirty were somebody else, among
+them a town in Montana, a plumber in California and a jewellery repair chain. Five more were the right trade with
+no place on the page, which the rule fails.</p>
+<p class="mute">Read after the score, so not scored: 13 of the 30 carried the company number, the registered
+postcode or a North West place name, and 12 of those 13 passed; none of the other 17 did. The tool now marks a
+found site confirmed only with that evidence and a phone: 47 of the 102, about
+12 in every 100 registered firms. That filter needs its own fresh sample
+before anyone leans on it.</p>
+
+<h2>The two columns</h2>
+<div class="row"><span class="lab">found sites</span><span class="track"><span class="fill " style="width:100.0%"></span></span><span class="num">102</span></div><div class="row"><span class="lab">any schema markup</span><span class="track"><span class="fill " style="width:63.7%"></span></span><span class="num">65</span></div><div class="row"><span class="lab">LocalBusiness family</span><span class="track"><span class="fill lead" style="width:24.5%"></span></span><span class="num">25</span></div><div class="row"><span class="lab">the gap: none</span><span class="track"><span class="fill " style="width:75.5%"></span></span><span class="num">77</span></div><div class="row"><span class="lab">careers or jobs page</span><span class="track"><span class="fill " style="width:6.9%"></span></span><span class="num">7</span></div><div class="row"><span class="lab">sales role on it</span><span class="track"><span class="fill lead" style="width:0.6%"></span></span><span class="num">0</span></div><div class="row"><span class="lab">sales words, home page</span><span class="track"><span class="fill " style="width:2.0%"></span></span><span class="num">2</span></div>
+<p><b>Schema gap.</b> 25 of 102 found sites declare themselves a LocalBusiness (or
+Plumber, HVACBusiness and the like) in their own HTML; I called about 20%. Among the 47 confirmed,
+14 do, so 33 local trade sites tell
+search engines nothing about being a local business. The column is read straight from the page, and on the 30
+rows I read it agreed with the saved markup every time.</p>
+<p><b>Sales team.</b> Empty, as called. 7 found sites have a careers or jobs page and
+0 names a sales, telesales or business development role; 2 mention one
+on the home page. Firms this size do not advertise sales jobs on their own sites. The other source I had named,
+DWP Find a Job, answered "This site is now closed" on 5 Dec, so there is no keyless job-ad source in this tool
+and the sales-team question is still open.</p>
+
 <h2>Run it</h2>
 <pre>python3 trade_finder.py --area "53.33,-2.73,53.69,-1.91" --level bbox --out run.json
 python3 trade_finder.py --from run.json --out run.json
 python3 ch_pull.py ch.json   # experiments/2026-11-23-lead-finder/, about 470 MB streamed, one part at a time
-python3 trade_finder.py --from run.json --ch ch.json --out run-ch.json</pre>
-<p><a href="trade_finder.py">trade_finder.py</a> · stdlib only, keyless, public Overpass API ·
+python3 trade_finder.py --from run.json --ch ch.json --out run-ch.json
+python3 site_find.py ch.json sites.json --n 400 --seed 20261205   # step two: sites, schema, sales, phones</pre>
+<p><a href="trade_finder.py">trade_finder.py</a> · <a href="site_find.py">site_find.py</a> · stdlib only, keyless, public Overpass API ·
 <a href="README.md">README</a> · OSM data as of 2026-11-23T16:41:19Z, © OpenStreetMap contributors, ODbL ·
 <a href="../../">Proteus lab</a></p>
 </main></body></html>

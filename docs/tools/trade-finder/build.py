@@ -68,6 +68,19 @@ ch_meta = CHL["meta"]
 ch_all, ch_active = len(CHL["rows"]), sum(1 for r in CHL["rows"] if r["status"] == "Active")
 ch_matched = sum(1 for r in CHR["rows"] if r.get("ch_number"))
 ch_matched_lead = sum(1 for r in CHR["rows"] if r.get("ch_number") and r["website"])
+# 5 Dec: step two (RULE-3.md): sites guessed from registered names, schema and sales columns, hand check
+import site_find  # noqa: E402
+SF = json.load(open(os.path.join(EXP, "sites-2026-12-05.json")))
+if site_find.summarise(SF["rows"]) != SF["summary"]:
+    die("site_find summary does not match summarise(rows)")
+sf, sfm = SF["summary"], SF["meta"]
+SC = json.load(open(os.path.join(EXP, "handcheck-2026-12-05-scores.json")))
+if sum(1 for r in SC["rows"] if r["pass"]) != SC["passed"] or len(SC["rows"]) != SC["of"]:
+    die("hand check score does not match its rows")
+if not re.search(r"about 50 found sites", open(os.path.join(EXP, "RULE-3.md")).read()):
+    die("called number not found in RULE-3.md")
+sc_pass, sc_n = SC["passed"], SC["of"]
+sc_why = SC["why_failed"]
 wide_phone_or_site = sum(1 for r in WIDE["rows"] if r["website"] or r["phone"])
 pct_web = round(100 * leads / firms)
 sample = min(30, leads)
@@ -99,6 +112,22 @@ called_html = (bar("firms, my call", call_firms, call_firms, "call") + bar("firm
 craft_html = "".join(bar(k.replace("_", " "), v["firms"], firms) for k, v in s["by_craft"].items())
 hc_html = (bar("craft leads, passed", p1, max(n1, n2), "lead") + bar("craft leads, checked", n1, max(n1, n2))
            + bar("merged leads, passed", p2, max(n1, n2), "lead") + bar("merged leads, checked", n2, max(n1, n2)))
+sf_funnel_html = (bar("firms sampled", sf["firms"], sf["firms"])
+                  + bar("a guessed name resolves", sf["with_dns"], sf["firms"])
+                  + bar("found site (name on page)", sf["found"], sf["firms"], "lead")
+                  + bar("found, my call", 50, sf["firms"], "call")
+                  + bar("with a phone", sf["found_with_phone"], sf["firms"])
+                  + bar("confirmed (place and phone)", sf["confirmed"], sf["firms"], "lead"))
+sf_check_html = (bar("passed", sc_pass, sc_n, "lead") + bar("my call", SC["called"], sc_n, "call")
+                 + bar("pass line", 18, sc_n) + bar("kill line", 11, sc_n)
+                 + "".join(bar("failed: " + k, v, sc_n) for k, v in sc_why.items()))
+sf_cols_html = (bar("found sites", sf["found"], sf["found"])
+                + bar("any schema markup", sf["schema_any"], sf["found"])
+                + bar("LocalBusiness family", sf["schema_local"], sf["found"], "lead")
+                + bar("the gap: none", sf["schema_gap"], sf["found"])
+                + bar("careers or jobs page", sf["careers_page"], sf["found"])
+                + bar("sales role on it", sf["sales_signal"], sf["found"], "lead")
+                + bar("sales words, home page", sf["sales_terms_home"], sf["found"]))
 pc_html = "".join(bar(k if k != "none" else "no postcode", v, firms) for k, v in s["by_postcode_area"].items())
 
 # dot map: equirectangular with cos(lat) correction, inside the pulled box
@@ -208,12 +237,45 @@ The register carries no website or phone, so RULE-2.md cannot be scored on it: i
 from, not leads. SK and WA reach into Cheshire and Derbyshire, so the county's own count is lower.</p>
 {ch_area_html}
 
+<h2>Step two, 5 Dec: from the register to a site</h2>
+<p>The pass mark and my call went in first (<code>RULE-3.md</code>). <a href="site_find.py">site_find.py</a>
+takes {sfm['sampled']} of the register's {sfm['active_43220']:,} Active plumbing and heating firms (SIC 43220,
+seeded), turns each registered name into up to six web addresses, and keeps a guess when it answers, is not
+parked and carries the firm's name words. {sfm['seconds']} seconds, GET requests only.</p>
+{sf_funnel_html}
+<p>{sf['found']} found, against my call of about 50. Then I read 30 of them, drawn by seed, against the rule:
+is this the registered firm's own site, and does it show a phone?</p>
+{sf_check_html}
+<p><b>{sc_pass} of {sc_n}: needs work, at the bottom edge.</b> One pass is borderline, and without it the line
+is kill. I had called {SC['called']}. A name is not an address: twelve of the thirty were somebody else, among
+them a town in Montana, a plumber in California and a jewellery repair chain. Five more were the right trade with
+no place on the page, which the rule fails.</p>
+<p class="mute">Read after the score, so not scored: 13 of the 30 carried the company number, the registered
+postcode or a North West place name, and 12 of those 13 passed; none of the other 17 did. The tool now marks a
+found site confirmed only with that evidence and a phone: {sf['confirmed']} of the {sf['found']}, about
+{round(100 * sf['confirmed'] / sf['firms'])} in every 100 registered firms. That filter needs its own fresh sample
+before anyone leans on it.</p>
+
+<h2>The two columns</h2>
+{sf_cols_html}
+<p><b>Schema gap.</b> {sf['schema_local']} of {sf['found']} found sites declare themselves a LocalBusiness (or
+Plumber, HVACBusiness and the like) in their own HTML; I called about 20%. Among the {sf['confirmed']} confirmed,
+{sf['confirmed_schema_local']} do, so {sf['confirmed'] - sf['confirmed_schema_local']} local trade sites tell
+search engines nothing about being a local business. The column is read straight from the page, and on the 30
+rows I read it agreed with the saved markup every time.</p>
+<p><b>Sales team.</b> Empty, as called. {sf['careers_page']} found sites have a careers or jobs page and
+{sf['sales_signal']} names a sales, telesales or business development role; {sf['sales_terms_home']} mention one
+on the home page. Firms this size do not advertise sales jobs on their own sites. The other source I had named,
+DWP Find a Job, answered "This site is now closed" on 5 Dec, so there is no keyless job-ad source in this tool
+and the sales-team question is still open.</p>
+
 <h2>Run it</h2>
 <pre>python3 trade_finder.py --area "{meta['area']}" --level bbox --out run.json
 python3 trade_finder.py --from run.json --out run.json
 python3 ch_pull.py ch.json   # experiments/2026-11-23-lead-finder/, about 470 MB streamed, one part at a time
-python3 trade_finder.py --from run.json --ch ch.json --out run-ch.json</pre>
-<p><a href="trade_finder.py">trade_finder.py</a> · stdlib only, keyless, public Overpass API ·
+python3 trade_finder.py --from run.json --ch ch.json --out run-ch.json
+python3 site_find.py ch.json sites.json --n 400 --seed 20261205   # step two: sites, schema, sales, phones</pre>
+<p><a href="trade_finder.py">trade_finder.py</a> · <a href="site_find.py">site_find.py</a> · stdlib only, keyless, public Overpass API ·
 <a href="README.md">README</a> · OSM data as of {meta['osm_timestamp']}, © OpenStreetMap contributors, ODbL ·
 <a href="../../">Proteus lab</a></p>
 </main></body></html>

@@ -136,6 +136,15 @@ course teardowns, tool vetting, real quant and crypto edge research. Nothing her
   a name search that answers without a CAPTCHA, or the domain guessed from the name and checked), then
   the schema-gap and sales-team columns on those, scored, and the hand-over note. SIC 43210 is electrical,
   so split it out or drop it if Triton wants plumbing and heating only.
+  **5 Dec nightly, step two shipped and the expedition closed on its fortnight:** RULE-3.md committed first
+  (38cd288c, D-039). `site_find.py` (experiment folder and the tool page): 400 Active SIC 43220 firms, site
+  guessed from the registered name, 102 found (called 50); hand check 12 of 30 right firm with a phone, needs
+  work at the bottom edge (called 17; twelve were another business). Schema column: 25 of 102 with
+  LocalBusiness-family markup. Sales-team column: 0 of 102, and DWP Find a Job is closed, so no keyless
+  job-ad source. A `confirmed` filter (place evidence and a phone, 47 of 102) was added after the read and
+  is unscored. Page rebuilt with the score; hand-over note at the vault's `handovers/lead-finder/HANDOVER.md`.
+  Not shipped, and not rolled over (charter): a fresh sample for `confirmed`, a working sales-team signal,
+  a better site source than the name. They are listed in the hand-over for whoever picks it up.
 
 ## Hand-overs owed to Triton (Skool reading is Proteus's; the use is Neptune's)
 
