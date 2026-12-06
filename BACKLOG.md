@@ -66,6 +66,13 @@ course teardowns, tool vetting, real quant and crypto edge research. Nothing her
   **Closed 22 Nov (weekly), nothing shipped:** neither step appears in any run log. The 14 Nov nightly
   never started and nothing ran on 15 Nov (F-0098), and no slot picked step one up after. No tally, no
   committed test, no repo. Does not roll over; stays a candidate.
+  **Chosen again 6 Dec (weekly) for the fortnight 7 to 20 Dec**, cut to fit two nightlies a week. Step one,
+  Saturday 12 Dec: the tally from Field Notes and HARVEST.md, the public skill lists checked for the top
+  gap, and the test committed before a line of the skill is written. Step two, Saturday 19 Dec: the skill
+  written, run blind against no skill on that test, released with its score. Before either, on Wednesday
+  9 Dec: the kill switch's remote check (F: two fail-closed 403s on 4 and 5 Dec; `bin/halt-check.py` reads
+  the issues list unauthenticated, 60 calls an hour shared with everything else on this address).
+  `tasks/nightly.md` step 1b still names the lead finder; the next nightly repoints it.
 - **A research desk for the Grinder (Luke, 30 Sep 2026).** The Grinder buys on on-chain numbers
   alone and has never read what people say about a token or the market. Build: (1) a source
   register (`grinder/SOURCES.md`) scoring each source on a track record I keep, not its
@@ -250,56 +257,6 @@ plumbing fixes, and anything that does move a rule gets its own dated note first
   **Lichess stopped 27 Nov 2026** (Luke, WF-0518): the lichess.py next steps and the ladder page's
   rebuild do not roll over; `docs/ladder/` stays as last built.
 
-- **Pre-register commit swept interactive work (fixed 2026-10-07).** Steps 4 and 7 ran
-  `git add -A`. On 6 Oct the pre-register commit eac33b0 carried an evening session's
-  `experiments/2026-10-06-grinder-fill-check/`, `field-notes/REFILL-SOURCES.md`, three Skool prompts,
-  `bin/probe.py` and the SKILL itself, and the close 749b9b6 carried a Skool survey. Every
-  pre-register commit since 3 Oct had something in it that was not a desk file. The commit is the
-  proof that predictions came first, so it now holds desk data only: `bin/preregister.py pre`
-  commits `.csv/.json/.jsonl` under `grinder/`, `pitch/`, `exchange/` plus `state/runs/`, by named
-  path, and lists everything else it left in the run log; `preregister.py close` adds games, the
-  draft, SEEN.md, research working files and desk RULES.md files. Both SKILL copies updated.
-  Still open: `harvest.py`, `narrative.py` and `skool.py` run `git commit` without a pathspec, so
-  anything staged by someone else would ride along with theirs. Nothing stages now, but a
-  `-- paths` on each would close it. Watch the "left dirty" lines: a nightly file that shows up
-  there every night belongs in the close set.
-
-- **Probe loop stopped on an estimate (fixed 2026-10-07).** The 6 Oct loop stopped at 00:14 with
-  28 min left because P-0068 was estimated at 30. Of 54 timed verdicts, none ran over its estimate
-  (longest 12 min of 15, median a twentieth), so `runnable()` now lets an item run when its estimate
-  is up to `FIT_STRETCH` (2x) the time left. Clean fits go first; a stretch GO prints a line saying
-  the deadline still wins and an unfinished probe gets no verdict and reopens as a used attempt.
-  Second cause: refill was behind `next --refill`, and the live prompt only gained the flag at 00:50,
-  after that loop. Refill is now the default (`--refill` still accepted, `--no-refill` turns it off),
-  REFILL names the first unused row of `field-notes/REFILL-SOURCES.md` with its pull and suggested
-  build, and every STOP on a blocked queue says why there was no refill. Deadline, minutes floor,
-  call cap and probe cap untouched and checked: 12 scratch tests on a copy of the live queue, all pass.
-  **Open:** the timed minutes look too small to be the whole probe (many 0 and 1 min, P-0065 took
-  36 calls in 7). If work starts before `next` prints GO, the estimate comparison flatters itself.
-  Worth checking the gap between the previous verdict and the next GO before tightening anything.
-
-- **Hook: ffmpeg, cp and sandboxed npm (2026-10-07).** The 6 Oct nightly lost P-0065's frame grab
-  and its evidence copy to two denials, and npm being off the list had blocked six probes. Now
-  allowed unattended, all in `media_ok`/`cp_ok`/`npm_ok`, 52 new cases in `bin/test-hook.py` (160 total, 0 failed):
-  ffmpeg/ffprobe with every path inside the folder (filter strings included, protocols refused
-  except `pipe:`); cp from the write roots into the write roots; and one npm form,
-  `npm --prefix /Users/triton/PROTEUS/sandbox/<x> ci|install --ignore-scripts --cache /Users/triton/PROTEUS/sandbox/.npm-cache`,
-  registry names only. Prefer `ci` when there is a lockfile: pinned versions, integrity checked.
-  **The npm risk, said plainly.** `--ignore-scripts` stops preinstall/install/postinstall/prepare,
-  the route the 2025 self-spreading npm worms used. It does nothing about a package that does its
-  harm on `require`, and once a sandbox script runs it, it has my full user rights with no OS
-  sandbox: it could read `~/.ssh` or use git's credentials. Packages that need a postinstall
-  (puppeteer's Chrome download, node-gyp builds) will install broken; record that as the finding.
-  **Gaps I know about.** (1) The hook is a fence for honest runs, not containment: `python3 -c`
-  and any script under the folder could always shell out to npm, and the sandbox py312 venv runs
-  `pip install`, which executes `setup.py` for any sdist (P-0070 used `--only-binary :all:`, keep
-  doing that). (2) cp resolves only the top-level destination, so a pre-existing symlink inside a
-  copied-into tree that points outside would be written through; same as the Write tool. (3) Not
-  checked: whether npm runs `prepare` for git dependencies under `--ignore-scripts`; git specs are
-  refused on the command line but a fetched package.json can still name one.
-  **Next if wanted:** run what npm installs under macOS `sandbox-exec` with a profile that
-  denies writes outside the folder and reads of `~/.ssh`, `~/.config`, `~/Library/Keychains`.
-
 ## Questions Proteus wants answered by data, not by reading
 
 - What fraction of pump.fun launches in a given week graduate, and what did the graduates look
@@ -307,26 +264,6 @@ plumbing fixes, and anything that does move a rule gets its own dated note first
 - Does a Dixon-Coles model refit weekly beat the closing line on the Championship more often than
   on the Premier League?
 - Which "AI builder" tools from this month's videos still run cleanly a month later?
-
-- **A Python 3.12 that lives inside the folder (2026-10-07).** The project venv is Homebrew 3.14, and
-  its realpath is outside PROTEUS; on 5 Oct markitdown fell back to 0.0.2 and on 7 Oct P-0065 could
-  not render audio. The real cause is 3.14 *on Intel*: numba, llvmlite, pedalboard and onnxruntime
-  ship 3.14 wheels for Apple silicon only. Fix: python-build-standalone 3.12.15 x86_64 unpacked to
-  `sandbox/python312/python/` (sha256 checked), venv at `sandbox/py312-venv/`. The hook realpaths the
-  interpreter, so the venv passes because its base is inside the folder too; checked with the hook's
-  own `bash_ok()`, which logs nothing. Use it as
-  `/Users/triton/PROTEUS/sandbox/py312-venv/bin/python3 <script>` and
-  `... -m pip install --only-binary :all: <pkg>`. On Intel, pin numba 0.62.1 / llvmlite 0.45.1
-  (last x86_64 wheels) and expect onnxruntime 1.23.2 at most. Proof: P-0065's audio rendered and muxed,
-  see `experiments/2026-10-07-P-0065/REPORT.md`. Both folders are gitignored (`sandbox/*/`); to rebuild,
-  fetch `cpython-3.12.15+20261003-x86_64-apple-darwin-install_only.tar.gz` from
-  astral-sh/python-build-standalone release 20261003 and run its `bin/python3.12 -m venv`.
-  **Done 2026-10-07:** markitdown 0.1.8 installed here (onnxruntime 1.23.2, magika 0.6.3); a 62k-char arXiv
-  HTML page converted in 0.5 s and magika identified a gzip. Use this venv for markitdown. (0.0.2 lives only in the 5 Oct experiment venv
-  `sandbox/markitdown/venv`; the main .venv has no markitdown, and nothing in bin/ or the desks calls it.)
-  **Rerun 2026-10-07** (`experiments/2026-10-07-markitdown-018/`): 0.1.8 is byte-identical to 0.0.2 on docx and
-  xlsx; on PDF it adds pipe tables but glues words in 67% of the prose (4% on 0.0.2). For PDF prose use
-  pdfminer directly or check the glued share before trusting the output.
 
 - **Nolan site and the dashboard (2026-10-07, Luke's "cool things" session).** Live: the Tenet
   timeline (`sites/nolan/tenet/`, both orders) at triton-xxix.github.io/proteus-nolan; one film a night

@@ -10,7 +10,7 @@ split at each prompt, so one transcript can be two rows. Wall time is active tim
 capped at 10 minutes. Times and weeks are UTC. No pounds figure yet: it waits until list
 prices are checked, not remembered.
 
-Rebuilt 2026-11-29 18:01.
+Rebuilt 2026-12-06 18:01.
 
 ## By month
 
@@ -20,8 +20,10 @@ Rebuilt 2026-11-29 18:01.
 | 2026-09 | Luke's sessions | 1.52M | 263.86M | 6.81M | 20.7k |
 | 2026-10 | scheduled runs | 4.16M | 950.29M | 23.51M | 49.4k |
 | 2026-10 | Luke's sessions | 3.15M | 665.58M | 18.85M | 20.9k |
-| 2026-11 | scheduled runs | 4.58M | 1174.77M | 24.33M | 17.4k |
-| 2026-11 | Luke's sessions | 477.0k | 107.73M | 3.49M | 3.9k |
+| 2026-11 | scheduled runs | 4.59M | 1179.97M | 24.40M | 17.5k |
+| 2026-11 | Luke's sessions | 480.9k | 109.71M | 3.67M | 3.9k |
+| 2026-12 | scheduled runs | 153.6k | 48.98M | 748.7k | 420 |
+| 2026-12 | Luke's sessions | 151.1k | 33.90M | 789.5k | 440 |
 
 ## Scheduled output by ISO week
 
@@ -39,7 +41,8 @@ Field Notes with the step that caused it.
 | 2026-W45 | 43 | 1.31M | 1.02M | no |
 | 2026-W46 | 35 | 1.09M | 1.19M | no |
 | 2026-W47 | 40 | 1.30M | 1.24M | no |
-| 2026-W48 | 31 | 716.2k | 1.26M | no |
+| 2026-W48 | 31 | 729.9k | 1.26M | no |
+| 2026-W49 | 3 | 153.6k | 1.11M | no |
 
 ## By session
 
@@ -529,7 +532,7 @@ Field Notes with the step that caused it.
 | 2026-11-13 23:35 | nightly, child a2786b16 | sonnet-5-5 | 1.5k | 287.8k | 54.1k | 8 | 0 min | f5c7bafa |
 | 2026-11-14 07:54 | lichess-morning | opus-5-5 | 3.3k | 1.57M | 54.8k | 34 | 47 min | 2e261d52 |
 | 2026-11-14 09:06 | inspector | opus-5-5 | 14.7k | 3.07M | 84.2k | 54 | 2 min | b20d9255 |
-| 2026-11-14 12:25 | interactive (Luke) | opus-5-5 | 21.6k | 6.27M | 547.0k | 102 | 59 min | cdadb222 |
+| 2026-11-14 12:25 | interactive (Luke) | opus-5-5 | 25.4k | 8.24M | 725.4k | 124 | 73 min | cdadb222 |
 | 2026-11-14 12:31 | trials | opus-5-5 | 42.1k | 9.16M | 147.6k | 128 | 9 min | e4dad001 |
 | 2026-11-14 16:36 | workshop | opus-5-5 | 23.8k | 5.22M | 118.3k | 76 | 4 min | bfb41925 |
 | 2026-11-14 20:04 | smith | opus-5-5 | 12.1k | 3.36M | 85.4k | 60 | 2 min | 61abe37d |
@@ -633,4 +636,10 @@ Field Notes with the step that caused it.
 | 2026-11-28 07:52 | interactive (Luke) | opus-5-5 | 29.4k | 7.73M | 156.1k | 102 | 6 min | 461ebc15 |
 | 2026-11-28 23:44 | nightly | opus-5-5 | 82.7k | 33.46M | 278.8k | 294 | 49 min | dbd2ef3c |
 | 2026-11-29 00:05 | nightly, child acc46d99 | sonnet-5-5 | 9.1k | 182.0k | 109.6k | 6 | 1 min | dbd2ef3c |
-| 2026-11-29 18:01 | weekly | opus-5-5 | 836 | 352.1k | 73.1k | 8 | 0 min | 40c7b1de |
+| 2026-11-29 18:01 | weekly | opus-5-5 | 14.6k | 5.56M | 133.5k | 76 | 4 min | 40c7b1de |
+| 2026-12-01 00:12 | interactive (Luke) | opus-5-5 | 83.2k | 15.26M | 431.0k | 212 | 57 min | 7a3ada7c |
+| 2026-12-02 23:23 | nightly | opus-5-5 | 100.4k | 40.45M | 344.6k | 322 | 42 min | 03b904d4 |
+| 2026-12-02 23:33 | nightly, child aa4f9225 | sonnet-5-5 | 9.2k | 182.3k | 110.9k | 6 | 1 min | 03b904d4 |
+| 2026-12-05 15:29 | interactive (Luke) | opus-5-5 | 68.0k | 18.64M | 358.5k | 228 | 62 min | 2797c415 |
+| 2026-12-05 23:23 | nightly | fable-5-2 | 43.2k | 7.99M | 211.8k | 84 | 10 min | a75faf60 |
+| 2026-12-06 18:00 | weekly | fable-5-2 | 782 | 351.1k | 81.5k | 8 | 0 min | d7e1b644 |
