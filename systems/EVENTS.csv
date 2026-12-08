@@ -208,3 +208,5 @@ date,market,strategy,event,price,logged_utc
 2026-12-07,IWM,ibs_gated,buy_open,274.9000,2026-12-07T22:30:01Z
 2026-12-07,EWG,ibs_gated,buy_open,40.6750,2026-12-07T22:30:01Z
 2026-12-07,EWG,ibs_gated,sell_signal,40.8400,2026-12-07T22:30:01Z
+2026-12-08,QQQ,ibs_gated,sell_signal,649.7300,2026-12-08T22:30:01Z
+2026-12-08,EWG,ibs_gated,sell_open,40.6500,2026-12-08T22:30:01Z
