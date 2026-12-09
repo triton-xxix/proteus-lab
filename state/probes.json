@@ -1,5 +1,5 @@
 {
- "next_id": 601,
+ "next_id": 602,
  "items": [
   {
    "id": "P-0001",
@@ -15265,6 +15265,28 @@
    ],
    "minutes": 0,
    "calls": 5,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0601",
+   "title": "VVG days on 12 US names (arXiv 2605.11423 on MNQ: gap, first-30m move and first-bar volume all elevated against 20 days, 77.6 percent reverse from the peak): how many such symbol-days in Yahoo's 60 days, and does the rest of the day oppose the first 30 minutes more often than on other days",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-09",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-09T23:46:54+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-09T23:47:53+0000",
+   "note": "VVG days (gap, first-30m move and first-bar volume each 1.5 times their 20-session median) are 42 of 444 symbol-days on 12 US names; the rest of the day goes against the first 30 minutes on 29 of 42 (69%) against 48% of other days, fade +0.70% before costs. I called no difference and was wrong. But 42 days sit on 19 dates (7 on 23 Nov), so a lead not a rule. Found on the way: scan.yahoo_5m puts pre-1 Nov sessions an hour early (33 of 60 SPY sessions start 08:30).",
+   "artefacts": [
+    "experiments/2026-12-09-P-0601"
+   ],
+   "minutes": 0,
+   "calls": 10,
    "denied": [],
    "luke": false
   }
