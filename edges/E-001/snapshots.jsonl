@@ -10,3 +10,27 @@
 {"at": "2026-10-21T09:33:24Z", "code": "c30e6891afa54651ba950f8af144f861", "funding": "0.00005", "last": 0.01134, "ok": true, "ticker": "MITO", "venue": "gate"}
 {"at": "2026-10-21T09:33:24Z", "code": "c30e6891afa54651ba950f8af144f861", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "MITO", "venue": "bitget"}
 {"at": "2026-10-21T09:33:24Z", "code": "c30e6891afa54651ba950f8af144f861", "err": "not in universe", "ok": false, "ticker": "MITO", "venue": "hyperliquid"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "GLMR", "venue": "binance_usdtm"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "OK", "ok": false, "ticker": "GLMR", "venue": "bybit"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "GLMR", "venue": "okx"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "funding": "0.0001", "last": 0.02561, "ok": true, "ticker": "GLMR", "venue": "gate"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "GLMR", "venue": "bitget"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "not in universe", "ok": false, "ticker": "GLMR", "venue": "hyperliquid"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "GNS", "venue": "binance_usdtm"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "params error: symbol invalid", "ok": false, "ticker": "GNS", "venue": "bybit"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "GNS", "venue": "okx"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "funding": "0.0001", "last": 1.981, "ok": true, "ticker": "GNS", "venue": "gate"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "GNS", "venue": "bitget"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "not in universe", "ok": false, "ticker": "GNS", "venue": "hyperliquid"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "HEI", "venue": "binance_usdtm"}
+{"ask": 0.05374, "at": "2026-12-08T03:02:19Z", "bid": 0.05372, "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "funding": "0.00005", "oi_value": "268535.72", "ok": true, "ticker": "HEI", "venue": "bybit"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "HEI", "venue": "okx"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "funding": "0.0000634", "last": 0.05339, "ok": true, "ticker": "HEI", "venue": "gate"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "HEI", "venue": "bitget"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "not in universe", "ok": false, "ticker": "HEI", "venue": "hyperliquid"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "MOVR", "venue": "binance_usdtm"}
+{"ask": 0.538, "at": "2026-12-08T03:02:19Z", "bid": 0.5358, "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "funding": "-0.00021516", "oi_value": "671858.23", "ok": true, "ticker": "MOVR", "venue": "bybit"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "MOVR", "venue": "okx"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "funding": "0.0001", "last": 0.535, "ok": true, "ticker": "MOVR", "venue": "gate"}
+{"ask": 0.536, "at": "2026-12-08T03:02:19Z", "bid": 0.5355, "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "ok": true, "ticker": "MOVR", "venue": "bitget"}
+{"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "not in universe", "ok": false, "ticker": "MOVR", "venue": "hyperliquid"}
