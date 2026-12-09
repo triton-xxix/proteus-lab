@@ -7,7 +7,7 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 493 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
+Verdicts so far: 494 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 
 ## Queue (8 open)
 
@@ -22,10 +22,11 @@ Verdicts so far: 493 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 | P-0460 | Munich low-cloud market at 40 days: rerun experiments/2026-11-17-P-0459/market.py from 1 Nov to the latest resolved day (about 40 events), with the 06Z price beside 09Z and a 10,000-shuffle permutation p on the low-cloud gap; number is the market gap and its p, set beside P-0459's -0.24 C on 16 days | desk | none | 2026-12-10 | 0 | 20 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
 
-## Verdicts (584)
+## Verdicts (585)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-09 | P-0598 | Lead finder without Overpass: overpass-api.de now refuses this address (banned, seen 9 Dec); can the Geofabrik Greater Manchester extract, downloaded once and filtered locally, give the same craft and shop rows the tool's OSM column used? | **works** | Geofabrik Greater Manchester extract (52 MB, one keyless GET, 24 s) read with pyosmium in 17 s gives 62 trade rows; 57 of the 57 28 Nov Overpass rows inside the county file are found again (called at least 80%), 5 new, 11 with a site or phone. A local extract replaces the Overpass server that now refuses this address; not yet wired into trade_finder.py. | `experiments/2026-12-09-P-0598` | 1 min, 12 calls, 0 denied |
 | 2026-12-09 | P-0596 | Session-weighted rescore of tonight's scanner climbers (E-023 RSI(2) 15m 5/95, E-024 Bollinger 20/2, stocks): W1 to W3 means by session instead of by trade, as arXiv 2612.02302 scores; does either stay above zero and its control | **works** | By session instead of by trade, E-023 and E-024 stay above zero and above control in all six week-cells (W1 +0.086% and +0.040% a session, p 0.02 and 0.05); I called a flip and was wrong. But W2 and W3 are p 0.17 to 0.27 by session, so the ladder place leans on W1, the week that picked them. | `experiments/2026-12-09-P-0596` | 0 min, 9 calls, 0 denied |
 | 2026-12-09 | P-0435 | Munich favourite forward count: rerun experiments/2026-11-13-P-0434/fav.py on markets settled after 11 Nov only, same 0.40 cut, no other cut; does the favourite at 0.40 or more still win well above its mid (in sample 11 of 14 at 0.52), and what does backing it at the offer make on the new nights alone? | **works** | Forward only (12 Nov to 7 Dec, 22 of 25 new Munich markets joined): the favourite at 0.40 or more won 10 of 16 at a mean mid of 0.53 (in sample 11 of 14 at 0.52); p 0.30 if the mids are right; backing at the offer +1.50 units on 16. Same lean, half the size, not separable from noise; pooled 21 of 30. | `experiments/2026-12-09-P-0435` | 0 min, 7 calls, 0 denied |
 | 2026-12-09 | P-0597 | Lead finder: can keyless OSM Overpass plus page fetches score 30 UK plumbers' sites on five checks with evidence? | **works** | Five-check site audit with evidence scored 27 of 30 held Greater Manchester trade sites (called 25), mean 3.56 of 5 (called 3.0); https and viewport on all 27 so they tell nothing, tel link on 17, trade in title 17, schema 8. The Overpass half did not run: overpass-api.de says this address is permanently banned, so the list came from the 5 Dec confirmed sites. | `experiments/2026-12-09-P-0597` | 2 min, 13 calls, 0 denied |

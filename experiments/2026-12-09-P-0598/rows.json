@@ -1,0 +1,686 @@
+{
+ "summary": {
+  "file_bytes": 52269973,
+  "downloaded_now": true,
+  "download_s": 23.6,
+  "parse_s": 17.1,
+  "tagged_objects_read": {
+   "node": 281137,
+   "way": 1045975,
+   "relation": 6847
+  },
+  "rows": 62,
+  "with_website": 11,
+  "with_phone": 4,
+  "with_website_or_phone": 11,
+  "by_source": {
+   "shop=bathroom_furnishing": {
+    "firms": 38,
+    "website": 8,
+    "phone": 3
+   },
+   "craft=plumber": {
+    "firms": 11,
+    "website": 1,
+    "phone": 0
+   },
+   "craft=hvac": {
+    "firms": 7,
+    "website": 2,
+    "phone": 1
+   },
+   "office=yes": {
+    "firms": 2,
+    "website": 0,
+    "phone": 0
+   },
+   "shop=plumbing": {
+    "firms": 1,
+    "website": 0,
+    "phone": 0
+   },
+   "craft=heating_engineer": {
+    "firms": 1,
+    "website": 0,
+    "phone": 0
+   },
+   "office=company": {
+    "firms": 1,
+    "website": 0,
+    "phone": 0
+   },
+   "office=energy_supplier": {
+    "firms": 1,
+    "website": 0,
+    "phone": 0
+   }
+  },
+  "overpass_28_nov_rows": 63,
+  "of_those_inside_extract": 57,
+  "found_again": 57,
+  "inside_but_not_found": [],
+  "new_rows_not_in_28_nov": 5
+ },
+ "rows": [
+  {
+   "osm": "node/3671766003",
+   "name": "Modern Line Bathrooms",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "OL2 6QJ",
+   "lat": 53.5671946,
+   "lon": -2.1231189
+  },
+  {
+   "osm": "node/4721922714",
+   "name": "Plumbase",
+   "source": "craft=plumber",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": 53.3968247,
+   "lon": -2.3640187
+  },
+  {
+   "osm": "node/5297487057",
+   "name": "Plumbitall",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": 53.4512452,
+   "lon": -2.1573926
+  },
+  {
+   "osm": "node/5656584887",
+   "name": "Harrison McCarthy",
+   "source": "shop=plumbing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": 53.4552322,
+   "lon": -2.113713
+  },
+  {
+   "osm": "node/8946796713",
+   "name": "Hydraulic & Gas Services",
+   "source": "office=yes",
+   "website": "",
+   "phone": "",
+   "postcode": "SK3 0BT",
+   "lat": 53.4082964,
+   "lon": -2.1724992
+  },
+  {
+   "osm": "node/8946798508",
+   "name": "Poynton Refrigerations",
+   "source": "craft=hvac",
+   "website": "",
+   "phone": "",
+   "postcode": "SK3 0BR",
+   "lat": 53.4083748,
+   "lon": -2.1701459
+  },
+  {
+   "osm": "node/9099101842",
+   "name": "Makerfield Bathrooms",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": 53.4878885,
+   "lon": -2.6383027
+  },
+  {
+   "osm": "node/9100066431",
+   "name": "BeautyFull Bathrooms",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": 53.4853919,
+   "lon": -2.6393679
+  },
+  {
+   "osm": "node/9163527663",
+   "name": "Home Squad",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": 53.5042946,
+   "lon": -2.4330805
+  },
+  {
+   "osm": "node/9188461061",
+   "name": "Toshiba Carrier UK",
+   "source": "craft=hvac",
+   "website": "",
+   "phone": "",
+   "postcode": "SK1 2AE",
+   "lat": 53.4201523,
+   "lon": -2.1450904
+  },
+  {
+   "osm": "node/9188461143",
+   "name": "Longworth & Sons",
+   "source": "craft=heating_engineer",
+   "website": "",
+   "phone": "",
+   "postcode": "SK1 2AF",
+   "lat": 53.4191998,
+   "lon": -2.1447016
+  },
+  {
+   "osm": "node/9265249680",
+   "name": "Easy Bathrooms",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "SK1 3UF",
+   "lat": 53.4017849,
+   "lon": -2.1568334
+  },
+  {
+   "osm": "node/9311933447",
+   "name": "Rightchoice Bathrooms",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": 53.5190603,
+   "lon": -2.5979083
+  },
+  {
+   "osm": "node/9592657587",
+   "name": "Aqua Safety Showers",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": 53.5341474,
+   "lon": -2.5772836
+  },
+  {
+   "osm": "node/9611814857",
+   "name": "Bluesky Plumbing",
+   "source": "craft=plumber",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": 53.5027215,
+   "lon": -2.6420016
+  },
+  {
+   "osm": "node/9627299602",
+   "name": "Refrigeration Solutions Ltd",
+   "source": "craft=hvac",
+   "website": "",
+   "phone": "",
+   "postcode": "M3 1EZ",
+   "lat": 53.491777,
+   "lon": -2.2447275
+  },
+  {
+   "osm": "node/9863862756",
+   "name": "Better Bathrooms",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "M3 5DW",
+   "lat": 53.4845127,
+   "lon": -2.2521756
+  },
+  {
+   "osm": "node/10041492477",
+   "name": "Easy Bathrooms",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": 53.4250784,
+   "lon": -2.3256114
+  },
+  {
+   "osm": "node/10053244743",
+   "name": "Jibson & Son",
+   "source": "craft=plumber",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": 53.4232291,
+   "lon": -2.3275129
+  },
+  {
+   "osm": "node/10577720724",
+   "name": "Druggit & Harding Ltd",
+   "source": "craft=plumber",
+   "website": "",
+   "phone": "",
+   "postcode": "OL1 3NJ",
+   "lat": 53.5459504,
+   "lon": -2.0943465
+  },
+  {
+   "osm": "node/10599630917",
+   "name": "Smith Brothers Stores Ltd",
+   "source": "craft=hvac",
+   "website": "",
+   "phone": "",
+   "postcode": "OL1 4AS",
+   "lat": 53.5486592,
+   "lon": -2.091949
+  },
+  {
+   "osm": "node/10711200232",
+   "name": "Saddleworth Heating Ltd",
+   "source": "office=company",
+   "website": "",
+   "phone": "",
+   "postcode": "OL4 5AB",
+   "lat": 53.5375277,
+   "lon": -2.072137
+  },
+  {
+   "osm": "node/10861062641",
+   "name": "Bathrooms by Design",
+   "source": "shop=bathroom_furnishing",
+   "website": "https://bathroomsbd.co.uk/",
+   "phone": "",
+   "postcode": "SK7 1QP",
+   "lat": 53.342159,
+   "lon": -2.1603838
+  },
+  {
+   "osm": "node/10874119828",
+   "name": "Bubbles and Dreams",
+   "source": "shop=bathroom_furnishing",
+   "website": "https://www.bubblesanddreams.com/",
+   "phone": "",
+   "postcode": "WN7 2AD",
+   "lat": 53.4962391,
+   "lon": -2.5106518
+  },
+  {
+   "osm": "node/11153601320",
+   "name": "Ventilation Design Service Ltd",
+   "source": "craft=hvac",
+   "website": "",
+   "phone": "",
+   "postcode": "OL8 4PQ",
+   "lat": 53.5270724,
+   "lon": -2.1346989
+  },
+  {
+   "osm": "node/11248235979",
+   "name": "Warwick Interiors",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "OL9 9LQ",
+   "lat": 53.5443768,
+   "lon": -2.1410491
+  },
+  {
+   "osm": "node/11341045993",
+   "name": "Clifton Trade Bathrooms",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "OL1 4EB",
+   "lat": 53.5480486,
+   "lon": -2.1008865
+  },
+  {
+   "osm": "node/11633873499",
+   "name": "We Love Bathrooms",
+   "source": "shop=bathroom_furnishing",
+   "website": "https://welove.co.uk/pages/we-love-bathrooms-showroom-wigan",
+   "phone": "+441942 311234",
+   "postcode": "WN3 4AL",
+   "lat": 53.5426061,
+   "lon": -2.6391665
+  },
+  {
+   "osm": "node/11866793024",
+   "name": "Complete En-Suites",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": 53.5435353,
+   "lon": -2.1944445
+  },
+  {
+   "osm": "node/12474626308",
+   "name": "Toilet Cubicles Online",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "OL1 3QF",
+   "lat": 53.5460202,
+   "lon": -2.1025078
+  },
+  {
+   "osm": "node/12474626369",
+   "name": "Bath To The Future",
+   "source": "shop=bathroom_furnishing",
+   "website": "https://bathtothefuture.co.uk/",
+   "phone": "",
+   "postcode": "OL1 3HZ",
+   "lat": 53.5462048,
+   "lon": -2.1004712
+  },
+  {
+   "osm": "node/12571113584",
+   "name": "Premier Gas Care",
+   "source": "craft=plumber",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": 53.5353189,
+   "lon": -2.6672812
+  },
+  {
+   "osm": "node/12723175160",
+   "name": "Pure Bathrooms",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "OL8 1LD",
+   "lat": 53.5321162,
+   "lon": -2.1136764
+  },
+  {
+   "osm": "node/13154186421",
+   "name": "LAC Air Conditioning",
+   "source": "craft=hvac",
+   "website": "https://lac-ac.uk/",
+   "phone": "+441612871227",
+   "postcode": "OL1 3JY",
+   "lat": 53.5537187,
+   "lon": -2.1061556
+  },
+  {
+   "osm": "node/13312254409",
+   "name": "The Jordon Group",
+   "source": "craft=hvac",
+   "website": "https://jordon.co.uk/",
+   "phone": "",
+   "postcode": "OL9 6QL",
+   "lat": 53.546965,
+   "lon": -2.1287374
+  },
+  {
+   "osm": "node/14362243370",
+   "name": "Iconic Bathrooms",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": 53.4243328,
+   "lon": -2.3236639
+  },
+  {
+   "osm": "node/14427008240",
+   "name": "Synergy",
+   "source": "craft=plumber",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": 53.528111,
+   "lon": -2.5001971
+  },
+  {
+   "osm": "way/496657615",
+   "name": "The Bathroom Studio",
+   "source": "shop=bathroom_furnishing",
+   "website": "https://www.bathroomstudiosale.com/",
+   "phone": "+44 161 962 8866",
+   "postcode": "M33 3ND",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/506567196",
+   "name": "Easy Bathrooms",
+   "source": "shop=bathroom_furnishing",
+   "website": "https://www.easybathrooms.com/our-showrooms/bolton-bathroom-tile-store",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/506612180",
+   "name": "Bath Safe Ltd",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/541484388",
+   "name": "The Wetroom",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "BL2 6NX",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/564604543",
+   "name": "Oldfield Bathrooms & Kitchens",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/568901337",
+   "name": "Posh Bathing Ltd",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/568901338",
+   "name": "Wetroom Steamroom Bathroom",
+   "source": "shop=bathroom_furnishing",
+   "website": "http://www.wetroomsteamroombathroom.co.uk/",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/575793720",
+   "name": "Superior Design",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/591016866",
+   "name": "A B S Gas Energy Services",
+   "source": "office=energy_supplier",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/637491083",
+   "name": "Direct Plumbing & Bathrooms",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/659868806",
+   "name": "Select Bathrooms uk Ltd..",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/666972684",
+   "name": "M&R Plumbing & Heating Ltd",
+   "source": "craft=plumber",
+   "website": "",
+   "phone": "",
+   "postcode": "BL6 5NY",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/672899035",
+   "name": "Titan",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/673312078",
+   "name": "Golita & Sons",
+   "source": "craft=plumber",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/674035284",
+   "name": "P&D Heating & Bathrooms",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/678584122",
+   "name": "Concept Heating",
+   "source": "office=yes",
+   "website": "",
+   "phone": "",
+   "postcode": "BL3 1LX",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/722681238",
+   "name": "Daubhill Plumbing & Heating",
+   "source": "craft=plumber",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/734401427",
+   "name": "Bolton Bathrooms Ltd",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/963181592",
+   "name": "Leigh Plumbing Supplies",
+   "source": "craft=plumber",
+   "website": "https://www.heritagebathrooms.com/find-a-showroom/leigh-plumbing-merchants-ltd-leigh",
+   "phone": "",
+   "postcode": "WN7 2DA",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/980255252",
+   "name": "Ashton Bathroom Centre",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/987096875",
+   "name": "Ashton Water Solutions",
+   "source": "craft=plumber",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/996233915",
+   "name": "BathTek",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/1037509263",
+   "name": "Complete Bathrooms",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/1099920945",
+   "name": "Harry Bates",
+   "source": "shop=bathroom_furnishing",
+   "website": "https://www.harrybates.co.uk/",
+   "phone": "+44 161 292 2020",
+   "postcode": "SK2 6QS",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "osm": "way/1575579439",
+   "name": "Wallers Bathroom Supplies",
+   "source": "shop=bathroom_furnishing",
+   "website": "",
+   "phone": "",
+   "postcode": "",
+   "lat": null,
+   "lon": null
+  }
+ ]
+}

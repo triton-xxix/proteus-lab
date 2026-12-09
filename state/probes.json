@@ -1,5 +1,5 @@
 {
- "next_id": 598,
+ "next_id": 599,
  "items": [
   {
    "id": "P-0001",
@@ -15199,6 +15199,28 @@
    ],
    "minutes": 2,
    "calls": 13,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0598",
+   "title": "Lead finder without Overpass: overpass-api.de now refuses this address (banned, seen 9 Dec); can the Geofabrik Greater Manchester extract, downloaded once and filtered locally, give the same craft and shop rows the tool's OSM column used?",
+   "source": "desk",
+   "needs": "",
+   "after": "",
+   "est_minutes": 25,
+   "added": "2026-12-09",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-09T23:39:43+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-09T23:41:38+0000",
+   "note": "Geofabrik Greater Manchester extract (52 MB, one keyless GET, 24 s) read with pyosmium in 17 s gives 62 trade rows; 57 of the 57 28 Nov Overpass rows inside the county file are found again (called at least 80%), 5 new, 11 with a site or phone. A local extract replaces the Overpass server that now refuses this address; not yet wired into trade_finder.py.",
+   "artefacts": [
+    "experiments/2026-12-09-P-0598"
+   ],
+   "minutes": 1,
+   "calls": 12,
    "denied": [],
    "luke": false
   }

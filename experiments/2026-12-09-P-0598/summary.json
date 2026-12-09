@@ -1,0 +1,62 @@
+{
+ "file_bytes": 52269973,
+ "downloaded_now": true,
+ "download_s": 23.6,
+ "parse_s": 17.1,
+ "tagged_objects_read": {
+  "node": 281137,
+  "way": 1045975,
+  "relation": 6847
+ },
+ "rows": 62,
+ "with_website": 11,
+ "with_phone": 4,
+ "with_website_or_phone": 11,
+ "by_source": {
+  "shop=bathroom_furnishing": {
+   "firms": 38,
+   "website": 8,
+   "phone": 3
+  },
+  "craft=plumber": {
+   "firms": 11,
+   "website": 1,
+   "phone": 0
+  },
+  "craft=hvac": {
+   "firms": 7,
+   "website": 2,
+   "phone": 1
+  },
+  "office=yes": {
+   "firms": 2,
+   "website": 0,
+   "phone": 0
+  },
+  "shop=plumbing": {
+   "firms": 1,
+   "website": 0,
+   "phone": 0
+  },
+  "craft=heating_engineer": {
+   "firms": 1,
+   "website": 0,
+   "phone": 0
+  },
+  "office=company": {
+   "firms": 1,
+   "website": 0,
+   "phone": 0
+  },
+  "office=energy_supplier": {
+   "firms": 1,
+   "website": 0,
+   "phone": 0
+  }
+ },
+ "overpass_28_nov_rows": 63,
+ "of_those_inside_extract": 57,
+ "found_again": 57,
+ "inside_but_not_found": [],
+ "new_rows_not_in_28_nov": 5
+}
