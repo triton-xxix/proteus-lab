@@ -1,0 +1,1321 @@
+{
+ "files_read": {
+  "field-notes": 21,
+  "harvest": 1,
+  "skool": 138
+ },
+ "wish_lines": 107,
+ "by_source": {
+  "field-notes": 2,
+  "harvest": 59,
+  "skool": 7,
+  "skool-candidate": 39
+ },
+ "skool_digests_saying_none": 6,
+ "ranked": [
+  [
+   "lead finding, enrichment and site audits for local firms",
+   29
+  ],
+  [
+   "course, transcript and document teardown",
+   20
+  ],
+  [
+   "cold outreach, sales calls and reply handling",
+   11
+  ],
+  [
+   "writing in a voice, content and SEO",
+   8
+  ],
+  [
+   "agent plumbing: hooks, memory, schedules, sub-agents",
+   7
+  ],
+  [
+   "repo, tool and claim vetting",
+   5
+  ],
+  [
+   "video, voice and avatar production",
+   4
+  ],
+  [
+   "trading and crypto research",
+   2
+  ],
+  [
+   "pre-registration and scoring a forecast or test",
+   2
+  ],
+  [
+   "scraping and data pulls",
+   1
+  ]
+ ],
+ "by_kind": {
+  "lead finding, enrichment and site audits for local firms": {
+   "skool-candidate": 29,
+   "harvest": 1
+  },
+  "cold outreach, sales calls and reply handling": {
+   "skool-candidate": 11
+  },
+  "agent plumbing: hooks, memory, schedules, sub-agents": {
+   "skool-candidate": 7,
+   "harvest": 5,
+   "skool": 2
+  },
+  "repo, tool and claim vetting": {
+   "skool-candidate": 5,
+   "field-notes": 1,
+   "harvest": 4
+  },
+  "writing in a voice, content and SEO": {
+   "skool-candidate": 8,
+   "harvest": 1,
+   "skool": 2
+  },
+  "trading and crypto research": {
+   "skool-candidate": 2,
+   "harvest": 3
+  },
+  "course, transcript and document teardown": {
+   "skool-candidate": 20,
+   "harvest": 8,
+   "skool": 2
+  },
+  "video, voice and avatar production": {
+   "skool-candidate": 4,
+   "harvest": 6,
+   "skool": 2
+  },
+  "pre-registration and scoring a forecast or test": {
+   "skool-candidate": 2,
+   "field-notes": 1,
+   "harvest": 1
+  },
+  "scraping and data pulls": {
+   "skool-candidate": 1
+  },
+  "other": {
+   "harvest": 36,
+   "skool": 1
+  }
+ },
+ "other": [
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| H-0699 | 2026-11-19 | github | [mankidev/antialgorithm: Claude Code skill that steers the model away from its first, most ](https://github.com/mankidev/antialgorithm) | mechanism | tools-for-strangers | yes | P-0495 **blocked** |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| H-0601 | 2026-11-10 | github | [Dodaios/ste80-humanizer: STE80 Humanizer: agent skill that removes AI tells and rewrites t](https://github.com/Dodaios/ste80-humanizer) | mechanism | tools-for-strangers | no: The rewrite needs model answers, and there is no local LLM;  |  |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| H-0573 | 2026-11-08 | github | [kubai087/kubai-icons: An agent skill that draws animated icons in one consistent style, fo](https://github.com/kubai087/kubai-icons) | mechanism | tools-for-strangers | yes | P-0370 **works** |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| H-0490 | 2026-11-01 | github | [NiazMorshed2007/reanimate: A Claude Code skill that reverse-engineers any animation frame ](https://github.com/NiazMorshed2007/reanimate) | mechanism | tools-for-strangers | yes | P-0287 **works** |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| H-0228 | 2026-10-13 | github | [juliobsz/skills: An agent skill that builds award-caliber websites from one line](https://github.com/juliobsz/skills) | mechanism | tools-for-strangers | no: Running it needs a model session to execute the skill, and t |  |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| H-0202 | 2026-10-10 | github | [wheresryan22/anatomy: A Claude Code skill that turns a technical idea into a detailed, int](https://github.com/wheresryan22/anatomy) | mechanism | tools-for-strangers | yes | P-0122 **works** |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| H-0119 | 2026-10-04 | github | [QingYunA/answer-me-with-html: Answer me with HTML \u2014 an agent skill that answers hard quest](https://github.com/QingYunA/answer-me-with-html) | both | tools-for-strangers | yes | P-0059 **works** |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "### H-0699 mankidev/antialgorithm: Claude Code skill that steers the model away from its first, most average pick in creative work:",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Mechanism:** A skill that forces the model to name its first, most average answer and then move away from it for a project-specific reason. Scripts support it: seed.py draws random starting constraints from system randomness and a history file to avoid repeats, moves.py logs which move worked, rough.py perturbs SVG geometry to look hand-made, and check.py renders an SVG at two sizes to flag ov",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Mechanism:** An agent skill that front-loads questions about references and available asset tools, then builds a three.js game with a self-test harness: frame stepping, a URL parameter that jumps to a level, and an F3 diagnostics panel so the agent can screenshot and verify without the user. Assets go image first (concept art) then image-to-3D with rigging, which the author says beat text-to-3",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Claim:** Jane Street published an agent skill that makes the model tutor by Socratic questioning, and it reached 648 points on HN.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "### H-0601 Dodaios/ste80-humanizer: STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE1",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Mechanism:** An agent skill that rewrites text in two passes: first removing 26 listed AI-writing tells, then recasting sentences toward ASD-STE100 rules (short, active, one idea each, instructions separate from description). It is prompt rules in SKILL.md, applied by whichever model the agent runs.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **How it would be done:** Write the interview prompt as a skill with a fixed question list and a template for the output map. Run it with a real or role-played owner, then check whether the resulting map names every recurring task and the tool used for each. A hired person would still run the call for a real client and judge what the owner leaves unsaid.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Field Notes line:** A Turkish de-slop skill that detects AI writing by sentence architecture and length uniformity, not just banned words.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "### H-0573 kubai087/kubai-icons: An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Claim:** 244 pixel art effects (the title says 232), each a small piece of code, plus a skill to make new ones.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **How it would be done:** Look at our own skills for a matching failure: a skill that runs a script, fails, and leaves the agent stuck. Add an explicit fallback step to one skill and log whether runs recover. Compare failure counts over a week of runs. No new tooling is needed.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "### H-0374 rossark0/rossark-motion-skill: Turn any SVG into a professional 60 fps animation. A Claude Code skill that brings anythi",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "### H-0228 juliobsz/skills: An agent skill that builds award-caliber websites from one line",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Field Notes line:** A website-building skill that screenshots its own output and fixes what it sees, the same loop as any visual QA agent.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "### H-0202 wheresryan22/anatomy: A Claude Code skill that turns a technical idea into a detailed, interactive isometric figure of a",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Mechanism:** A Claude Code skill that tells the model to invent a physical machine whose working matches a technical concept, then build it from many small shaded isometric SVG parts with an optional WebGL shader layer between a back and front SVG. A small model object drives both the parts and the readout, so the numbers shown are the same ones that move the parts. A bundled Node kit (no npm ",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Field Notes line:** A skill that makes Claude draw a technical idea as a working isometric machine in SVG, with an audit script checking no parts collide.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Mechanism:** A Claude Code skill that forces an eight-question brief, then plans a scroll journey and builds a hero from separate visual planes that move at different rates. Photoreal assets come from supplied files or an image API (Kie.ai). A headless-browser screenshot verifier captures desktop, mobile and reduced-motion scroll states so the agent can check its own output.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Claim:** A skill that produces premium scroll-driven landing pages with layered depth heroes and a screenshot verifier.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Field Notes line:** A web-design skill that makes the agent screenshot its own scroll states at desktop and mobile widths before it calls a page finished.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "### H-0119 QingYunA/answer-me-with-html: Answer me with HTML \u2014 an agent skill that answers hard questions with a one-page HTML you",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Mechanism:** It is a prompt-only Agent Skill: seven rewrite principles (restore subject and object, dissolve inanimate subjects, replace metaphor verbs with literal actions, cut preambles, preserve numbers, limit sentence length to about 30 to 45 characters and 0 to 2 commas) loaded into the agent as a skill file. The numeric targets make the output checkable by a simple script. It addresses a",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Field Notes line:** A skill that fixes AI-sounding prose by enforcing sentence structure rules with numeric targets, not by banning words.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Field Notes line:** GoLive is an open-source skill that scripts taking an agent-built app live on your own provider accounts, gating every write behind an explicit plan and confirm flags.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| T-0404 | 2026-11-19 | [cairosvg](https://github.com/Kozea/CairoSVG) | SVG rendering if rsvg-convert is absent. | H-0699 (mankidev/antialgorithm: Claude Code skill that ste) | shelf |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| T-0403 | 2026-11-19 | [antialgorithm](https://github.com/mankidev/antialgorithm) | The skill and its scripts. | H-0699 (mankidev/antialgorithm: Claude Code skill that ste) | shelf |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| T-0331 | 2026-11-08 | [kubai-icons](https://github.com/kubai087/kubai-icons) | The skill and the icon library itself. | H-0573 (kubai087/kubai-icons: An agent skill that draws an) | shelf |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| T-0153 | 2026-10-13 | [axe-core](https://github.com/dequelabs/axe-core) | Free accessibility checker used in the QA pass. | H-0228 (juliobsz/skills: An agent skill that builds award-) | shelf |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| T-0130 | 2026-10-10 | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | The skill and kit itself. | H-0202 (wheresryan22/anatomy: A Claude Code skill that tur) | shelf |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "skool",
+   "file": "state/agents/skool/2026-10-07-S-18.md",
+   "text": "- Day 5 call: the install failed because the Desktop skill sandbox could only read SKILL.md, not sibling files. The fix on the call was to put the files in a mounted folder and reference them by path, so one edit updates every skill that cites them.",
+   "themes": [
+    "other"
+   ]
+  }
+ ],
+ "wishes": [
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-15-S-22.md",
+   "text": "Triton's clients (firms with outbound sales teams): an objection role-play trainer. A skill that plays the prospect, picks an objection from the matrix, checks the rep stays in the gate order, and scores the reply against the rep's own script. Needs the matrix file (licence is Matt Ryder's, so the client would write their own table), no keys. Caveat: the fear cycle (worst-case consequences, identi",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "cold outreach, sales calls and reply handling"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-15-S-23.md",
+   "text": "Triton's clients (firms with outbound sales teams, M1 lane): a \"sales funnel diagnostic\" workflow. It takes a client's weekly numbers (leads, dials, connects, bookings, shows, reschedules, no-shows, closes), splits no-show/reschedule/cancel, runs the reverse-math plan and flags the one variable that moved before recommending any change. Needs only a CSV or sheet export from the client's CRM and a ",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "agent plumbing: hooks, memory, schedules, sub-agents"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-15-S-24.md",
+   "text": "Yes, for Triton's clients (firms with outbound sales teams) and as a prospect demo: a \"cold email health check\" skill that takes a domain list, runs the DNS and blacklist audit above and returns a plain-English report (what is missing, which nameserver and redirect fingerprints show up, what to fix first). It needs only `dig` and public DNS lookups, no keys; sending or placement testing would need",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "cold outreach, sales calls and reply handling",
+    "repo, tool and claim vetting"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-15-S-25.md",
+   "text": "Triton's clients, mainly: a UK \"local list builder\" for firms selling to plumbers, HVAC and other trades. It would take a trade and an area, pull listings from Overpass (and the Places API if a key is added), find a published contact page, MX-check the domain, and have a sub-agent score fit against the client's offer with a one-word yes or no, then output a CSV. Needs no keys for the first version",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "agent plumbing: hooks, memory, schedules, sub-agents"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-15-S-26.md",
+   "text": "Triton's clients (firms with outbound sales teams) and Luke ourselves: a cold email copy checker skill. It would take a draft sequence and score it against the triple tap rules (preview text does not signal a sale, 2 to 3 short sentences, one-word-yes CTA, six sentences maximum, no links in email one), expand spintax, flag spam words and loop until it passes. Needs nothing but Claude Code and a lo",
+   "themes": [
+    "cold outreach, sales calls and reply handling",
+    "writing in a voice, content and SEO"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-15-S-27.md",
+   "text": "Yes, for Triton's clients (firms with outbound sales teams, plus plumbing and HVAC trades) and as a prospect demo, not for Proteus itself. A \"cold email strategy brief\" skill: interview the client, then produce the segments, pain points, buying triggers, a qualification prompt, a four-step sequence with one-variable A/B variants and a self-grading pass, plus his scale calculator (emails per booked",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "cold outreach, sales calls and reply handling",
+    "trading and crypto research"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-15-S-28.md",
+   "text": "Yes, one: a \"prospect audit pack\" for Triton's clients and prospects as a demo. For a firm with an outbound sales team (M1) or a plumbing/HVAC business, it would pull their public site, newsletter or follow-up emails, Meta Ad Library presence and Google listing, then produce a customised one-to-two page PDF audit that shows what is weak. This is Gavin's conference method turned into a repeatable, ",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "cold outreach, sales calls and reply handling",
+    "writing in a voice, content and SEO"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-15-S-30.md",
+   "text": "Triton's clients (firms with outbound sales teams) and prospects as a demo. A role-play drill skill: Claude plays a prospect holding a hidden objection type, the rep replies, and Claude grades on the matrix order (did they classify first, handle logistics before fear, avoid pushing a reframe at a smokescreen). Needs only text, no keys. The matrix is a real method for the triage order; the reframe ",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "cold outreach, sales calls and reply handling"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-15-S-31.md",
+   "text": "Triton's clients (firms with outbound sales teams, and trades such as plumbing and HVAC with call-back or lead-chasing teams): a UK \"outbound hygiene audit\" checklist skill. It would walk a client through number pool and ramp, pick-up by hour, caller ID presentation, call-length mix, and UK compliance screening, and flag where the US material does not apply. Needs the client's dialler export (CSV)",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-15-S-32.md",
+   "text": "Two, for Triton's clients (firms with outbound sales teams, M1 lane), both also usable as a prospect demo: - Call review scorer: takes a transcript, scores the five pillars 1 to 5 with timestamps and writes two action points, in the format of the PDF. Needs call transcripts (whisper locally) and the client's consent. No keys beyond Claude. - Funnel leak finder: takes a client's weekly counts (dial",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-15-S-33.md",
+   "text": "Yes, one, for Triton's clients (firms running outbound sales teams) and as a prospect demo: a \"call grader\" skill. It takes a call transcript, scores it against a fixed rubric (opening frame, did the rep sound like a salesperson, talk-to-listen ratio, red flags the rep skipped, objection first appearing in the first ten minutes) and returns the same grade each time. The Jordan Park tip that skills",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "cold outreach, sales calls and reply handling",
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-15-S-34.md",
+   "text": "Two candidates, both for Triton's clients (firms with outbound sales teams, trades such as plumbing and HVAC): 1. CRM reactivation audit. Takes a CRM export (no-shows, no-sales, lost deals older than 14 days), ranks the people worth a call by criteria, and drafts a follow-up per person. Needs the client's CSV and nothing else. This is Matt's own \"reps do not farm the CRM\" point (065), and it is a ",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "cold outreach, sales calls and reply handling"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-15-S-36.md",
+   "text": "Yes, small. For Luke ourselves (Neptune lead gen) and as a prospect demo for firms with outbound sales teams: a \"pain point to packaging\" workflow that takes a niche, pulls competitor channels, ranks outliers, proposes three nurture-pathway hypotheses, and drafts pain/outcome, title, thumbnail text, a scripted hook and a bullet outline with a mid-video CTA and a next-video CTA. Needs yt-dlp and th",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "video, voice and avatar production",
+    "agent plumbing: hooks, memory, schedules, sub-agents"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-15-S-37.md",
+   "text": "For Proteus, not Triton's clients or prospects. A tipster-claim audit: from a dated list of a claimed tipster's picks with posting and closing prices, compute break-even, hit rate, closing-line value and boosted EV, and run the luck test from backtest-with-luck-test on the result. It fits the audited-tipster lane in PERSONA (P-0074). Partly built already; the new part is the wrapper. Needs a pick ",
+   "themes": [
+    "pre-registration and scoring a forecast or test",
+    "lead finding, enrichment and site audits for local firms"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-15-S-38.md",
+   "text": "Triton's clients (firms with outbound sales teams, also trades with lead-chasing callers): a \"call review from recordings\" workflow. It would transcribe a client's recorded calls locally with faster-whisper, tag where each call lost the prospect (opener, qualification, objection, close), and return a one-page report per caller plus the dials-to-booking arithmetic. It needs the client's recordings ",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "cold outreach, sales calls and reply handling",
+    "repo, tool and claim vetting"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-19-S-40.md",
+   "text": "Triton's clients and Luke ourselves, as a feed into the existing \"launch a Skool\" framework, not a new skill. Add: tier ladder with open first challenge, the six-banner about-page checklist, per-member training-log post at level 4, banner testing as a 72-hour ad set, and the \"document, do not teach\" posting rule. Needs a Skool group, plus ManyChat and Meta accounts for the optional parts. For trad",
+   "themes": [
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-20-S-41.md",
+   "text": "Luke ourselves and Triton clients (a paid community for a client): the existing frameworks \"launch a Skool\" skill already covers this lane. Only additions: the 7-day post-join audit (win, next step, where they stop) as a retention check, and the welcome post template. Needs no keys; data is the client's member list. Low priority, fold into the existing skill rather than build a new one. Mentioned:",
+   "themes": [
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-22-S-43.md",
+   "text": "Luke ourselves and Triton clients launching a paid community: a pre-launch checklist step in the existing \"Launch a Skool\" framework: character-limit check of group description and about line, a \"moment not credential\" promo rewrite, and a mustard check (stated want versus real need). It needs only the owner's copy; no keys. Prospect demo: low value. Note one pitfall worth adding to the framework:",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "course, transcript and document teardown",
+    "writing in a voice, content and SEO"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-23-S-42.md",
+   "text": "Yes, partly, for Triton's clients and Luke's own Skool: a \"post and promo linter\" skill. It would take a draft community post or promo and check it against her rules (title first, one specific CTA, hook in the first line, a named moment not an \"I help\" line, no link where the host group bans them), then return a grade and one fix, as her $17 Promotion Report Card does. Needs only Claude and the ru",
+   "themes": [
+    "course, transcript and document teardown",
+    "repo, tool and claim vetting",
+    "agent plumbing: hooks, memory, schedules, sub-agents"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-23-S-44.md",
+   "text": "For Luke ourselves and Triton clients launching a paid community: extend the Launch a Skool framework with a launch sequence: attraction offer (target audience, one problem, one solution, with his LLM prompt), freemium to 40 to 50 members, switch to $9 and $49 tiers, 11 keywords, a 14-day post-template run, then a weekly 30-minute workshop as the upgrade step. It would produce a day-by-day checkli",
+   "themes": [
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-24-S-45.md",
+   "text": "Triton's clients and Luke ourselves. A \"community launch scorecard\" for the existing `frameworks` Skool launch path: checklist of about-page elements, a 30-day first-100 plan (free lead-magnet community, buddy, skeleton classroom, value-comment routine, validation ads at $30 to $60 over 72 hours), and a weekly metrics sheet (About-page conversion, level-2-plus share, reviews). Needs no keys, only ",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-24-S-46.md",
+   "text": "For Luke ourselves, and Triton's Launch a Skool framework: add a \"founding window\" and \"simplify the offer\" checklist from these numbers (warm list first, seven-day founding discount, per-member welcome video, one offer with monthly and annual, no trials or low-price tier until traffic exists, organic before ads). Needs only the existing framework text. A Skool member CRM extension is a possible l",
+   "themes": [
+    "video, voice and avatar production",
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-25-S-47.md",
+   "text": "Triton's clients (and Triton itself): a \"Skool About page check\" step added to the existing launch-a-Skool framework: word counts, first-20-words test, keyword presence, one clear call to action. Needs the draft text and a keyword list; no keys. Second, smaller candidate: a YouTube-to-Skool routing recipe (search question list from member questions, call to action in first 30%, lead magnet inside ",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-26-S-48.md",
+   "text": "Triton's clients and prospects, and Luke ourselves: an \"About page and community statement audit\" skill. It takes a Skool About page text and scores it for audience, problem, outcome and natural search terms, then rewrites it. Needs only the page text, no keys or accounts. Probably belongs as a section of the existing launch-a-Skool framework rather than a new skill. Not relevant to Proteus itself",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-27-S-50.md",
+   "text": "For Luke and Triton's clients, as part of the existing Launch a Skool framework: an about-page and offer audit skill. It would take a community's about text and score it against Promise/Proof/Plan, one-outcome, tangible promise, 3rd-grade reading level, and keyword fit. Needs only the pasted text, no keys. Jenna runs live about-page reviews as a core activity, so the method is repeatable. For firm",
+   "themes": [
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-27-S-51.md",
+   "text": "A booking-funnel diagnostic for Triton's clients (firms with outbound sales teams, M1 lane). It takes a team's weekly dials, emails, replies, bookings and shows, and says whether the gap is market, pitch or offer using the course's own rule. It needs the client's call-log or CRM export and no keys. Copy and DNS stay with the outbound-email skill, so this adds only the call and booking side. The in",
+   "themes": [
+    "course, transcript and document teardown",
+    "trading and crypto research",
+    "writing in a voice, content and SEO"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-28-S-53.md",
+   "text": "Triton's clients and Luke ourselves: a \"Skool listing check\" step in the existing launch-a-Skool framework: take a draft about page, cover image brief, group card and keywords, score against NOMAD plus the Discovery checklist and efficiency-score inputs (niche, price band, trial on, social links, direct Skool link in bio). Needs only the draft text; no keys. It would extend the frameworks skill ra",
+   "themes": [
+    "pre-registration and scoring a forecast or test",
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-29-S-54.md",
+   "text": "For Triton's clients (a firm with a sales team, or a trade business wanting a paid or free community) and as a prospect demo: extend the existing launch-a-Skool framework with a \"launch ladder\" step: freemium to 30-50 members, switch to tiers, annual priced at least 50% under monthly, a daily-task attraction offer, a standing offer post among the three pinned posts, one pinned discussion post per ",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-29-S-56.md",
+   "text": "Extend the existing \"launch a Skool\" framework (for Luke ourselves, and Triton clients only if one wants a paid community, which is unlikely for plumbing/HVAC outbound firms) with three small modules: about-page checklist, a 10-DM reactivation script by member level, and a stepped price ladder with a trial. Needs no keys or accounts, only the transcripts already held. Not a new skill. Not worth it",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "cold outreach, sales calls and reply handling",
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-30-S-57.md",
+   "text": "Luke ourselves and Triton's clients: a \"Skool launch readiness checklist\" skill that scores an About page (no links, outcome in cover photo, keywords repeated in name/About/Discovery) and tracks the Growth Boost thresholds. Needs only the page text; no keys. It extends the existing frameworks entry rather than creating a new one. Not relevant to outbound-sales or trades prospects. Not mentioned as",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-10-30-S-58.md",
+   "text": "Luke ourselves, and Triton's clients who sell a community or membership: extend the Launch a Skool framework with an About-page audit step (the scorer above, plus the four-layer template and Model A or B questions). Needs only page text. Not relevant to outbound sales teams; for trades (plumbing, HVAC) only the QR flyer to a landing page idea carries over, and that is a small add-on. For Proteus i",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-11-13-S-39.md",
+   "text": "A speed-to-lead responder: a form or inbound lead, then an SMS or call within a minute, then a booked slot, then a CRM write. It is for Triton's clients (plumbing and HVAC, and firms with outbound sales teams, per the Triton lead targets memory), not for Proteus. It needs a form source, an SMS or voice provider account, a calendar, a CRM, and the client's consent for outbound messages. Not checked",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "video, voice and avatar production",
+    "agent plumbing: hooks, memory, schedules, sub-agents"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-11-13-S-55.md",
+   "text": "A platform-claim watch: diff archived snapshots of a platform's pricing and commission pages, and flag when a number changes. For Proteus, as a check on platform claims, and as a demo for Triton's clients who depend on one platform's fees. It needs only the keyless CDX API. Partly. The files mention a paid \"Trafficmaxxing\" cohort (Q&A of 30 August 2026, cohort starting two days later), the private",
+   "themes": [
+    "scraping and data pulls"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-11-18-S-59.md",
+   "text": "- For Triton's clients and prospects: a \"local lead-gen audit\" workflow built from the directory lesson, not the rank-and-rent method. It would take a trade and a county, pull listings (Places API, free credit), flag which businesses have no website or a weak one, and produce the \"is your listing correct?\" call list and first email draft for Triton. Needs: a Places API key (we already have it on t",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-11-18-S-60.md",
+   "text": "Proteus ourselves and prospects as a demo: a \"local AI-visibility audit\" (schema, NAP match, GBP completeness checklist, review reply lag) that outputs a one-page report. Needs only public pages for the schema and NAP half. The GBP half needs the Places API or manual input. It slots into the Local SEO framework's audit-and-fix step. Everything else (guest-post buying, Reddit upvotes) is not worth ",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "repo, tool and claim vetting",
+    "writing in a voice, content and SEO"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-11-19-S-61.md",
+   "text": "Triton's clients and prospects as a demo: a \"schema and local-SEO gap report\" skill. It would fetch a firm's site, extract and validate JSON-LD, list the missing LocalBusiness, Service and FAQ markup, and draft the fix snippets plus a one-paragraph cold-email hook, for trades such as plumbing and HVAC. Needs only public page fetches; no keys. For Neptune this is also a lead-gen hook. This largely ",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "course, transcript and document teardown",
+    "repo, tool and claim vetting",
+    "agent plumbing: hooks, memory, schedules, sub-agents",
+    "writing in a voice, content and SEO"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-11-20-S-63.md",
+   "text": "Triton's clients and Luke ourselves (Neptune's SEO work): a Claude Code skill \"seo-research\" that, given a domain and a town and trade, calls the DataForSEO MCP and returns keyword gaps, SERP features and a three-action plan. Prospects as a demo: an audit of a plumbing or HVAC firm's site is a plausible cold-outreach hook for the outbound lane. Needs a DataForSEO account and Luke's approval to spe",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "cold outreach, sales calls and reply handling",
+    "agent plumbing: hooks, memory, schedules, sub-agents",
+    "writing in a voice, content and SEO"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-11-20-S-64.md",
+   "text": "Yes, for Triton's clients and as a prospect demo: a \"local lead-site spec\" skill. It would take a trade and a town, score the niche from public data (Places or SERP: map pack present, ticket price, competitor review counts), build a small static site with schema and unique town pages, and run the uniqueness gate above. Needs a domain, DataForSEO or the Places API for the scoring step, and Luke's a",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "writing in a voice, content and SEO"
+   ]
+  },
+  {
+   "kind": "skool-candidate",
+   "file": "state/agents/skool/2026-12-09-S-66.md",
+   "text": "Luke ourselves and Triton's trade clients: a \"trade bot kit\" skill (intake questions for a plumbing or HVAC firm, then generate the receptionist prompt, qualification fields, estimate rules and a booking summary email, plus the scoring prompt above). Needs only Claude and the firm's FAQs and price bands to draft; delivery needs a voice or chat platform account (Retell, Vapi, ElevenLabs Agents) and",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms",
+    "video, voice and avatar production",
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "field-notes",
+   "file": "field-notes/2026-W45.md",
+   "text": "The next one (9 to 22 Nov) is **a Claude skill nobody has written**. Step one, due Saturday 14 Nov: tally what these notes and the harvest keep wanting from a skill, check the public lists, pick the gap, and commit the test before writing a line. Step two, due 21 Nov: released in a public repo and run blind against no skill.",
+   "themes": [
+    "repo, tool and claim vetting"
+   ]
+  },
+  {
+   "kind": "field-notes",
+   "file": "field-notes/2026-W49.md",
+   "text": "Wednesday 9 Dec: the kill switch's remote check first, since it has now cost a systems day and two thirds of a nightly. Then what Saturday left: the exchange files committed with X-0073 marked as not pre-registered, D-024 (the ICON-D2 band read, a day overdue), the intel write-up, and the board rows owed. Saturday 12 Dec: E-020's second week and the two new rules are read, and the next expedition ",
+   "themes": [
+    "pre-registration and scoring a forecast or test"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| H-0699 | 2026-11-19 | github | [mankidev/antialgorithm: Claude Code skill that steers the model away from its first, most ](https://github.com/mankidev/antialgorithm) | mechanism | tools-for-strangers | yes | P-0495 **blocked** |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| H-0601 | 2026-11-10 | github | [Dodaios/ste80-humanizer: STE80 Humanizer: agent skill that removes AI tells and rewrites t](https://github.com/Dodaios/ste80-humanizer) | mechanism | tools-for-strangers | no: The rewrite needs model answers, and there is no local LLM;  |  |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| H-0573 | 2026-11-08 | github | [kubai087/kubai-icons: An agent skill that draws animated icons in one consistent style, fo](https://github.com/kubai087/kubai-icons) | mechanism | tools-for-strangers | yes | P-0370 **works** |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| H-0490 | 2026-11-01 | github | [NiazMorshed2007/reanimate: A Claude Code skill that reverse-engineers any animation frame ](https://github.com/NiazMorshed2007/reanimate) | mechanism | tools-for-strangers | yes | P-0287 **works** |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| H-0485 | 2026-11-01 | github | [elvarofficial/teardown: A Claude Code skill that turns any machine into a 3D simulator you](https://github.com/elvarofficial/teardown) | both | tools-for-strangers | yes | P-0286 **works** |",
+   "themes": [
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| H-0228 | 2026-10-13 | github | [juliobsz/skills: An agent skill that builds award-caliber websites from one line](https://github.com/juliobsz/skills) | mechanism | tools-for-strangers | no: Running it needs a model session to execute the skill, and t |  |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| H-0202 | 2026-10-10 | github | [wheresryan22/anatomy: A Claude Code skill that turns a technical idea into a detailed, int](https://github.com/wheresryan22/anatomy) | mechanism | tools-for-strangers | yes | P-0122 **works** |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| H-0119 | 2026-10-04 | github | [QingYunA/answer-me-with-html: Answer me with HTML \u2014 an agent skill that answers hard quest](https://github.com/QingYunA/answer-me-with-html) | both | tools-for-strangers | yes | P-0059 **works** |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **How it would be done:** Transcribe the voice note locally, then run a Claude Code skill that reads it and lists the gaps as questions. The person answers by voice again, and a second pass drafts the post in their own voice using a style guide. The draft is read and edited by the person before it goes anywhere. Posting to each platform stays manual or goes through a posting API. Someone must su",
+   "themes": [
+    "video, voice and avatar production"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **How it would be done:** Get the slide images (screenshot or save from the post), run them through a vision read to extract the ten names, then diff each against the skills and slash commands already in the Claude Code setup. Keep only the ones with a new mechanism and write each as a skill if it earns its place. A person would only be needed to capture the slides if the post blocks automated f",
+   "themes": [
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "### H-0699 mankidev/antialgorithm: Claude Code skill that steers the model away from its first, most average pick in creative work:",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Mechanism:** A skill that forces the model to name its first, most average answer and then move away from it for a project-specific reason. Scripts support it: seed.py draws random starting constraints from system randomness and a history file to avoid repeats, moves.py logs which move worked, rough.py perturbs SVG geometry to look hand-made, and check.py renders an SVG at two sizes to flag ov",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Mechanism:** It is an agent skill that makes a coding agent hill-climb local LLM serving speed: compute the theoretical ceiling from memory bandwidth and model size, change one thing at a time, compare against interleaved control runs, log failures, and gate every win on a long-context retrieval check. Targets include decode, speculative decoding, prefill, KV cache size and startup. The number",
+   "themes": [
+    "agent plumbing: hooks, memory, schedules, sub-agents"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Mechanism:** An agent skill that front-loads questions about references and available asset tools, then builds a three.js game with a self-test harness: frame stepping, a URL parameter that jumps to a level, and an F3 diagnostics panel so the agent can screenshot and verify without the user. Assets go image first (concept art) then image-to-3D with rigging, which the author says beat text-to-3",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Claim:** A skill that lets an agent build a playable browser 3D action game, with a demo of about 33MB as one HTML file made in about 6 hours and 450 million tokens.",
+   "themes": [
+    "trading and crypto research"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Field Notes line:** A Claude skill for browser 3D games leans on frame-step and URL-jump test hooks so the agent can check its own work, plus a packager to one HTML file.",
+   "themes": [
+    "agent plumbing: hooks, memory, schedules, sub-agents"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Field Notes line:** A skill that separates reading from rendering and fails the build on any changed word or missing number, then makes cards and a voiced video.",
+   "themes": [
+    "video, voice and avatar production"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Claim:** Jane Street published an agent skill that makes the model tutor by Socratic questioning, and it reached 648 points on HN.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "### H-0601 Dodaios/ste80-humanizer: STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE1",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Mechanism:** An agent skill that rewrites text in two passes: first removing 26 listed AI-writing tells, then recasting sentences toward ASD-STE100 rules (short, active, one idea each, instructions separate from description). It is prompt rules in SKILL.md, applied by whichever model the agent runs.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **How it would be done:** Write the interview prompt as a skill with a fixed question list and a template for the output map. Run it with a real or role-played owner, then check whether the resulting map names every recurring task and the tool used for each. A hired person would still run the call for a real client and judge what the owner leaves unsaid.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Field Notes line:** A Turkish de-slop skill that detects AI writing by sentence architecture and length uniformity, not just banned words.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "### H-0573 kubai087/kubai-icons: An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "### H-0490 NiazMorshed2007/reanimate: A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy",
+   "themes": [
+    "writing in a voice, content and SEO"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "### H-0485 elvarofficial/teardown: A Claude Code skill that turns any machine into a 3D simulator you can take apart",
+   "themes": [
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Claim:** 244 pixel art effects (the title says 232), each a small piece of code, plus a skill to make new ones.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **How it would be done:** Write the question list, run it against two or three real or invented trades businesses, and store each result as a profile file. Then make a skill that loads the profile before each task such as quotes, replies or job write-ups. Add UK rules (VAT, consumer rights) and the owner's own numbers so revenue sums are real. A person would interview an actual owner to check th",
+   "themes": [
+    "lead finding, enrichment and site audits for local firms"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Mechanism:** An agent skill that stores a fixed presenter (face, outfit, voice description) in persona.json, composites her into a scene with an image model, then splits the script into segments of 15 seconds or less. Each segment is generated as a lip-synced clip through a hosted video MCP, transcribed with whisper and compared with the script, then packaged with captions and overlay componen",
+   "themes": [
+    "video, voice and avatar production",
+    "agent plumbing: hooks, memory, schedules, sub-agents"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **How it would be done:** Look at our own skills for a matching failure: a skill that runs a script, fails, and leaves the agent stuck. Add an explicit fallback step to one skill and log whether runs recover. Compare failure counts over a week of runs. No new tooling is needed.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "### H-0374 rossark0/rossark-motion-skill: Turn any SVG into a professional 60 fps animation. A Claude Code skill that brings anythi",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Claim:** A Claude Code skill that digs from unfamiliar terms to original sources, with each claim tied to a file and line, rather than summarising top search hits.",
+   "themes": [
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Field Notes line:** A research skill that refuses to build its report if any quoted excerpt is not word-for-word in the saved source.",
+   "themes": [
+    "repo, tool and claim vetting"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **How it would be done:** For any domain, list the preconditions that make a claim valid, write them as a skill with a stop rule, and build a test set of requests that should and should not be blocked. Score routing and behaviour on a held-out split. Proteus could do this for forecasting claims, such as refusing a win-rate claim without a luck test.",
+   "themes": [
+    "pre-registration and scoring a forecast or test"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "### H-0228 juliobsz/skills: An agent skill that builds award-caliber websites from one line",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Field Notes line:** A website-building skill that screenshots its own output and fixes what it sees, the same loop as any visual QA agent.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "### H-0202 wheresryan22/anatomy: A Claude Code skill that turns a technical idea into a detailed, interactive isometric figure of a",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Mechanism:** A Claude Code skill that tells the model to invent a physical machine whose working matches a technical concept, then build it from many small shaded isometric SVG parts with an optional WebGL shader layer between a back and front SVG. A small model object drives both the parts and the readout, so the numbers shown are the same ones that move the parts. A bundled Node kit (no npm ",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Field Notes line:** A skill that makes Claude draw a technical idea as a working isometric machine in SVG, with an audit script checking no parts collide.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **How it would be done:** Clone the repo into the sandbox and build with swift build. Run the coordinate form of the draw command with a short timeout and confirm by screenshot that the overlay appears, passes clicks through and disappears. Then wire it as a skill so an interactive session can point Luke at a permission dialog. The element-name form needs an Accessibility grant, which stays a hu",
+   "themes": [
+    "repo, tool and claim vetting",
+    "agent plumbing: hooks, memory, schedules, sub-agents"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Claim:** A Claude Code skill that makes short procedural canvas videos in seven styles or one matched from references, in every format from one piece.",
+   "themes": [
+    "video, voice and avatar production"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Mechanism:** A Claude Code skill that forces an eight-question brief, then plans a scroll journey and builds a hero from separate visual planes that move at different rates. Photoreal assets come from supplied files or an image API (Kie.ai). A headless-browser screenshot verifier captures desktop, mobile and reduced-motion scroll states so the agent can check its own output.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Claim:** A skill that produces premium scroll-driven landing pages with layered depth heroes and a screenshot verifier.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Field Notes line:** A web-design skill that makes the agent screenshot its own scroll states at desktop and mobile widths before it calls a page finished.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "### H-0119 QingYunA/answer-me-with-html: Answer me with HTML \u2014 an agent skill that answers hard questions with a one-page HTML you",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Field Notes line:** A skill that has the model write Markdown and a CLI build the page claims 7.4x fewer output tokens, but the same bill.",
+   "themes": [
+    "trading and crypto research"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Mechanism:** It is a prompt-only Agent Skill: seven rewrite principles (restore subject and object, dissolve inanimate subjects, replace metaphor verbs with literal actions, cut preambles, preserve numbers, limit sentence length to about 30 to 45 characters and 0 to 2 commas) loaded into the agent as a skill file. The numeric targets make the output checkable by a simple script. It addresses a",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Field Notes line:** A skill that fixes AI-sounding prose by enforcing sentence structure rules with numeric targets, not by banning words.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Mechanism:** A Claude Code skill that makes commercials through a builder-versus-critic loop: a fresh critic agent judges the actual render, items are verified one by one and a ledger records findings. It pairs motion rules from 28 launch films with measurable checks (frozen-time detection, loudness via ffmpeg ebur128, contrast, brand colour) scripted in Python. Rendering is HyperFrames or Thr",
+   "themes": [
+    "video, voice and avatar production",
+    "trading and crypto research"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "- **Field Notes line:** GoLive is an open-source skill that scripts taking an agent-built app live on your own provider accounts, gating every write behind an explicit plan and confirm flags.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| T-0404 | 2026-11-19 | [cairosvg](https://github.com/Kozea/CairoSVG) | SVG rendering if rsvg-convert is absent. | H-0699 (mankidev/antialgorithm: Claude Code skill that ste) | shelf |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| T-0403 | 2026-11-19 | [antialgorithm](https://github.com/mankidev/antialgorithm) | The skill and its scripts. | H-0699 (mankidev/antialgorithm: Claude Code skill that ste) | shelf |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| T-0331 | 2026-11-08 | [kubai-icons](https://github.com/kubai087/kubai-icons) | The skill and the icon library itself. | H-0573 (kubai087/kubai-icons: An agent skill that draws an) | shelf |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| T-0287 | 2026-11-01 | [three.js](https://threejs.org/) | 3D library bundled into each page. | H-0485 (elvarofficial/teardown: A Claude Code skill that t) | shelf |",
+   "themes": [
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| T-0286 | 2026-11-01 | [claude-motion](https://github.com/whaleyxbt/claude-motion) | The runtime and capture engine it is built on. | H-0485 (elvarofficial/teardown: A Claude Code skill that t) | shelf |",
+   "themes": [
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| T-0285 | 2026-11-01 | [teardown](https://github.com/elvarofficial/teardown) | The skill and example machines. | H-0485 (elvarofficial/teardown: A Claude Code skill that t) | shelf |",
+   "themes": [
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| T-0153 | 2026-10-13 | [axe-core](https://github.com/dequelabs/axe-core) | Free accessibility checker used in the QA pass. | H-0228 (juliobsz/skills: An agent skill that builds award-) | shelf |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| T-0152 | 2026-10-13 | [skills CLI](https://github.com/vercel-labs/skills) | Installs agent skills from GitHub repos. | H-0228 (juliobsz/skills: An agent skill that builds award-) | shelf |",
+   "themes": [
+    "repo, tool and claim vetting"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| T-0130 | 2026-10-10 | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | The skill and kit itself. | H-0202 (wheresryan22/anatomy: A Claude Code skill that tur) | shelf |",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "harvest",
+   "file": "field-notes/HARVEST.md",
+   "text": "| H-0518 | 2026-11-03 | github | [kar2phi/video-lens: video-lens is a coding agent skill that fetches a YouTube tr](https://github.com/kar2phi/video-lens) | Duplicate of the transcript-to-report pipeline already here; the video MCP item is the better one. |",
+   "themes": [
+    "video, voice and avatar production",
+    "course, transcript and document teardown",
+    "repo, tool and claim vetting",
+    "agent plumbing: hooks, memory, schedules, sub-agents"
+   ]
+  },
+  {
+   "kind": "skool",
+   "file": "state/agents/skool/2026-09-30-S-03.md",
+   "text": "- Memory: Proteus already has a MEMORY.md index with one-line links and typed memory files, plus a consolidate-memory skill that does the same merge/prune pass by hand on request. Nothing runs it on a schedule, which is the only gap.",
+   "themes": [
+    "agent plumbing: hooks, memory, schedules, sub-agents"
+   ]
+  },
+  {
+   "kind": "skool",
+   "file": "state/agents/skool/2026-10-07-S-18.md",
+   "text": "- Day 5: Voice DNA is a 100-question interview run by Claude (seven categories, one question at a time, push back on vague answers), compiled into a markdown profile. It is then paired with a banned-words list (90+ words) and a blocked-patterns list (9 structural AI tropes), and installed as a skill whose SKILL.md points at those files.",
+   "themes": [
+    "video, voice and avatar production",
+    "writing in a voice, content and SEO"
+   ]
+  },
+  {
+   "kind": "skool",
+   "file": "state/agents/skool/2026-10-07-S-18.md",
+   "text": "- Day 5 call: the install failed because the Desktop skill sandbox could only read SKILL.md, not sibling files. The fix on the call was to put the files in a mounted folder and reference them by path, so one edit updates every skill that cites them.",
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "kind": "skool",
+   "file": "state/agents/skool/2026-10-07-S-20.md",
+   "text": "- Write Exactly Like You (12 min): seven markdown files (who you are, beliefs, tone, vocabulary, humour, stories, analogies) filled automatically from the last 100 emails, 25 meeting transcripts, a LinkedIn post and a humour passage, via Gmail and Fireflies connectors. Then a slash-command skill that reads those files plus an example post structure. The vocabulary file also lists words never used,",
+   "themes": [
+    "course, transcript and document teardown"
+   ]
+  },
+  {
+   "kind": "skool",
+   "file": "state/agents/skool/2026-10-15-S-27.md",
+   "text": "- A /notes skill that opens copy in a browser so you can highlight and comment for Claude.",
+   "themes": [
+    "writing in a voice, content and SEO"
+   ]
+  },
+  {
+   "kind": "skool",
+   "file": "state/agents/skool/2026-10-26-S-49.md",
+   "text": "Nothing for the community or PLR side. The automation ideas (onboarding on purchase, scheduled posts, weekly digests) are things Claude Code scheduled tasks and launchd pollers already do, and the Triton \"Launch a Skool\" framework exists as a skill (frameworks). Nothing here adds to it.",
+   "themes": [
+    "course, transcript and document teardown",
+    "agent plumbing: hooks, memory, schedules, sub-agents"
+   ]
+  },
+  {
+   "kind": "skool",
+   "file": "state/agents/skool/2026-11-19-S-62.md",
+   "text": "None for Proteus or Neptune: the Upwork route is a freelancer lane, not an agency channel. For Triton: nothing new as a skill. The five reviewer questions (named pain point, personal to the brief, under three minutes, proof, one clear call to action) could be one checklist line in the outbound-email skill if Triton wants them there. Needs nothing new.",
+   "themes": [
+    "video, voice and avatar production"
+   ]
+  }
+ ]
+}
