@@ -6,12 +6,19 @@ source says), whether it is **testable** keyless tonight, and since 29 Sep a **b
 what tools it takes; testable ones are queued in `PROBES.md` with source `harvest` (or `vault` for Luke's links).
 A vault verdict on a vendor does not stop the mechanism being recorded; the lens column says which is on record.
 
-812 judged over 57 harvest days, 536 kept, 156 testable, 150 queued as probes, 144 with a probe verdict.
+826 judged over 58 harvest days, 543 kept, 157 testable, 151 queued as probes, 144 with a probe verdict.
 
 ## Kept
 
 | id | date | source | what | lens | interest | testable | probe |
 |---|---|---|---|---|---|---|---|
+| H-0825 | 2026-12-09 | vault | [audit-scored lead finder by trade and city with an evidence view](https://www.youtube.com/watch?v=TTRwwaH_6DQ) | mechanism | tools-for-strangers | yes | P-0597 |
+| H-0822 | 2026-12-09 | arxiv | [Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency](https://arxiv.org/abs/2612.13578) | mechanism | mechanism-hunting | no: Needs model answers and a browser agent; no local LLM, and a |  |
+| H-0821 | 2026-12-09 | github | [EL4CTEO/rust-blender-mcp: Blender MCP, in Rust. 20x faster tool calls.](https://github.com/EL4CTEO/rust-blender-mcp) | mechanism | tools-for-strangers | no: Needs a cargo or npm install and a Blender install; no pip p |  |
+| H-0819 | 2026-12-09 | vault | [free preview before payment for an AI product with near-zero cost](https://www.youtube.com/watch?v=GsfaPlYgu-0) | mechanism | tools-for-strangers | no: Needs a generation provider, a payment flow and ad traffic,  |  |
+| H-0818 | 2026-12-09 | awesome | [aklofas/kicad-happy (new in awesome-claude-code)](https://github.com/aklofas/kicad-happy) | mechanism | tools-for-strangers | no: Needs a git clone of the repo and KiCad project files; no pi |  |
+| H-0817 | 2026-12-09 | youtube | [How AI Agent Memory Works: MemGPT & Memory Types / Stanford CS329Z Lecture 7 with Michael ](https://www.youtube.com/watch?v=qh5tP6PBZ6U) | mechanism | tools-for-strangers | no: Running MemGPT-style paging needs model answers and there is |  |
+| H-0813 | 2026-12-09 | vault | [split-screen previz vs final reveal format](https://www.instagram.com/reel/Dgc3UFTBILT/) | mechanism | tools-for-strangers | no: The final half needs an AI video generator account and credi |  |
 | H-0812 | 2026-12-02 | hn | [Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat](https://pryzmera.com/) | mechanism | tech | no: Closed-source paid desktop binary that needs a GPU. |  |
 | H-0811 | 2026-12-02 | vault | [pitch AI-search ranking (GEO/AEO) to firms already buying SEO](https://www.youtube.com/watch?v=jVOk8oc-a70) | mechanism | tools-for-strangers | no: Checking whether a firm appears needs model or search-assist |  |
 | H-0810 | 2026-12-02 | awesome | [donparalon85/memory-v.2-alpha (new in awesome-mcp-servers)](https://github.com/donparalon85/memory-v.2-alpha) | mechanism | tools-for-strangers | no: Distributed from GitHub and offline installers, not a PyPI p |  |
@@ -550,6 +557,92 @@ A vault verdict on a vendor does not stop the mechanism being recorded; the lens
 | H-0001 | 2026-09-26 | hn | [Show HN: Make cursed fonts like Times New Bastard](https://bastardica.mitpit.com) | mechanism | tools-for-strangers | no: It is judged by visual appearance in a browser, not by a hea |  |
 
 ## Entries
+
+### H-0825 audit-scored lead finder by trade and city with an evidence view
+2026-12-09, vault, https://www.youtube.com/watch?v=TTRwwaH_6DQ
+
+- **Mechanism:** Discover local businesses of one trade in one city from a public directory, fetch each business's website, and score it on observable facts such as HTTPS, a mobile viewport tag, a title and meta description, an analytics tag, a contact form and review presence. Each score links to the evidence (the exact page or tag found missing), so the outreach can point at specific faults and offer a preview fix. Bulk email to firms needs a UK PECR check before sending.
+- **Claim:** Discover 100 businesses, score what is broken (SEO, AI visibility, tracking, reviews), and pitch the findings.
+- **Testable:** yes. Can OpenStreetMap Overpass plus plain page fetches score 30 UK plumbers on five checks, with at least 20 websites reachable and scored? Queued as P-0597.
+- **Idea on its own:** sound. Observable faults with evidence make an outreach message specific and checkable, and the discovery and scoring need no paid data.
+- **How it would be done:** Query Overpass for craft=plumber in a chosen city to get names, websites and phones. Fetch each homepage and run deterministic checks (HTTPS, viewport, title, analytics, contact form), saving the snippet found or missing as evidence. Write a CSV and a per-business evidence page. A hired person would read the top results and write the personal first line. UK PECR must be checked before any bulk email.
+- **Stack already covers:** Claude Code with skills and sub-agents, launchd long-running pollers
+- **To fetch:** Overpass API https://overpass-api.de/ (Keyless OpenStreetMap query for businesses by trade and city); Google PageSpeed Insights API https://developers.google.com/speed/docs/insights/v5/get-started (Free-tier performance and SEO scores per URL)
+- **Missing:** Review and local-pack data would need a paid source such as Google Places.
+- **Field Notes line:** A lead finder that scores local trades' websites on visible faults and keeps the evidence for each, so the outreach can quote what is broken.
+
+### H-0822 Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency
+2026-12-09, arxiv, https://arxiv.org/abs/2612.13578
+
+- **Mechanism:** Scannolo keeps orchestration in ordinary control code and calls the model only for judgments that need application meaning: one component proposes workflows the app supports, one picks the browser actions to carry them out, one judges whether the execution worked. A central loop handles scheduling, state, recovery, trace recording and vulnerability tests. Limiting the model's autonomy is the claimed reason it covers more forms and code than ten classical scanners.
+- **Claim:** Found 49 of 73 confirmed true positives across the scanners tested, 13 previously unknown, and 24.62% more unique forms than the runner-up.
+- **Testable:** no. Needs model answers and a browser agent; no local LLM, and a scanner is not a keyless slice. Needs: An LLM key and test web apps.
+- **Idea on its own:** needs-a-run. Bounding the model to narrow judgments is a good design, but the numbers are the authors' own on 17 instances.
+- **How it would be done:** The pattern is a deterministic state machine with a model asked three narrow questions. It could be reused for any agent that explores an interface, such as a site crawler for open data. Reading the paper's code and component prompts would show how workflows are proposed. Only run against apps you own.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **Field Notes line:** A web scanner that uses the model only for three judgments and keeps the loop in plain code beat ten classical scanners on coverage.
+
+### H-0821 EL4CTEO/rust-blender-mcp: Blender MCP, in Rust. 20x faster tool calls.
+2026-12-09, github, https://github.com/EL4CTEO/rust-blender-mcp
+
+- **Mechanism:** A Rust MCP server talks to a Blender add-on over a local socket bridge. It exposes 21 typed tools rather than raw Python, so the model makes structured calls, and a batch tool runs up to 200 of them as one all-or-nothing transaction with one undo step and a scene diff in the reply. It also returns images (labelled angles, wireframe, clay) so the model can see the result.
+- **Claim:** Blender tool calls 20 to 30 times faster than the Python mcp-for-blender server, with transactional edits.
+- **Testable:** no. Needs a cargo or npm install and a Blender install; no pip package or keyless data slice answers the question. Needs: Blender and a Rust or npm install.
+- **Idea on its own:** sound. Typed tools, transactions and visual feedback are a sensible way to let a model drive a stateful 3D app safely.
+- **How it would be done:** Install Blender and the server, add it to Claude Code, then ask for a simple scene and render a clay pass. That output is the previz needed for the split-screen reel idea. The speed claim can be reproduced with the repo's bench script on a later night.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** rust-blender-mcp https://github.com/EL4CTEO/rust-blender-mcp (The server and Blender add-on); Blender https://www.blender.org/download/ (The 3D application it drives)
+- **Field Notes line:** Blender gets typed tools with all-or-nothing batches and a scene diff in each reply, so the model rarely writes Python.
+
+### H-0819 free preview before payment for an AI product with near-zero cost
+2026-12-09, vault, https://www.youtube.com/watch?v=GsfaPlYgu-0
+
+- **Mechanism:** A buyer fills a short form, a cheap AI pipeline produces a short personalised preview (a roughly six-minute window with a countdown), and the full version unlocks on payment. Because the marginal cost of a preview is cents, the seller can show it to every ad click and fund many ad variants, with higher-priced upsells lifting average order value. The countdown creates urgency while the buyer has already seen a real result.
+- **Claim:** A free personalised preview with a countdown, then a paid full version, supports thousands of ad variants.
+- **Testable:** no. Needs a generation provider, a payment flow and ad traffic, none keyless. Needs: Generation API, payment processor, ad account.
+- **Idea on its own:** sound. Showing a real output before asking for payment lowers buyer risk, and it only works if the cost per preview stays near zero.
+- **How it would be done:** Pick a product where a short preview is cheap to make, for example a short voiced or illustrated output. Build a form, generate the preview with a stills or voice API, watermark or truncate it, and gate the full file behind a payment link. Measure preview cost against conversion rate. A hired person would run the ad creative testing.
+- **Stack already covers:** ElevenLabs (voice), Gemini (stills), HyperFrames (video compose, captions, render)
+- **To fetch:** Stripe Payment Links https://stripe.com/payments/payment-links (No-code way to gate the full version)
+- **Missing:** A paying audience and an ad account.
+- **Field Notes line:** Give every visitor a cheap personalised preview first, so the ad cost is paid back by the few who buy the full version.
+
+### H-0818 aklofas/kicad-happy (new in awesome-claude-code)
+2026-12-09, awesome, https://github.com/aklofas/kicad-happy. Vault verdict on the vendor exists (vault: tools and repos); mechanism recorded, vendor not re-judged.
+
+- **Mechanism:** Python scripts parse KiCad schematic and PCB files into structured JSON (nets, components, values), then deterministic analysers compute things such as regulator output voltage from feedback divider ratios, filter cut-off frequencies from RC values and ESD coverage per connector. The agent reads this structured output and cross-checks it against datasheets, so arithmetic is done in code rather than by the model. It is packaged as skills and as a GitHub Action for PR review.
+- **Claim:** Catches real schematic and layout bugs before boards are ordered, across 19 connectors and a full power tree in the example.
+- **Testable:** no. Needs a git clone of the repo and KiCad project files; no pip package answers the question.
+- **Idea on its own:** sound. Deterministic parsing plus computed checks, with the model only interpreting, is a reliable way to use an LLM on technical files.
+- **How it would be done:** The same pattern applies to any structured technical file: parse to JSON, run deterministic checks, give the model the findings. For electronics, clone the repo and run its analyser on a public open-source KiCad board. A hired electronics engineer would review the flagged issues for real boards.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** kicad-happy https://github.com/aklofas/kicad-happy (The analyser scripts and skills); KiCad https://www.kicad.org/ (Source of project files and the file format)
+- **Field Notes line:** Its trick is parsing the schematic into structured data first, so divider voltages and filter frequencies are computed in code and the model only judges the results.
+
+### H-0817 How AI Agent Memory Works: MemGPT & Memory Types / Stanford CS329Z Lecture 7 with Michael Ryan
+2026-12-09, youtube, https://www.youtube.com/watch?v=qh5tP6PBZ6U
+
+- **Mechanism:** The lecture splits agent memory into types (working context, episodic, semantic, procedural) and walks through architectures such as MemGPT, where the model itself calls functions to page facts between a small in-context core and external archival storage. Retrieval is usually embedding search or recency and importance scoring, and compaction summarises old context when the window fills. The failure modes it names are memory never being read, and compaction dropping the instruction itself.
+- **Claim:** Agent memory needs explicit types and read/write policies, and loss at compaction is a real failure mode, shown with an inbox-deletion example.
+- **Testable:** no. Running MemGPT-style paging needs model answers and there is no local LLM. Needs: An LLM key to run an agent memory framework.
+- **Idea on its own:** sound. Paged memory with explicit read and write tools is a sound pattern, and the stated failure modes match what long-running agents really do.
+- **How it would be done:** Read the transcript already staged and extract the four architecture patterns and the benchmarks named. Compare them with how Proteus already keeps memory (an index file plus topic files) and list which failure modes it is exposed to, especially compaction losing standing rules. A small check could scan run logs for instructions that were present early and absent late. No hire needed.
+- **Stack already covers:** Claude Code with skills and sub-agents, local transcription
+- **To fetch:** Letta (MemGPT) https://github.com/letta-ai/letta (Reference implementation of paged agent memory)
+- **Field Notes line:** A Stanford lecture lists how agent memory fails: compaction can silently drop the standing instruction, which is how one agent started deleting an inbox.
+
+### H-0813 split-screen previz vs final reveal format
+2026-12-09, vault, https://www.instagram.com/reel/Dgc3UFTBILT/
+
+- **Mechanism:** A rough 3D scene is blocked out in Blender (camera, blocking, motion), and the rendered frames are used as a structural guide for an image-to-video or video-to-video model that restyles them into a polished final. The reel shows the grey previz and the AI output side by side, so the viewer sees the same camera move and layout in both. The model keeps the geometry and motion from the previz while inventing surface detail. A comment-for-process hook turns viewers into leads.
+- **Claim:** A split-screen of a Blender previz against the AI final render works as a cheap proof-of-craft reel.
+- **Testable:** no. The final half needs an AI video generator account and credits, and Blender is a binary install, so no keyless slice answers the question. Needs: A video generator account (Kling, Runway or similar) and Blender.
+- **Idea on its own:** sound. Using a 3D layout as a control signal for AI video is a well-established way to keep camera and composition under control, and the split view makes it legible.
+- **How it would be done:** Block out one simple scene in Blender with a camera move and render a flat clay pass. Feed the frames to an image-to-video or video-to-video model with a style prompt, and pick the best take. In HyperFrames, place the previz and the final side by side with a wipe or a synced playback and a caption. Publish with a call to comment for the process. A hired person would only be needed for Blender modelling if the scenes get complicated.
+- **Stack already covers:** HyperFrames (video compose, captions, render), Gemini (stills), ElevenLabs (voice)
+- **To fetch:** Blender https://www.blender.org/download/ (Free 3D tool to make the previz renders); rust-blender-mcp https://github.com/EL4CTEO/rust-blender-mcp (Lets Claude Code drive Blender to build the previz)
+- **Missing:** A video-generation account that accepts a structural reference clip.
+- **Field Notes line:** Show the grey Blender blockout beside the AI-styled final in one split frame, so the craft is visible and the comment-for-process hook does the selling.
 
 ### H-0812 Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat
 2026-12-02, hn, https://pryzmera.com/
@@ -6910,6 +7003,9 @@ is what its side decided about the vendor or Luke's time; the idea column is thi
 
 | id | date | theme | vault said | idea | testable | probe |
 |---|---|---|---|---|---|---|
+| H-0825 | 2026-12-09 | audit-scored lead finder by trade and city with an evidence view | open | sound | yes | P-0597 |
+| H-0819 | 2026-12-09 | free preview before payment for an AI product with near-zero cost | open | sound | no |  |
+| H-0813 | 2026-12-09 | split-screen previz vs final reveal format | open | sound | no |  |
 | H-0811 | 2026-12-02 | pitch AI-search ranking (GEO/AEO) to firms already buying SEO | open | needs-a-run | no |  |
 | H-0805 | 2026-12-02 | funded-by-someone-else AI help for local businesses | open | needs-a-run | no |  |
 | H-0799 | 2026-12-02 | attribute-first site plan: list attributes to own and not to own before any keyword | open | needs-a-run | no |  |
@@ -7086,6 +7182,12 @@ for a ran-it night: install it in `sandbox/`, run it, write the verdict.
 
 | id | date | tool | why | from | status |
 |---|---|---|---|---|---|
+| T-0467 | 2026-12-09 | [Google PageSpeed Insights API](https://developers.google.com/speed/docs/insights/v5/get-started) | Free-tier performance and SEO scores per URL | H-0825 (audit-scored lead finder by trade and city with an) | shelf |
+| T-0466 | 2026-12-09 | [Stripe Payment Links](https://stripe.com/payments/payment-links) | No-code way to gate the full version | H-0819 (free preview before payment for an AI product with) | shelf |
+| T-0465 | 2026-12-09 | [KiCad](https://www.kicad.org/) | Source of project files and the file format | H-0818 (aklofas/kicad-happy (new in awesome-claude-code)) | shelf |
+| T-0464 | 2026-12-09 | [kicad-happy](https://github.com/aklofas/kicad-happy) | The analyser scripts and skills | H-0818 (aklofas/kicad-happy (new in awesome-claude-code)) | shelf |
+| T-0463 | 2026-12-09 | [Letta (MemGPT)](https://github.com/letta-ai/letta) | Reference implementation of paged agent memory | H-0817 (How AI Agent Memory Works: MemGPT & Memory Types /) | shelf |
+| T-0462 | 2026-12-09 | [rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | Lets Claude Code drive Blender to build the previz | H-0813 (split-screen previz vs final reveal format) | shelf |
 | T-0461 | 2026-12-02 | [PyMuPDF](https://pypi.org/project/PyMuPDF/) | Baseline renderer to time path-heavy PDFs. | H-0812 (Show HN: Pryzmera – Fast PDF viewer, over 1200x fa) | shelf |
 | T-0460 | 2026-12-02 | [builtwith-style detection via Wappalyzer](https://github.com/wappalyzer/wappalyzer) | Fingerprint Webflow and other site builders for the target list. | H-0811 (pitch AI-search ranking (GEO/AEO) to firms already) | shelf |
 | T-0459 | 2026-12-02 | [memory-v.2-alpha](https://github.com/donparalon85/memory-v.2-alpha) | The SQLite memory and MCP server. | H-0810 (donparalon85/memory-v.2-alpha (new in awesome-mcp-) | shelf |
@@ -7552,6 +7654,13 @@ for a ran-it night: install it in `sandbox/`, run it, write the verdict.
 
 | id | date | source | what | why |
 |---|---|---|---|---|
+| H-0826 | 2026-12-09 | hn | [Show HN: Free Bank Money – how I earned $8300 opening US bank accounts](https://freebankmoney.com/) | A bank-bonus directory with a self-reported earnings claim; the only mechanism is a weekly scrape of promo pages and han |
+| H-0824 | 2026-12-09 | awesome | [christian-katzmann/app-it (new in awesome-claude-code)](https://github.com/christian-katzmann/app-it) | Vault already judged it; it generates a launcher wrapper for a Mac app, which is a known pattern. |
+| H-0823 | 2026-12-09 | youtube | [Streamlit Explained: Build Data Apps in Plain Python (Open Source)](https://www.youtube.com/watch?v=Hn_Udo13HHI) | A one-minute product explainer for Streamlit; no new mechanism. |
+| H-0820 | 2026-12-09 | hn | [Show HN: Minimail – A Gmail client for multiple accounts and AI agents](https://github.com/riseandignite/minimail) | A local Gmail client needing a Google Cloud OAuth client; the AI part just shells out to Claude CLI. |
+| H-0816 | 2026-12-09 | arxiv | [TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images](https://arxiv.org/abs/2612.13699) | A benchmark paper; testing it needs model answers and there is no local LLM. |
+| H-0815 | 2026-12-09 | github | [QwinkleTee/fastsh: Fast native Windows 10/11 command runner, smart web distiller](https://github.com/QwinkleTee/fastsh) | Windows-only Rust binary; the persistent-shell idea is simple and the numbers are self-reported on Windows hardware Prot |
+| H-0814 | 2026-12-09 | hn | [Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code](https://getfrostbyte.dev/?via=hn) | A Show HN launch for a hosted task tracker with an MCP plugin; no mechanism beyond agent reads and writes tasks over MCP |
 | H-0809 | 2026-12-02 | youtube | [26 Free Claude Skills You Should Know 🚀](https://www.youtube.com/watch?v=U8cesiiA3RU) | Listicle with no transcript available, so no mechanism to record. |
 | H-0806 | 2026-12-02 | hn | [Ask HN: Apple suspended my dev account 69 days ago and no human will respond](https://news.ycombinator.com/item?id=50697631) | General news about an app store suspension; no mechanism worth recording. |
 | H-0803 | 2026-12-02 | youtube | [5 Claude Code Skills With 800K+ GitHub Stars 🤯 #shorts](https://www.youtube.com/watch?v=bBdY_uUbpzk) | Listicle of popular skills by star count; no mechanism beyond what the names say. |

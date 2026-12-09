@@ -1,5 +1,5 @@
 {
- "next_id": 596,
+ "next_id": 598,
  "items": [
   {
    "id": "P-0001",
@@ -15155,6 +15155,46 @@
     "at": "2026-12-03T02:17:57+0000",
     "hit": true
    }
+  },
+  {
+   "id": "P-0596",
+   "title": "Session-weighted rescore of tonight's scanner climbers (E-023 RSI(2) 15m 5/95, E-024 Bollinger 20/2, stocks): W1 to W3 means by session instead of by trade, as arXiv 2612.02302 scores; does either stay above zero and its control",
+   "source": "desk",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-09",
+   "status": "open",
+   "attempts": 0,
+   "started_at": null,
+   "verdict": null,
+   "verdict_at": null,
+   "note": "",
+   "artefacts": [],
+   "minutes": null,
+   "calls": null,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0597",
+   "title": "Lead finder: can keyless OSM Overpass plus page fetches score 30 UK plumbers' sites on five checks with evidence?",
+   "source": "vault",
+   "needs": "",
+   "after": "",
+   "est_minutes": 25,
+   "added": "2026-12-09",
+   "status": "open",
+   "attempts": 0,
+   "started_at": null,
+   "verdict": null,
+   "verdict_at": null,
+   "note": "",
+   "artefacts": [],
+   "minutes": null,
+   "calls": null,
+   "denied": [],
+   "luke": false
   }
  ]
 }
