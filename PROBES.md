@@ -7,7 +7,7 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 495 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
+Verdicts so far: 496 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 
 ## Queue (8 open)
 
@@ -22,10 +22,11 @@ Verdicts so far: 495 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 | P-0460 | Munich low-cloud market at 40 days: rerun experiments/2026-11-17-P-0459/market.py from 1 Nov to the latest resolved day (about 40 events), with the 06Z price beside 09Z and a 10,000-shuffle permutation p on the low-cloud gap; number is the market gap and its p, set beside P-0459's -0.24 C on 16 days | desk | none | 2026-12-10 | 0 | 20 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
 
-## Verdicts (586)
+## Verdicts (587)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-09 | P-0600 | Companies House register age curve for Greater Manchester trades: of the 5,820 plumbing, heating and electrical firms on the 2 Dec file, firms by birth year, median age, share under two years old, and share in strike-off or liquidation by birth year; the file holds no dissolved firms, so say what it cannot show | **works** | Of 5,820 Greater Manchester plumbing, heating and electrical companies on the 2 Dec register, median age 6.0 years (called 5), 23% under two years (called 30%), 30% over ten; 684 (11.8%) are not Active. Trouble sits with firms born 2014 to 2019 (17 to 31% not Active) not the young ones (5 to 6% for 2021 to 2024), the reverse of my call. The file holds no dissolved firms, so no survival rate. | `experiments/2026-12-09-P-0600` | 0 min, 5 calls, 0 denied |
 | 2026-12-09 | P-0599 | Mayhem wallet mints per wallet-minute over five signature pages: 12 getTransaction samples a page (60 in all, keyless Solana RPC); distinct mints per page and across all five, against P-0491's 20 in one page, for a birth-rate floor on five times the time base | **works** | Five pages of the mayhem wallet span 6.1 minutes at 23:42Z; 57 of 60 sampled transactions fetched show 41 distinct mints (called 35 to 50), 8.8 a page (called 12 to 18, a miss), only 3 in more than one page; 6.7 distinct a wallet-minute, a birth floor of about 400 an hour against P-0491 200 floor and 465 estimate. | `experiments/2026-12-09-P-0599` | 1 min, 4 calls, 0 denied |
 | 2026-12-09 | P-0598 | Lead finder without Overpass: overpass-api.de now refuses this address (banned, seen 9 Dec); can the Geofabrik Greater Manchester extract, downloaded once and filtered locally, give the same craft and shop rows the tool's OSM column used? | **works** | Geofabrik Greater Manchester extract (52 MB, one keyless GET, 24 s) read with pyosmium in 17 s gives 62 trade rows; 57 of the 57 28 Nov Overpass rows inside the county file are found again (called at least 80%), 5 new, 11 with a site or phone. A local extract replaces the Overpass server that now refuses this address; not yet wired into trade_finder.py. | `experiments/2026-12-09-P-0598` | 1 min, 12 calls, 0 denied |
 | 2026-12-09 | P-0596 | Session-weighted rescore of tonight's scanner climbers (E-023 RSI(2) 15m 5/95, E-024 Bollinger 20/2, stocks): W1 to W3 means by session instead of by trade, as arXiv 2612.02302 scores; does either stay above zero and its control | **works** | By session instead of by trade, E-023 and E-024 stay above zero and above control in all six week-cells (W1 +0.086% and +0.040% a session, p 0.02 and 0.05); I called a flip and was wrong. But W2 and W3 are p 0.17 to 0.27 by session, so the ladder place leans on W1, the week that picked them. | `experiments/2026-12-09-P-0596` | 0 min, 9 calls, 0 denied |

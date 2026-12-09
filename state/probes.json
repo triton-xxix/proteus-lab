@@ -1,5 +1,5 @@
 {
- "next_id": 600,
+ "next_id": 601,
  "items": [
   {
    "id": "P-0001",
@@ -15243,6 +15243,28 @@
    ],
    "minutes": 1,
    "calls": 4,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0600",
+   "title": "Companies House register age curve for Greater Manchester trades: of the 5,820 plumbing, heating and electrical firms on the 2 Dec file, firms by birth year, median age, share under two years old, and share in strike-off or liquidation by birth year; the file holds no dissolved firms, so say what it cannot show",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 15,
+   "added": "2026-12-09",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-09T23:45:11+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-09T23:45:34+0000",
+   "note": "Of 5,820 Greater Manchester plumbing, heating and electrical companies on the 2 Dec register, median age 6.0 years (called 5), 23% under two years (called 30%), 30% over ten; 684 (11.8%) are not Active. Trouble sits with firms born 2014 to 2019 (17 to 31% not Active) not the young ones (5 to 6% for 2021 to 2024), the reverse of my call. The file holds no dissolved firms, so no survival rate.",
+   "artefacts": [
+    "experiments/2026-12-09-P-0600"
+   ],
+   "minutes": 0,
+   "calls": 5,
    "denied": [],
    "luke": false
   }

@@ -1,0 +1,580 @@
+{
+ "asof": "2026-12-02",
+ "rows": 5820,
+ "with_birth_date": 5820,
+ "all": {
+  "firms": 5820,
+  "median_age_years": 6.04,
+  "under_1_year": 752,
+  "under_2_years": 1351,
+  "under_5_years": 2594,
+  "over_10_years": 1772,
+  "share_under_2_years": 0.232,
+  "share_over_10_years": 0.304,
+  "not_active": 684,
+  "share_not_active": 0.118
+ },
+ "plumbing_heating_43220": {
+  "firms": 2786,
+  "median_age_years": 5.54,
+  "under_1_year": 370,
+  "under_2_years": 670,
+  "under_5_years": 1312,
+  "over_10_years": 775,
+  "share_under_2_years": 0.24,
+  "share_over_10_years": 0.278,
+  "not_active": 334,
+  "share_not_active": 0.12
+ },
+ "electrical_43210": {
+  "firms": 3264,
+  "median_age_years": 6.34,
+  "under_1_year": 426,
+  "under_2_years": 745,
+  "under_5_years": 1415,
+  "over_10_years": 1043,
+  "share_under_2_years": 0.228,
+  "share_over_10_years": 0.32,
+  "not_active": 371,
+  "share_not_active": 0.114
+ },
+ "active_only": {
+  "firms": 5136,
+  "median_age_years": 5.43,
+  "under_1_year": 746,
+  "under_2_years": 1281,
+  "under_5_years": 2453,
+  "over_10_years": 1511,
+  "share_under_2_years": 0.249,
+  "share_over_10_years": 0.294,
+  "not_active": 0,
+  "share_not_active": 0.0
+ },
+ "by_birth_year": {
+  "1907": {
+   "firms": 1,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1921": {
+   "firms": 1,
+   "not_active": 1,
+   "strike_off": 0,
+   "liquidation": 1,
+   "share_not_active": 1.0
+  },
+  "1947": {
+   "firms": 1,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1948": {
+   "firms": 1,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1952": {
+   "firms": 2,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1954": {
+   "firms": 1,
+   "not_active": 1,
+   "strike_off": 0,
+   "liquidation": 1,
+   "share_not_active": 1.0
+  },
+  "1957": {
+   "firms": 1,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1960": {
+   "firms": 1,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1961": {
+   "firms": 1,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1962": {
+   "firms": 1,
+   "not_active": 1,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 1.0
+  },
+  "1963": {
+   "firms": 2,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1964": {
+   "firms": 2,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1966": {
+   "firms": 1,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1968": {
+   "firms": 2,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1969": {
+   "firms": 1,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1970": {
+   "firms": 2,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1971": {
+   "firms": 2,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1972": {
+   "firms": 1,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1973": {
+   "firms": 4,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1974": {
+   "firms": 4,
+   "not_active": 1,
+   "strike_off": 0,
+   "liquidation": 1,
+   "share_not_active": 0.25
+  },
+  "1975": {
+   "firms": 1,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1976": {
+   "firms": 3,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1978": {
+   "firms": 4,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1979": {
+   "firms": 3,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1980": {
+   "firms": 1,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1981": {
+   "firms": 3,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1982": {
+   "firms": 2,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1983": {
+   "firms": 1,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1984": {
+   "firms": 4,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1985": {
+   "firms": 2,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1986": {
+   "firms": 3,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1987": {
+   "firms": 4,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1988": {
+   "firms": 4,
+   "not_active": 1,
+   "strike_off": 1,
+   "liquidation": 0,
+   "share_not_active": 0.25
+  },
+  "1989": {
+   "firms": 5,
+   "not_active": 1,
+   "strike_off": 0,
+   "liquidation": 1,
+   "share_not_active": 0.2
+  },
+  "1990": {
+   "firms": 4,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1991": {
+   "firms": 5,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1992": {
+   "firms": 8,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1993": {
+   "firms": 5,
+   "not_active": 1,
+   "strike_off": 0,
+   "liquidation": 1,
+   "share_not_active": 0.2
+  },
+  "1994": {
+   "firms": 6,
+   "not_active": 1,
+   "strike_off": 0,
+   "liquidation": 1,
+   "share_not_active": 0.167
+  },
+  "1995": {
+   "firms": 13,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1996": {
+   "firms": 8,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "1997": {
+   "firms": 21,
+   "not_active": 1,
+   "strike_off": 0,
+   "liquidation": 1,
+   "share_not_active": 0.048
+  },
+  "1998": {
+   "firms": 18,
+   "not_active": 3,
+   "strike_off": 2,
+   "liquidation": 1,
+   "share_not_active": 0.167
+  },
+  "1999": {
+   "firms": 17,
+   "not_active": 0,
+   "strike_off": 0,
+   "liquidation": 0,
+   "share_not_active": 0.0
+  },
+  "2000": {
+   "firms": 21,
+   "not_active": 3,
+   "strike_off": 0,
+   "liquidation": 2,
+   "share_not_active": 0.143
+  },
+  "2001": {
+   "firms": 37,
+   "not_active": 5,
+   "strike_off": 0,
+   "liquidation": 5,
+   "share_not_active": 0.135
+  },
+  "2002": {
+   "firms": 68,
+   "not_active": 6,
+   "strike_off": 5,
+   "liquidation": 1,
+   "share_not_active": 0.088
+  },
+  "2003": {
+   "firms": 95,
+   "not_active": 6,
+   "strike_off": 1,
+   "liquidation": 5,
+   "share_not_active": 0.063
+  },
+  "2004": {
+   "firms": 54,
+   "not_active": 4,
+   "strike_off": 0,
+   "liquidation": 4,
+   "share_not_active": 0.074
+  },
+  "2005": {
+   "firms": 68,
+   "not_active": 1,
+   "strike_off": 0,
+   "liquidation": 1,
+   "share_not_active": 0.015
+  },
+  "2006": {
+   "firms": 72,
+   "not_active": 4,
+   "strike_off": 1,
+   "liquidation": 2,
+   "share_not_active": 0.056
+  },
+  "2007": {
+   "firms": 87,
+   "not_active": 9,
+   "strike_off": 4,
+   "liquidation": 5,
+   "share_not_active": 0.103
+  },
+  "2008": {
+   "firms": 58,
+   "not_active": 7,
+   "strike_off": 4,
+   "liquidation": 3,
+   "share_not_active": 0.121
+  },
+  "2009": {
+   "firms": 76,
+   "not_active": 11,
+   "strike_off": 6,
+   "liquidation": 5,
+   "share_not_active": 0.145
+  },
+  "2010": {
+   "firms": 98,
+   "not_active": 12,
+   "strike_off": 6,
+   "liquidation": 6,
+   "share_not_active": 0.122
+  },
+  "2011": {
+   "firms": 104,
+   "not_active": 14,
+   "strike_off": 6,
+   "liquidation": 8,
+   "share_not_active": 0.135
+  },
+  "2012": {
+   "firms": 99,
+   "not_active": 18,
+   "strike_off": 9,
+   "liquidation": 9,
+   "share_not_active": 0.182
+  },
+  "2013": {
+   "firms": 117,
+   "not_active": 20,
+   "strike_off": 12,
+   "liquidation": 8,
+   "share_not_active": 0.171
+  },
+  "2014": {
+   "firms": 178,
+   "not_active": 48,
+   "strike_off": 31,
+   "liquidation": 17,
+   "share_not_active": 0.27
+  },
+  "2015": {
+   "firms": 188,
+   "not_active": 41,
+   "strike_off": 23,
+   "liquidation": 18,
+   "share_not_active": 0.218
+  },
+  "2016": {
+   "firms": 185,
+   "not_active": 42,
+   "strike_off": 19,
+   "liquidation": 23,
+   "share_not_active": 0.227
+  },
+  "2017": {
+   "firms": 249,
+   "not_active": 63,
+   "strike_off": 39,
+   "liquidation": 24,
+   "share_not_active": 0.253
+  },
+  "2018": {
+   "firms": 302,
+   "not_active": 70,
+   "strike_off": 53,
+   "liquidation": 17,
+   "share_not_active": 0.232
+  },
+  "2019": {
+   "firms": 311,
+   "not_active": 97,
+   "strike_off": 72,
+   "liquidation": 24,
+   "share_not_active": 0.312
+  },
+  "2020": {
+   "firms": 294,
+   "not_active": 36,
+   "strike_off": 17,
+   "liquidation": 19,
+   "share_not_active": 0.122
+  },
+  "2021": {
+   "firms": 306,
+   "not_active": 15,
+   "strike_off": 8,
+   "liquidation": 7,
+   "share_not_active": 0.049
+  },
+  "2022": {
+   "firms": 361,
+   "not_active": 21,
+   "strike_off": 11,
+   "liquidation": 10,
+   "share_not_active": 0.058
+  },
+  "2023": {
+   "firms": 412,
+   "not_active": 22,
+   "strike_off": 10,
+   "liquidation": 10,
+   "share_not_active": 0.053
+  },
+  "2024": {
+   "firms": 476,
+   "not_active": 29,
+   "strike_off": 22,
+   "liquidation": 6,
+   "share_not_active": 0.061
+  },
+  "2025": {
+   "firms": 611,
+   "not_active": 62,
+   "strike_off": 59,
+   "liquidation": 3,
+   "share_not_active": 0.101
+  },
+  "2026": {
+   "firms": 716,
+   "not_active": 6,
+   "strike_off": 6,
+   "liquidation": 0,
+   "share_not_active": 0.008
+  }
+ },
+ "born_2025_by_month": {
+  "01": 58,
+  "02": 49,
+  "03": 40,
+  "04": 40,
+  "05": 46,
+  "06": 57,
+  "07": 61,
+  "08": 53,
+  "09": 66,
+  "10": 61,
+  "11": 42,
+  "12": 38
+ },
+ "born_2026_by_month": {
+  "01": 77,
+  "02": 65,
+  "03": 75,
+  "04": 75,
+  "05": 59,
+  "06": 61,
+  "07": 71,
+  "08": 60,
+  "09": 65,
+  "10": 56,
+  "11": 51,
+  "12": 1
+ }
+}
