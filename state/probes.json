@@ -1,5 +1,5 @@
 {
- "next_id": 599,
+ "next_id": 600,
  "items": [
   {
    "id": "P-0001",
@@ -15221,6 +15221,28 @@
    ],
    "minutes": 1,
    "calls": 12,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0599",
+   "title": "Mayhem wallet mints per wallet-minute over five signature pages: 12 getTransaction samples a page (60 in all, keyless Solana RPC); distinct mints per page and across all five, against P-0491's 20 in one page, for a birth-rate floor on five times the time base",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-09",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-09T23:42:21+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-09T23:44:13+0000",
+   "note": "Five pages of the mayhem wallet span 6.1 minutes at 23:42Z; 57 of 60 sampled transactions fetched show 41 distinct mints (called 35 to 50), 8.8 a page (called 12 to 18, a miss), only 3 in more than one page; 6.7 distinct a wallet-minute, a birth floor of about 400 an hour against P-0491 200 floor and 465 estimate.",
+   "artefacts": [
+    "experiments/2026-12-09-P-0599"
+   ],
+   "minutes": 1,
+   "calls": 4,
    "denied": [],
    "luke": false
   }
