@@ -1,0 +1,944 @@
+[
+ {
+  "osm": "ch/13478578",
+  "name": "SPECTRA ENERGY GROUP LTD",
+  "town": "WIGAN",
+  "tagged_url": "https://spectraenergygroup.co.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://spectraenergygroup.co.uk",
+  "secs": 5.61,
+  "bytes": 228025,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://spectraenergygroup.co.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+   },
+   "tel_link": {
+    "pass": false,
+    "evidence": "no tel: link"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "JSON-LD types: BreadcrumbList, EntryPoint, ImageObject, ListItem, Organization, PropertyValueSpecification, ReadAction, SearchAction"
+   },
+   "trade_in_title": {
+    "pass": false,
+    "evidence": "Spectra Energy Group -"
+   }
+  },
+  "score": 2
+ },
+ {
+  "osm": "ch/08061227",
+  "name": "SUPERIOR AIR SOLUTIONS LTD",
+  "town": "MANCHESTER",
+  "tagged_url": "https://superiorairsolutions.co.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://superiorairsolutions.co.uk",
+  "secs": 0.13,
+  "bytes": 25136,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://superiorairsolutions.co.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:07788523051"
+   },
+   "schema": {
+    "pass": true,
+    "evidence": "JSON-LD types: AdministrativeArea, AggregateRating, City, GeoCoordinates, HVACBusiness, Offer, OfferCatalog, OpeningHoursSpecification"
+   },
+   "trade_in_title": {
+    "pass": false,
+    "evidence": "Air Conditioning Manchester | Superior Air Solutions Ltd"
+   }
+  },
+  "score": 4
+ },
+ {
+  "osm": "ch/15288212",
+  "name": "TAMESIDEHEATING LIMITED",
+  "town": "MANCHESTER",
+  "tagged_url": "https://www.tamesideheating.com/",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://www.tamesideheating.com/",
+  "secs": 0.35,
+  "bytes": 599974,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://www.tamesideheating.com/"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" id=\"wixDesktopViewport\" />"
+   },
+   "tel_link": {
+    "pass": false,
+    "evidence": "no tel: link"
+   },
+   "schema": {
+    "pass": true,
+    "evidence": "JSON-LD types: LocalBusiness, PostalAddress, WebSite"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "tameside heating | boiler | Manchester, UK"
+   }
+  },
+  "score": 4
+ },
+ {
+  "osm": "ch/01016230",
+  "name": "DUNPHY COMBUSTION LIMITED",
+  "town": "LANCASHIRE",
+  "tagged_url": "https://www.dunphy-combustion.com/",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://www.dunphy-combustion.com/",
+  "secs": 0.18,
+  "bytes": 203291,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://www.dunphy-combustion.com/"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:+44 (0) 1706 649 217"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "JSON-LD types: BreadcrumbList, EntryPoint, ListItem, PropertyValueSpecification, ReadAction, SearchAction, WebPage, WebSite"
+   },
+   "trade_in_title": {
+    "pass": false,
+    "evidence": "Industrial Combustion specialists in the UK Since 1971 - Dunphy"
+   }
+  },
+  "score": 3
+ },
+ {
+  "osm": "ch/11151335",
+  "name": "ENERCRET LTD",
+  "town": "STOCKPORT",
+  "tagged_url": "https://www.enercret.co.uk/",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://www.enercret.co.uk/",
+  "secs": 0.14,
+  "bytes": 599912,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://www.enercret.co.uk/"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" id=\"wixDesktopViewport\" />"
+   },
+   "tel_link": {
+    "pass": false,
+    "evidence": "no tel: link"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "JSON-LD types: WebSite"
+   },
+   "trade_in_title": {
+    "pass": false,
+    "evidence": "Enercret | HVAC"
+   }
+  },
+  "score": 2
+ },
+ {
+  "osm": "ch/12768928",
+  "name": "NW BOILERS LTD",
+  "town": "WARRINGTON",
+  "tagged_url": "https://nw-boilers.co.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://nw-boilers.co.uk",
+  "secs": 0.36,
+  "bytes": 454358,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://nw-boilers.co.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:0800%204480615"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "JSON-LD types: BreadcrumbList, EntryPoint, ImageObject, ListItem, Organization, PropertyValueSpecification, ReadAction, SearchAction"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "Northwest Boilers | All Heating Solutions | Affordable Prices"
+   }
+  },
+  "score": 4
+ },
+ {
+  "osm": "ch/10751518",
+  "name": "TRUPLUMB LIMITED",
+  "town": "OLDHAM",
+  "tagged_url": "https://truplumb.co.uk",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "osm": "ch/15603708",
+  "name": "PILKINGTON BATHROOMS LTD",
+  "town": "WIGAN",
+  "tagged_url": "https://www.pilkingtonbathrooms.co.uk/",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://www.pilkingtonbathrooms.co.uk/",
+  "secs": 0.15,
+  "bytes": 599890,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://www.pilkingtonbathrooms.co.uk/"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" id=\"wixDesktopViewport\" />"
+   },
+   "tel_link": {
+    "pass": false,
+    "evidence": "no tel: link"
+   },
+   "schema": {
+    "pass": true,
+    "evidence": "JSON-LD types: LocalBusiness, PostalAddress, WebSite"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "Bathroom Design, Supply &amp; Installation in Standish &amp; Wigan | Pilkington Bathrooms"
+   }
+  },
+  "score": 4
+ },
+ {
+  "osm": "ch/14474201",
+  "name": "HEYES BOILERS AND HEATING LIMITED",
+  "town": "BOLTON",
+  "tagged_url": "https://www.heyesboilersandheating.com/",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://www.heyesboilersandheating.com/",
+  "secs": 0.31,
+  "bytes": 377082,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://www.heyesboilersandheating.com/"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" id=\"wixDesktopViewport\" />"
+   },
+   "tel_link": {
+    "pass": false,
+    "evidence": "no tel: link"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "no JSON-LD"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "Home | Heyes Boilers And Heating | Chorley England"
+   }
+  },
+  "score": 3
+ },
+ {
+  "osm": "ch/09567447",
+  "name": "STEVE ORCHARD & SON LIMITED",
+  "town": "WARRINGTON",
+  "tagged_url": "https://www.steveorchardandson.co.uk/",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://www.steveorchardandson.co.uk/",
+  "secs": 0.18,
+  "bytes": 466030,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://www.steveorchardandson.co.uk/"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" id=\"wixDesktopViewport\" />"
+   },
+   "tel_link": {
+    "pass": false,
+    "evidence": "no tel: link"
+   },
+   "schema": {
+    "pass": true,
+    "evidence": "JSON-LD types: LocalBusiness, PostalAddress, WebSite"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "Bathroom Fitter Warrington | Steve Orchard And Son"
+   }
+  },
+  "score": 4
+ },
+ {
+  "osm": "ch/07426485",
+  "name": "7 DAY PLUMBING SERVICES LIMITED",
+  "town": "BOLTON",
+  "tagged_url": "https://7dayplumbingservices.co.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://7dayplumbingservices.co.uk",
+  "secs": 0.33,
+  "bytes": 185054,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://7dayplumbingservices.co.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/>"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:+447896487603"
+   },
+   "schema": {
+    "pass": true,
+    "evidence": "JSON-LD types: AggregateRating, LocalBusiness, PostalAddress"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "7 Day Plumbing Services Ltd | Heating Services"
+   }
+  },
+  "score": 5
+ },
+ {
+  "osm": "ch/15495955",
+  "name": "OPTIMAL COOLING LTD",
+  "town": "MANCHESTER",
+  "tagged_url": "https://optimalcooling.co.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://optimalcooling.co.uk",
+  "secs": 1.67,
+  "bytes": 544476,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://optimalcooling.co.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, minimum-scale=1\">"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:01615243962"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "JSON-LD types: WebSite"
+   },
+   "trade_in_title": {
+    "pass": false,
+    "evidence": "Expert Air Conditioning in Manchester &amp; North West"
+   }
+  },
+  "score": 3
+ },
+ {
+  "osm": "ch/09003128",
+  "name": "MDS GROUP CHESHIRE LIMITED",
+  "town": "WARRINGTON",
+  "tagged_url": "https://mdsgroupcheshire.co.uk",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "osm": "ch/07842756",
+  "name": "PRESSBOOST LIMITED",
+  "town": "UNSWORTH",
+  "tagged_url": "https://www.pressboost.co.uk/",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://www.pressboost.co.uk/",
+  "secs": 6.01,
+  "bytes": 239212,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://www.pressboost.co.uk/"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\" />"
+   },
+   "tel_link": {
+    "pass": false,
+    "evidence": "no tel: link"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "JSON-LD types: BreadcrumbList, EntryPoint, ListItem, PropertyValueSpecification, ReadAction, SearchAction, WebPage, WebSite"
+   },
+   "trade_in_title": {
+    "pass": false,
+    "evidence": "PressBoost Ltd | Pressurisation &amp; Boosted Water Specialists"
+   }
+  },
+  "score": 2
+ },
+ {
+  "osm": "ch/15744934",
+  "name": "PUREHEAT SOLUTIONS LIMITED",
+  "town": "ROCHDALE",
+  "tagged_url": "https://pureheatsolutions.co.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://pureheatsolutions.co.uk",
+  "secs": 1.73,
+  "bytes": 117772,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://pureheatsolutions.co.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:07803415080"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "JSON-LD types: BreadcrumbList, EntryPoint, ImageObject, ListItem, PropertyValueSpecification, ReadAction, SearchAction, WebPage"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "Domestic &amp; Industrial Heating Engineers Bury | Pure Heat"
+   }
+  },
+  "score": 4
+ },
+ {
+  "osm": "ch/16889057",
+  "name": "PROREFIT LTD",
+  "town": "SKELMERSDALE",
+  "tagged_url": "https://prorefit.co.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://prorefit.co.uk",
+  "secs": 0.23,
+  "bytes": 62958,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://prorefit.co.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:07917821748"
+   },
+   "schema": {
+    "pass": true,
+    "evidence": "JSON-LD types: AdministrativeArea, AggregateRating, City, HomeAndConstructionBusiness, LocalBusiness, Organization, WebPage, WebSite"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "Bathroom &amp; Home Renovations Bristol | ProRefit"
+   }
+  },
+  "score": 5
+ },
+ {
+  "osm": "ch/14907843",
+  "name": "KERSHAWS GAS SERVICES LIMITED",
+  "town": "HYDE",
+  "tagged_url": "https://kershawsgasservices.co.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://kershawsgasservices.co.uk",
+  "secs": 0.4,
+  "bytes": 151111,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://kershawsgasservices.co.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />"
+   },
+   "tel_link": {
+    "pass": false,
+    "evidence": "no tel: link"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "no JSON-LD"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "Kershaw&#039;s Gas Services &#8211; Experienced Plumbing &amp; Heating Engineers"
+   }
+  },
+  "score": 3
+ },
+ {
+  "osm": "ch/16658506",
+  "name": "DLM PLUMBING & GAS LTD",
+  "town": "RUNCORN",
+  "tagged_url": "https://dlmplumbingandgas.co.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://dlmplumbingandgas.co.uk",
+  "secs": 0.87,
+  "bytes": 303627,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://dlmplumbingandgas.co.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=1\">"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:07702180249"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "JSON-LD types: ContactPoint, ImageObject, Organization, Place, PostalAddress, SearchAction, WebPage, WebSite"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "HOMEPAGE - DLM Plumbing And Gas - Plumbers in Runcorn"
+   }
+  },
+  "score": 4
+ },
+ {
+  "osm": "ch/14557159",
+  "name": "MEP CONTRACTS LIMITED",
+  "town": "OLDHAM",
+  "tagged_url": "https://www.mepcontracts.com/",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://www.mepcontracts.com/",
+  "secs": 0.21,
+  "bytes": 20373,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://www.mepcontracts.com/"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta content=\"width=device-width, initial-scale=1\" name=\"viewport\"/>"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:+44161870980"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "no JSON-LD"
+   },
+   "trade_in_title": {
+    "pass": false,
+    "evidence": "MEP Contractors | Mechanical &amp; Electrical Experts"
+   }
+  },
+  "score": 3
+ },
+ {
+  "osm": "ch/16956114",
+  "name": "MANCHESTER GAS SAFETY LIMITED",
+  "town": "ASHTON-UNDER-LYNE",
+  "tagged_url": "https://manchestereicr.com/services/gas-services-manchester/",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "osm": "ch/17339100",
+  "name": "PRIMEFIX247 LTD",
+  "town": "MANCHESTER",
+  "tagged_url": "https://primefix247.co.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://primefix247.co.uk",
+  "secs": 0.15,
+  "bytes": 50793,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://primefix247.co.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:+447893933403"
+   },
+   "schema": {
+    "pass": true,
+    "evidence": "JSON-LD types: AggregateRating, Answer, FAQPage, HomeAndConstructionBusiness, PostalAddress, Question"
+   },
+   "trade_in_title": {
+    "pass": false,
+    "evidence": "24/7 Emergency Repairs Manchester | PrimeFix247 Ltd"
+   }
+  },
+  "score": 4
+ },
+ {
+  "osm": "ch/15435166",
+  "name": "BPS INSTALLATIONS LIMITED",
+  "town": "SADDLEWORTH",
+  "tagged_url": "https://bpsinstallations.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://bpsinstallations.uk",
+  "secs": 0.29,
+  "bytes": 30828,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://bpsinstallations.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:07554426536"
+   },
+   "schema": {
+    "pass": true,
+    "evidence": "JSON-LD types: HomeAndConstructionBusiness, PostalAddress"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "BPS Installations | Luxury Kitchen, Bathroom &amp; Home Renovations, North West England"
+   }
+  },
+  "score": 5
+ },
+ {
+  "osm": "ch/16494753",
+  "name": "PRIME PIPE EMERGENCY LIMITED",
+  "town": "WARRINGTON",
+  "tagged_url": "https://primepipeemergency.co.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://primepipeemergency.co.uk",
+  "secs": 0.18,
+  "bytes": 159660,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://primepipeemergency.co.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:+447512805898"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "JSON-LD types: BreadcrumbList, EntryPoint, ImageObject, ListItem, PropertyValueSpecification, ReadAction, SearchAction, WebPage"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "Plumbers in Warrington - Plumber Near Me - Local Plumber in Warrington - Plumber Warrington - Warrington Plumber"
+   }
+  },
+  "score": 4
+ },
+ {
+  "osm": "ch/13848627",
+  "name": "MR HEATING & GAS LTD",
+  "town": "MANCHESTER",
+  "tagged_url": "https://mrheatingandgas.co.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://mrheatingandgas.co.uk",
+  "secs": 0.17,
+  "bytes": 269387,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://mrheatingandgas.co.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\" />"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:07736%20070889"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "JSON-LD types: BreadcrumbList, EntryPoint, ImageObject, ListItem, Organization, PropertyValueSpecification, ReadAction, SearchAction"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "Heating &amp; Gas Services in Manchester - Mr. Heating &amp; Gas"
+   }
+  },
+  "score": 4
+ },
+ {
+  "osm": "ch/14399196",
+  "name": "MANCHESTER GAS AND HEATING LTD",
+  "town": "SALFORD",
+  "tagged_url": "https://manchestergasandheating.co.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://manchestergasandheating.co.uk",
+  "secs": 2.49,
+  "bytes": 92053,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://manchestergasandheating.co.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:07960 042563"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "JSON-LD types: BreadcrumbList, EntryPoint, ImageObject, ListItem, PropertyValueSpecification, ReadAction, SearchAction, WebPage"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "Home - Manchester Gas &amp; Heating"
+   }
+  },
+  "score": 4
+ },
+ {
+  "osm": "ch/11612664",
+  "name": "MANCHESTER PLUMBING AND HEATING LTD",
+  "town": "BOLTON",
+  "tagged_url": "https://manchesterplumbingandheating.co.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://manchesterplumbingandheating.co.uk",
+  "secs": 1.57,
+  "bytes": 330073,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://manchesterplumbingandheating.co.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:01616350446"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "JSON-LD types: BreadcrumbList, EntryPoint, ImageObject, ListItem, Organization, PropertyValueSpecification, ReadAction, SearchAction"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "The Best Commercial Plumbing &amp; Heating Services in Manchester"
+   }
+  },
+  "score": 4
+ },
+ {
+  "osm": "ch/17153284",
+  "name": "UK GASWORX LTD",
+  "town": "MANCHESTER",
+  "tagged_url": "https://ukgasworx.com",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://ukgasworx.com",
+  "secs": 0.37,
+  "bytes": 17085,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://ukgasworx.com"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">"
+   },
+   "tel_link": {
+    "pass": false,
+    "evidence": "no tel: link"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "no JSON-LD"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "UK Gas Worx"
+   }
+  },
+  "score": 3
+ },
+ {
+  "osm": "ch/17166031",
+  "name": "DYNAMIC CLIMATE SOLUTIONS LTD",
+  "town": "MANCHESTER",
+  "tagged_url": "https://dynamicclimatesolutions.co.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://dynamicclimatesolutions.co.uk",
+  "secs": 0.22,
+  "bytes": 157372,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://dynamicclimatesolutions.co.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/>"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:01618062353"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "no JSON-LD"
+   },
+   "trade_in_title": {
+    "pass": false,
+    "evidence": "Air Conditioning Services in Manchester | Dynamic Climate Solutions"
+   }
+  },
+  "score": 3
+ },
+ {
+  "osm": "ch/08804726",
+  "name": "HEATABLE LTD",
+  "town": "WIDNES",
+  "tagged_url": "https://heatable.co.uk",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://heatable.co.uk",
+  "secs": 0.1,
+  "bytes": 258278,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://heatable.co.uk"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" class=\"jsx-2170538196\" data-next-head>"
+   },
+   "tel_link": {
+    "pass": false,
+    "evidence": "no tel: link"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "JSON-LD types: AdministrativeArea, AggregateRating, Answer, Country, FAQPage, Offer, OfferCatalog, Organization"
+   },
+   "trade_in_title": {
+    "pass": true,
+    "evidence": "Heatable | Fixed-price installers of heating, cooling &amp; renewables"
+   }
+  },
+  "score": 3
+ },
+ {
+  "osm": "ch/14950009",
+  "name": "FLUX SOLAR ENERGY LIMITED",
+  "town": "BOLTON",
+  "tagged_url": "https://fluxsolarenergy.com",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://fluxsolarenergy.com",
+  "secs": 2.94,
+  "bytes": 244293,
+  "checks": {
+   "https": {
+    "pass": true,
+    "evidence": "200 -> https://fluxsolarenergy.com"
+   },
+   "viewport": {
+    "pass": true,
+    "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+   },
+   "tel_link": {
+    "pass": true,
+    "evidence": "tel:+441204938095"
+   },
+   "schema": {
+    "pass": false,
+    "evidence": "JSON-LD types: BreadcrumbList, ImageObject, ListItem, Organization, WebPage, WebSite"
+   },
+   "trade_in_title": {
+    "pass": false,
+    "evidence": "Solar Panels &amp; Battery Storage | Flux Solar Energy"
+   }
+  },
+  "score": 3
+ }
+]

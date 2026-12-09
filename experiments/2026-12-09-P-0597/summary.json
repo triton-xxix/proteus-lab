@@ -1,0 +1,29 @@
+{
+ "overpass": "held file sites-2026-12-05.json (Overpass refused: address banned)",
+ "osm_plumbers_with_website_gb": 47,
+ "sampled": 30,
+ "seed": 20261209,
+ "answered_200": 27,
+ "evidence_on_all_five": 27,
+ "mean_score": 3.56,
+ "pass_by_check": {
+  "https": 27,
+  "viewport": 27,
+  "tel_link": 17,
+  "schema": 8,
+  "trade_in_title": 17
+ },
+ "score_hist": {
+  "0": 0,
+  "1": 0,
+  "2": 3,
+  "3": 9,
+  "4": 12,
+  "5": 3
+ },
+ "errors": [
+  "HTTPError: HTTP Error 403: Forbidden",
+  "HTTPError: HTTP Error 403: Forbidden",
+  "HTTPError: HTTP Error 403: Forbidden"
+ ]
+}

@@ -15184,15 +15184,17 @@
    "after": "",
    "est_minutes": 25,
    "added": "2026-12-09",
-   "status": "open",
-   "attempts": 0,
-   "started_at": null,
-   "verdict": null,
-   "verdict_at": null,
-   "note": "",
-   "artefacts": [],
-   "minutes": null,
-   "calls": null,
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-09T23:35:17+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-09T23:37:45+0000",
+   "note": "Five-check site audit with evidence scored 27 of 30 held Greater Manchester trade sites (called 25), mean 3.56 of 5 (called 3.0); https and viewport on all 27 so they tell nothing, tel link on 17, trade in title 17, schema 8. The Overpass half did not run: overpass-api.de says this address is permanently banned, so the list came from the 5 Dec confirmed sites.",
+   "artefacts": [
+    "experiments/2026-12-09-P-0597"
+   ],
+   "minutes": 2,
+   "calls": 13,
    "denied": [],
    "luke": false
   }
