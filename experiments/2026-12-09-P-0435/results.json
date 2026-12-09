@@ -1,0 +1,324 @@
+{
+ "summary": {
+  "seen_in_p0434": 24,
+  "new_outcomes": 25,
+  "joined": 22,
+  "skipped": 3,
+  "fav_won_all": 12,
+  "mean_fav_mid_all": 0.4657,
+  "fav_0.40_plus": {
+   "n": 16,
+   "won": 10,
+   "mean_mid": 0.5293
+  },
+  "fav_under_0.40": {
+   "n": 6,
+   "won": 2,
+   "mean_mid": 0.2962
+  },
+  "back_at_offer_0.40_plus": {
+   "n": 16,
+   "total_units": 1.5,
+   "mean_units": 0.0935
+  },
+  "back_at_offer_under_0.40": {
+   "n": 6,
+   "total_units": -1.55,
+   "mean_units": -0.2585
+  },
+  "back_at_offer_all": {
+   "n": 22,
+   "total_units": -0.05,
+   "mean_units": -0.0025
+  },
+  "p_at_least_this_many_if_mids_true_0.40_plus": 0.303,
+  "in_sample_p0434": {
+   "n": 14,
+   "won": 11,
+   "mean_mid": 0.5166
+  }
+ },
+ "rows": [
+  {
+   "market_id": "177618721",
+   "event": "November 12th, 2026",
+   "snap_utc": "2026-11-11T23:25:52Z",
+   "event_start": "2026-11-12T00:00:00Z",
+   "two_sided": 3,
+   "favourite": "12°C",
+   "fav_mid": 0.492,
+   "fav_spread": 0.0912,
+   "winner": "12°C",
+   "fav_won": true
+  },
+  {
+   "market_id": "177870397",
+   "event": "November 13th, 2026",
+   "snap_utc": "2026-11-12T23:25:11Z",
+   "event_start": "2026-11-13T00:00:00Z",
+   "two_sided": 3,
+   "favourite": "6°C",
+   "fav_mid": 0.5974,
+   "fav_spread": 0.1475,
+   "winner": "6°C",
+   "fav_won": true
+  },
+  {
+   "market_id": "178102907",
+   "event": "November 14th, 2026",
+   "snap_utc": "2026-11-13T23:25:23Z",
+   "event_start": "2026-11-14T00:00:00Z",
+   "two_sided": 3,
+   "favourite": "7°C",
+   "fav_mid": 0.5789,
+   "fav_spread": 0.0768,
+   "winner": "6°C",
+   "fav_won": false
+  },
+  {
+   "market_id": "178312814",
+   "event": "November 15th, 2026",
+   "snap_utc": "2026-11-13T23:25:23Z",
+   "event_start": "2026-11-15T00:00:00Z",
+   "two_sided": 5,
+   "favourite": "8°C",
+   "fav_mid": 0.2938,
+   "fav_spread": 0.0682,
+   "winner": "9°C",
+   "fav_won": false
+  },
+  {
+   "market_id": "178794300",
+   "event": "November 17th, 2026",
+   "snap_utc": "2026-11-16T23:25:58Z",
+   "event_start": "2026-11-17T00:00:00Z",
+   "two_sided": 4,
+   "favourite": "14°C",
+   "fav_mid": 0.4118,
+   "fav_spread": 0.0774,
+   "winner": "14°C",
+   "fav_won": true
+  },
+  {
+   "market_id": "179043659",
+   "event": "November 18th, 2026",
+   "snap_utc": "2026-11-17T23:25:28Z",
+   "event_start": "2026-11-18T00:00:00Z",
+   "two_sided": 4,
+   "favourite": "13°C",
+   "fav_mid": 0.4939,
+   "fav_spread": 0.0704,
+   "winner": "13°C",
+   "fav_won": true
+  },
+  {
+   "market_id": "179253482",
+   "event": "November 19th, 2026",
+   "snap_utc": "2026-11-18T23:25:04Z",
+   "event_start": "2026-11-19T00:00:00Z",
+   "two_sided": 3,
+   "favourite": "10°C",
+   "fav_mid": 0.5947,
+   "fav_spread": 0.0529,
+   "winner": "9°C",
+   "fav_won": false
+  },
+  {
+   "market_id": "179502059",
+   "event": "November 20th, 2026",
+   "snap_utc": "2026-11-19T23:24:44Z",
+   "event_start": "2026-11-20T00:00:00Z",
+   "two_sided": 3,
+   "favourite": "10°C",
+   "fav_mid": 0.5488,
+   "fav_spread": 0.072,
+   "winner": "10°C",
+   "fav_won": true
+  },
+  {
+   "market_id": "179747150",
+   "event": "November 21st, 2026",
+   "snap_utc": "2026-11-20T23:25:08Z",
+   "event_start": "2026-11-21T00:00:00Z",
+   "two_sided": 1,
+   "favourite": "10°C",
+   "fav_mid": 0.0526,
+   "fav_spread": 0.0688,
+   "winner": "9°C",
+   "fav_won": false
+  },
+  {
+   "market_id": "179933696",
+   "event": "November 22nd, 2026",
+   "snap_utc": "2026-11-21T23:25:12Z",
+   "event_start": "2026-11-22T00:00:00Z",
+   "two_sided": 3,
+   "favourite": "4°C",
+   "fav_mid": 0.5269,
+   "fav_spread": 0.0637,
+   "winner": "4°C",
+   "fav_won": true
+  },
+  {
+   "market_id": "180152672",
+   "event": "November 23rd, 2026",
+   "snap_utc": "2026-11-22T23:25:19Z",
+   "event_start": "2026-11-23T00:00:00Z",
+   "two_sided": 3,
+   "favourite": "2°C",
+   "fav_mid": 0.5765,
+   "fav_spread": 0.0892,
+   "winner": "3°C",
+   "fav_won": false
+  },
+  {
+   "market_id": "180443002",
+   "event": "November 24th, 2026",
+   "snap_utc": "2026-11-23T23:25:26Z",
+   "event_start": "2026-11-24T00:00:00Z",
+   "two_sided": 3,
+   "favourite": "3°C",
+   "fav_mid": 0.3928,
+   "fav_spread": 0.1404,
+   "winner": "3°C",
+   "fav_won": true
+  },
+  {
+   "market_id": "180722282",
+   "event": "Weather in Munich on November 25th",
+   "snap_utc": "2026-11-23T23:25:26Z",
+   "event_start": "2026-11-25T00:00:00Z",
+   "two_sided": 3,
+   "favourite": "2°C",
+   "fav_mid": 0.3272,
+   "fav_spread": 0.3766,
+   "winner": "1°C",
+   "fav_won": false
+  },
+  {
+   "market_id": "180951512",
+   "event": "Weather in Munich on November 26th",
+   "snap_utc": "2026-11-25T23:24:47Z",
+   "event_start": "2026-11-26T00:00:00Z",
+   "two_sided": 1,
+   "favourite": "0°C",
+   "fav_mid": 0.6056,
+   "fav_spread": 0.0876,
+   "winner": "0°C",
+   "fav_won": true
+  },
+  {
+   "market_id": "181201599",
+   "event": "Weather in Munich on November 27th",
+   "snap_utc": "2026-11-26T23:25:35Z",
+   "event_start": "2026-11-27T00:00:00Z",
+   "two_sided": 2,
+   "favourite": "0°C",
+   "fav_mid": 0.6789,
+   "fav_spread": 0.0506,
+   "winner": "0°C",
+   "fav_won": true
+  },
+  {
+   "market_id": "181452098",
+   "event": "Weather in Munich on November 28th",
+   "snap_utc": "2026-11-26T23:25:35Z",
+   "event_start": "2026-11-28T00:00:00Z",
+   "two_sided": 3,
+   "favourite": "0°C",
+   "fav_mid": 0.484,
+   "fav_spread": 0.0421,
+   "winner": "1°C",
+   "fav_won": false
+  },
+  {
+   "market_id": "181672833",
+   "event": "Weather in Munich on November 29th",
+   "snap_utc": "2026-11-28T23:52:38Z",
+   "event_start": "2026-11-29T00:00:00Z",
+   "two_sided": 3,
+   "favourite": "-1°C",
+   "fav_mid": 0.4733,
+   "fav_spread": 0.0845,
+   "winner": "-2°C",
+   "fav_won": false
+  },
+  {
+   "market_id": "181909670",
+   "event": "Weather in Munich on November 30th",
+   "snap_utc": "2026-11-28T23:52:38Z",
+   "event_start": "2026-11-30T00:00:00Z",
+   "two_sided": 4,
+   "favourite": "2°C",
+   "fav_mid": 0.4031,
+   "fav_spread": 0.0486,
+   "winner": "1°C",
+   "fav_won": false
+  },
+  {
+   "market_id": "182644856",
+   "event": "Weather in Munich on December 3rd",
+   "snap_utc": "2026-12-02T23:27:36Z",
+   "event_start": "2026-12-03T00:00:00Z",
+   "two_sided": 3,
+   "favourite": "-1°C",
+   "fav_mid": 0.4753,
+   "fav_spread": 0.0495,
+   "winner": "-1°C",
+   "fav_won": true
+  },
+  {
+   "market_id": "182879373",
+   "event": "Weather in Munich on December 4th",
+   "snap_utc": "2026-12-02T23:27:36Z",
+   "event_start": "2026-12-04T00:00:00Z",
+   "two_sided": 4,
+   "favourite": "-2°C or below",
+   "fav_mid": 0.3382,
+   "fav_spread": 0.15,
+   "winner": "0°C",
+   "fav_won": false
+  },
+  {
+   "market_id": "183329734",
+   "event": "Weather in Munich on December 6th",
+   "snap_utc": "2026-12-05T23:30:07Z",
+   "event_start": "2026-12-06T00:00:00Z",
+   "two_sided": 3,
+   "favourite": "-2°C",
+   "fav_mid": 0.5271,
+   "fav_spread": 0.1018,
+   "winner": "-2°C",
+   "fav_won": true
+  },
+  {
+   "market_id": "183531447",
+   "event": "Weather in Munich on December 7th",
+   "snap_utc": "2026-12-05T23:30:07Z",
+   "event_start": "2026-12-07T00:00:00Z",
+   "two_sided": 4,
+   "favourite": "-3°C",
+   "fav_mid": 0.3725,
+   "fav_spread": 0.1099,
+   "winner": "-3°C",
+   "fav_won": true
+  }
+ ],
+ "skipped": [
+  {
+   "market_id": "178538430",
+   "event": "November 16th, 2026",
+   "snapshots": 1
+  },
+  {
+   "market_id": "182433542",
+   "event": "Weather in Munich on December 2nd",
+   "snapshots": 1
+  },
+  {
+   "market_id": "183136263",
+   "event": "Weather in Munich on December 5th",
+   "snapshots": 1
+  }
+ ]
+}
