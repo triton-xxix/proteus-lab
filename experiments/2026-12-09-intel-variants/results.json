@@ -1,0 +1,61 @@
+{
+ "frames": 200,
+ "hash": "dHash 64-bit",
+ "unrelated": {
+  "min": 21,
+  "p05": 25,
+  "median": 32
+ },
+ "variants": [
+  {
+   "variant": "colour grade",
+   "median": 3,
+   "p95": 7,
+   "linked_below_unrelated_p05": 200,
+   "of": 200
+  },
+  {
+   "variant": "caption bar overlay",
+   "median": 3,
+   "p95": 6,
+   "linked_below_unrelated_p05": 200,
+   "of": 200
+  },
+  {
+   "variant": "re-encode, half size, JPEG q40",
+   "median": 1,
+   "p95": 3,
+   "linked_below_unrelated_p05": 200,
+   "of": 200
+  },
+  {
+   "variant": "grade + caption + re-encode",
+   "median": 4,
+   "p95": 11,
+   "linked_below_unrelated_p05": 200,
+   "of": 200
+  },
+  {
+   "variant": "re-crop to 1:1 (centre)",
+   "median": 29,
+   "p95": 37,
+   "linked_below_unrelated_p05": 31,
+   "of": 200
+  },
+  {
+   "variant": "re-crop to 9:16 (centre)",
+   "median": 31,
+   "p95": 40,
+   "linked_below_unrelated_p05": 17,
+   "of": 200
+  },
+  {
+   "variant": "grade + caption + 9:16 + re-encode",
+   "median": 31,
+   "p95": 40,
+   "linked_below_unrelated_p05": 19,
+   "of": 200
+  }
+ ],
+ "threshold_bits": 25
+}
