@@ -9,7 +9,7 @@ interactive session).
 
 Verdicts so far: 498 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 
-## Queue (8 open)
+## Queue (9 open)
 
 | id | what | source | needs | after | attempts | est |
 |---|---|---|---|---|---|---|
@@ -21,6 +21,7 @@ Verdicts so far: 498 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0460 | Munich low-cloud market at 40 days: rerun experiments/2026-11-17-P-0459/market.py from 1 Nov to the latest resolved day (about 40 events), with the 06Z price beside 09Z and a 10,000-shuffle permutation p on the low-cloud gap; number is the market gap and its p, set beside P-0459's -0.24 C on 16 days | desk | none | 2026-12-10 | 0 | 20 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
+| P-0603 | GitHub allowance burn after the 00:16Z reset on 10 Dec: read experiments/2026-12-09-github-allowance/samples.jsonl (one reading a minute, 23:45Z to about 00:45Z); calls spent a minute with no Proteus GitHub call live, steady or in bursts, and whether the sampler outlived the session | desk | none | 2026-12-10 | 0 | 10 min |
 
 ## Verdicts (589)
 
