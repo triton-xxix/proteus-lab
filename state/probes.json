@@ -1,5 +1,5 @@
 {
- "next_id": 602,
+ "next_id": 603,
  "items": [
   {
    "id": "P-0001",
@@ -15287,6 +15287,28 @@
    ],
    "minutes": 0,
    "calls": 10,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0602",
+   "title": "scan.py session clock: yahoo_5m applies today's UTC offset to every bar, so pre-1 Nov sessions start 08:30; fix it with the exchange time zone, prove post-change sessions are unchanged, and list which rules and registered admissions read the minute of day on shifted sessions",
+   "source": "desk",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-09",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-09T23:48:23+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-09T23:49:23+0000",
+   "note": "Stock sessions before 1 Nov carry a clock an hour early (32 of 56 a name) but no stock rule reads the minute, so no stock ladder is affected. The real fault is crypto: NY and London opens are fixed at 13:30 and 07:00 UTC, right only in summer time, so since 25 Oct and 1 Nov the 11 crypto ORB and Asian-range rules trade the hour before the open they are named for; E-015 forward week (D-021) was read that way on six of seven days. Not fixed tonight: it changes rules after their windows were read.",
+   "artefacts": [
+    "experiments/2026-12-09-P-0602"
+   ],
+   "minutes": 1,
+   "calls": 9,
    "denied": [],
    "luke": false
   }

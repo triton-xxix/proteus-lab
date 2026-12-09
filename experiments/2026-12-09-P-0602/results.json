@@ -1,0 +1,189 @@
+{
+ "first_bar_minute": {
+  "SPY": {
+   "510": 32,
+   "570": 24
+  },
+  "QQQ": {
+   "510": 32,
+   "570": 24
+  },
+  "IWM": {
+   "510": 32,
+   "570": 24
+  },
+  "TSLA": {
+   "510": 32,
+   "570": 24
+  },
+  "NVDA": {
+   "510": 32,
+   "570": 24
+  },
+  "META": {
+   "510": 32,
+   "570": 24
+  },
+  "AMD": {
+   "510": 32,
+   "570": 24
+  },
+  "AAPL": {
+   "510": 32,
+   "570": 24
+  },
+  "AMZN": {
+   "510": 32,
+   "570": 24
+  },
+  "MSFT": {
+   "510": 32,
+   "570": 24
+  },
+  "GOOGL": {
+   "510": 32,
+   "570": 24
+  },
+  "NFLX": {
+   "510": 32,
+   "570": 24
+  }
+ },
+ "kept_sessions_shifted": {
+  "SPY": {
+   "n": 32,
+   "first": "2026-09-17",
+   "last": "2026-10-30",
+   "kept": 56
+  },
+  "QQQ": {
+   "n": 32,
+   "first": "2026-09-17",
+   "last": "2026-10-30",
+   "kept": 56
+  },
+  "IWM": {
+   "n": 32,
+   "first": "2026-09-17",
+   "last": "2026-10-30",
+   "kept": 56
+  },
+  "TSLA": {
+   "n": 32,
+   "first": "2026-09-17",
+   "last": "2026-10-30",
+   "kept": 56
+  },
+  "NVDA": {
+   "n": 32,
+   "first": "2026-09-17",
+   "last": "2026-10-30",
+   "kept": 56
+  },
+  "META": {
+   "n": 32,
+   "first": "2026-09-17",
+   "last": "2026-10-30",
+   "kept": 56
+  },
+  "AMD": {
+   "n": 32,
+   "first": "2026-09-17",
+   "last": "2026-10-30",
+   "kept": 56
+  },
+  "AAPL": {
+   "n": 32,
+   "first": "2026-09-17",
+   "last": "2026-10-30",
+   "kept": 56
+  },
+  "AMZN": {
+   "n": 32,
+   "first": "2026-09-17",
+   "last": "2026-10-30",
+   "kept": 56
+  },
+  "MSFT": {
+   "n": 32,
+   "first": "2026-09-17",
+   "last": "2026-10-30",
+   "kept": 56
+  },
+  "GOOGL": {
+   "n": 32,
+   "first": "2026-09-17",
+   "last": "2026-10-30",
+   "kept": 56
+  },
+  "NFLX": {
+   "n": 32,
+   "first": "2026-09-17",
+   "last": "2026-10-30",
+   "kept": 56
+  }
+ },
+ "functions_calling_bar_at": [
+  "asian",
+  "orb"
+ ],
+ "rules_reading_clock": [
+  {
+   "kind": "crypto",
+   "rule": "ORB London open 15m, target 1R",
+   "reads_clock": true
+  },
+  {
+   "kind": "crypto",
+   "rule": "ORB London open 15m, target day end",
+   "reads_clock": true
+  },
+  {
+   "kind": "crypto",
+   "rule": "ORB London open 30m, target 1R",
+   "reads_clock": true
+  },
+  {
+   "kind": "crypto",
+   "rule": "ORB London open 30m, target day end",
+   "reads_clock": true
+  },
+  {
+   "kind": "crypto",
+   "rule": "ORB NY open 15m, target 1R",
+   "reads_clock": true
+  },
+  {
+   "kind": "crypto",
+   "rule": "ORB NY open 15m, target day end",
+   "reads_clock": true
+  },
+  {
+   "kind": "crypto",
+   "rule": "ORB NY open 30m, target 1R",
+   "reads_clock": true
+  },
+  {
+   "kind": "crypto",
+   "rule": "ORB NY open 30m, target day end",
+   "reads_clock": true
+  },
+  {
+   "kind": "crypto",
+   "rule": "Asian range break in London, target 1R",
+   "reads_clock": true
+  },
+  {
+   "kind": "crypto",
+   "rule": "Asian range break in London, to 16:00",
+   "reads_clock": true
+  },
+  {
+   "kind": "crypto",
+   "rule": "Asian range sweep fade",
+   "reads_clock": true
+  }
+ ],
+ "stock_rules_reading_clock": [],
+ "vwap_trend_default_start_bar": 12
+}
