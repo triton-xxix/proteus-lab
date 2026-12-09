@@ -32,6 +32,6 @@ The first run returned 60 symbol-days, not 444. `scan.yahoo_5m` applies today's 
 bar, so sessions before the US clock change on 1 Nov 2026 read as 08:30 to 15:00 local: 33 of SPY's
 60 sessions start at minute 510, the last on 30 Oct. My 09:30 filter dropped them all. Fixed here by
 taking each day's own first bar as the open. scan.py itself keeps those sessions (it filters on bar
-count, not the clock), but any of its rules that read the minute of day ("after 11:00", "to 13:00",
-"first 30m" by clock) have been an hour out on pre-change sessions in every ladder run since 2 Nov.
-Which rules and which registered admissions that touches is not checked tonight; queued as P-0602.
+count, not the clock). Checked the same night in P-0602: no stock rule reads the minute of day, so
+the stock ladders are not affected. The clock problem that does bite is in the crypto rules, whose
+London and New York opens are fixed UTC minutes; see `experiments/2026-12-09-P-0602/README.md`.
