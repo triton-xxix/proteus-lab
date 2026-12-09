@@ -38,6 +38,7 @@ import os
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
 
 ROOT = "/Users/triton/PROTEUS/"
@@ -99,13 +100,64 @@ def remote_file():
     return "HALT file on %s/main, committed by %s%s" % (REMOTE, who or "unknown", (": " + body) if body else "")
 
 
+def rate_wait_max():
+    """Seconds this call may wait for GitHub's rate-limit window to reset before one retry.
+    Default 90, so a caller on a 120 s timeout still gets an answer. `--wait N` raises it for a
+    caller with more patience (the launchd systems job). Waiting never changes the standard: the
+    retry is the same check, and anything but a clean answer still fails closed."""
+    val = os.environ.get("PROTEUS_HALT_RATE_WAIT", "90")
+    if "--wait" in sys.argv:
+        i = sys.argv.index("--wait")
+        if i + 1 < len(sys.argv):
+            val = sys.argv[i + 1]
+    try:
+        return max(0.0, min(float(val), 1800.0))
+    except ValueError:
+        return 90.0
+
+
+def fetch_issues():
+    """The issues list as text. On a rate-limit refusal (9 Dec 2026: the unauthenticated allowance
+    is 60 calls an hour for the whole address, and 4 and 5 Dec each lost a run to it) it says when
+    the window resets, waits for it if that is within rate_wait_max(), and tries once more.
+    Every other failure, and a second refusal, raises: the caller fails closed."""
+    req = urllib.request.Request(ISSUES_URL, headers={"Accept": "application/vnd.github+json",
+                                                      "User-Agent": "proteus-halt-check"})
+    for attempt in (1, 2):
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT_S) as resp:
+                return resp.read().decode("utf-8")
+        except urllib.error.HTTPError as e:
+            if e.code not in (403, 429):
+                raise
+            hdr = e.headers or {}
+            remaining = hdr.get("x-ratelimit-remaining")
+            retry_after = hdr.get("retry-after")
+            wait = None
+            try:
+                if retry_after is not None:
+                    wait = float(retry_after) + 2
+                elif remaining == "0" and hdr.get("x-ratelimit-reset"):
+                    wait = float(hdr.get("x-ratelimit-reset")) - time.time() + 2
+            except ValueError:
+                wait = None
+            if wait is None:
+                raise
+            wait = max(wait, 1.0)
+            when = time.strftime("%H:%M:%S", time.localtime(time.time() + wait))
+            what = "HTTP Error %d: rate limit exceeded (limit %s an hour for this address, window resets %s, %d s away)" % (
+                e.code, hdr.get("x-ratelimit-limit") or "?", when, wait)
+            if attempt == 2 or wait > rate_wait_max():
+                raise RuntimeError(what)
+            log("HALT check rate-limited (%s); waiting for the reset, then one retry" % what)
+            time.sleep(wait)
+    raise RuntimeError("issues fetch fell through")
+
+
 def remote_issue():
     """None if no open HALT issue by an allowed author, else a description. Raises on any failure.
     Returns (description, ignored_count)."""
-    req = urllib.request.Request(ISSUES_URL, headers={"Accept": "application/vnd.github+json",
-                                                      "User-Agent": "proteus-halt-check"})
-    with urllib.request.urlopen(req, timeout=TIMEOUT_S) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
+    data = json.loads(fetch_issues())
     if not isinstance(data, list):
         raise RuntimeError("issues API returned %s, not a list" % type(data).__name__)
     ignored = 0

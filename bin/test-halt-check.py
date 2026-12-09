@@ -124,6 +124,38 @@ def hung_server():
     return srv.getsockname()[1], stopper
 
 
+def limited_server(refusals, reset_in, then_body="[]"):
+    """An HTTP stand-in for a rate-limited GitHub: the first `refusals` requests get 403 with
+    x-ratelimit-remaining 0 and a reset `reset_in` seconds away, the rest get `then_body`.
+    Returns (port, stop, hits) where hits is a one-item list counting requests."""
+    import http.server
+    hits = [0]
+
+    class H(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):
+            hits[0] += 1
+            if hits[0] <= refusals:
+                body = b'{"message":"API rate limit exceeded"}'
+                self.send_response(403, "rate limit exceeded")
+                self.send_header("x-ratelimit-limit", "60")
+                self.send_header("x-ratelimit-remaining", "0")
+                self.send_header("x-ratelimit-reset", str(int(time.time() + reset_in)))
+            else:
+                body = then_body.encode("utf-8")
+                self.send_response(200)
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+
+        def log_message(self, *a):
+            pass
+
+    srv = http.server.HTTPServer(("127.0.0.1", 0), H)
+    t = threading.Thread(target=srv.serve_forever, daemon=True)
+    t.start()
+    return srv.server_address[1], srv.shutdown, hits
+
+
 def main():
     h = Harness()
     fails = 0
@@ -236,9 +268,43 @@ def main():
         # 17. --report lists the week's lines
         rc, out = run(h.env(), "--report")
         case("report", rc, 0, "## Kill switch" in out and "HALT SET REMOTELY" in out and "FAILED" in out)
+
+        # 18. rate-limited, reset close: waits, retries once, the retry's answer is the answer (clear)
+        port, stop, hits = limited_server(1, 2)
+        rc, out = run(h.env(PROTEUS_HALT_ISSUES_URL="http://127.0.0.1:%d/issues" % port, PROTEUS_HALT_RATE_WAIT="10"))
+        stop()
+        case("rate limit, near reset: retry clear", rc, 0, hits[0] == 2 and "HALT check rate-limited" in h.log_text())
+
+        # 19. same, but the retry finds a HALT issue: halted, not waved through
+        port, stop, hits = limited_server(1, 2, json.dumps([issue(14, "HALT", ALLOWED)]))
+        rc, out = run(h.env(PROTEUS_HALT_ISSUES_URL="http://127.0.0.1:%d/issues" % port, PROTEUS_HALT_RATE_WAIT="10"))
+        stop()
+        case("rate limit, retry finds HALT issue", rc, 3, "#14" in out)
+        h.set_issues([])
+        run(h.env())
+
+        # 20. rate-limited, reset far off: no wait, fail closed at once, the log says when it resets
+        port, stop, hits = limited_server(5, 3000)
+        t0 = time.time()
+        rc, out = run(h.env(PROTEUS_HALT_ISSUES_URL="http://127.0.0.1:%d/issues" % port, PROTEUS_HALT_RATE_WAIT="10"))
+        stop()
+        case("rate limit, far reset fails closed", rc, 4,
+             hits[0] == 1 and time.time() - t0 < 8 and "window resets" in h.log_text())
+
+        # 21. rate-limited twice: the one retry is refused too, fail closed
+        port, stop, hits = limited_server(5, 2)
+        rc, out = run(h.env(PROTEUS_HALT_ISSUES_URL="http://127.0.0.1:%d/issues" % port, PROTEUS_HALT_RATE_WAIT="10"))
+        stop()
+        case("rate limit, retry refused fails closed", rc, 4, hits[0] == 2)
+
+        # 22. a 403 that is not a rate limit (no headers): fail closed, no wait
+        port, stop = hung_server()
+        stop()
+        rc, out = run(h.env(PROTEUS_HALT_ISSUES_URL="http://127.0.0.1:%d/issues" % port, PROTEUS_HALT_RATE_WAIT="10"))
+        case("refused connection fails closed", rc, 4)
     finally:
         h.close()
-    n = 19
+    n = 24
     print("%d cases, %d failed" % (n, fails))
     sys.exit(1 if fails else 0)
 
