@@ -1,5 +1,5 @@
 {
- "next_id": 606,
+ "next_id": 607,
  "items": [
   {
    "id": "P-0001",
@@ -15377,6 +15377,28 @@
    ],
    "minutes": 0,
    "calls": 7,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0606",
+   "title": "Friday sign baselines (arXiv 2612.02319) on Yahoo daily: does the sign of BTC's or IBIT's Friday return call the BTC and ETH weekend move, paper's 60 weekends and the 11 since?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-12",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-12T23:46:46+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-12T23:47:16+0000",
+   "note": "On free Yahoo daily bars the sign of BTC's or IBIT's Friday return calls the BTC or ETH weekend 41 to 49% of the time over the paper's window (61 weekends, binomial p 0.2 to 1.0), and all eight Spearmans are mildly negative (-0.13 to -0.18; 10 weekends since: -0.15 to -0.33), contrarian like the paper, nowhere near its 0.43 bar. My called 45% floor missed once (IBIT to ETH 41%).",
+   "artefacts": [
+    "experiments/2026-12-12-P-0606"
+   ],
+   "minutes": 0,
+   "calls": 4,
    "denied": [],
    "luke": false
   }
