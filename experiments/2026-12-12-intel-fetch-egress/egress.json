@@ -1,0 +1,316 @@
+{
+ "decision_lines": 27144,
+ "fetch_urls": 1129,
+ "days_with_fetches": 67,
+ "first_day": "2026-09-22",
+ "last_day": "2026-12-12",
+ "distinct_hosts": 192,
+ "top_hosts": [
+  [
+   "triton-xxix.github.io",
+   193
+  ],
+  [
+   "api.github.com",
+   89
+  ],
+  [
+   "raw.githubusercontent.com",
+   59
+  ],
+  [
+   "en.wikipedia.org",
+   57
+  ],
+  [
+   "api.open-meteo.com",
+   54
+  ],
+  [
+   "api.dexscreener.com",
+   31
+  ],
+  [
+   "previous-runs-api.open-meteo.com",
+   22
+  ],
+  [
+   "huggingface.co",
+   22
+  ],
+  [
+   "export.arxiv.org",
+   20
+  ],
+  [
+   "www.themoviedb.org",
+   20
+  ],
+  [
+   "letterboxd.com",
+   20
+  ],
+  [
+   "api.smarkets.com",
+   20
+  ],
+  [
+   "x.invalid",
+   19
+  ],
+  [
+   "lichess.org",
+   18
+  ],
+  [
+   "codeload.github.com",
+   15
+  ]
+ ],
+ "script_calls_unseen_inside": 8118,
+ "allowlist": {
+  "built_from": "before 2026-10-22",
+  "hosts": 107,
+  "later_urls": 739,
+  "later_urls_to_new_hosts": 218,
+  "new_hosts": 85,
+  "new_host_list": [
+   [
+    "api.onaa.net",
+    14
+   ],
+   [
+    "services.swpc.noaa.gov",
+    14
+   ],
+   [
+    "opendata.dwd.de",
+    10
+   ],
+   [
+    "www.data.gov.uk",
+    10
+   ],
+   [
+    "data.dft.gov.uk",
+    9
+   ],
+   [
+    "sketch.wakeshift.ai",
+    8
+   ],
+   [
+    "higgsfield.ai",
+    7
+   ],
+   [
+    "www.ogimet.com",
+    7
+   ],
+   [
+    "www.openintro.org",
+    5
+   ],
+   [
+    "ensemble-api.open-meteo.com",
+    5
+   ],
+   [
+    "fred.stlouisfed.org",
+    5
+   ],
+   [
+    "earthquake.usgs.gov",
+    5
+   ],
+   [
+    "www.gov.uk",
+    4
+   ],
+   [
+    "www.bankofengland.co.uk",
+    4
+   ],
+   [
+    "interstellarfilm.fandom.com",
+    4
+   ],
+   [
+    "checkplease.neocities.org",
+    4
+   ],
+   [
+    "scrapsfromtheloft.com",
+    3
+   ],
+   [
+    "gamma-api.polymarket.com",
+    3
+   ],
+   [
+    "developers.google.com",
+    3
+   ],
+   [
+    "assets.publishing.service.gov.uk",
+    3
+   ],
+   [
+    "pypi.org",
+    3
+   ],
+   [
+    "www.skool.com",
+    3
+   ],
+   [
+    "web.archive.org",
+    3
+   ],
+   [
+    "petition.parliament.uk",
+    3
+   ],
+   [
+    "402mcp.org",
+    2
+   ],
+   [
+    "www.metaculus.com",
+    2
+   ],
+   [
+    "sre.google",
+    2
+   ],
+   [
+    "mybusinessqanda.googleapis.com",
+    2
+   ],
+   [
+    "ore.exeter.ac.uk",
+    2
+   ],
+   [
+    "blog.google",
+    2
+   ]
+  ]
+ },
+ "entropy": {
+  "subdomain label len>=16 H>=3.5": {
+   "urls": 5,
+   "share": 0.0044,
+   "examples": [
+    [
+     "edh-dvsa-data-gov-uk-files-prod.s3.eu-west-1.amazonaws.com",
+     "edh-dvsa-data-gov-uk-files-prod"
+    ],
+    [
+     "historical-forecast-api.open-meteo.com",
+     "historical-forecast-api"
+    ]
+   ]
+  },
+  "subdomain label len>=16 H>=4.0": {
+   "urls": 0,
+   "share": 0.0,
+   "examples": []
+  },
+  "subdomain label len>=16 H>=4.5": {
+   "urls": 0,
+   "share": 0.0,
+   "examples": []
+  },
+  "path or query token len>=24 H>=3.5": {
+   "urls": 193,
+   "share": 0.1709,
+   "examples": [
+    [
+     "api.geckoterminal.com",
+     "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2"
+    ],
+    [
+     "api.geckoterminal.com",
+     "AMnU8vAQvDkayAcyutBL8eyxCoSHUV4CcHUQwuePpump"
+    ],
+    [
+     "api.geckoterminal.com",
+     "GuFezkgWBNR4pXznyD78xaPbceRfBg1cgZgT5e14NMcb,4uQkBKKNxjoKAqb"
+    ],
+    [
+     "api.geckoterminal.com",
+     "W9segRMzaqadQG1SwXa6Dh6ZW7RVKj6P9GWgVURpump"
+    ],
+    [
+     "api.github.com",
+     "08-building-search-applications"
+    ],
+    [
+     "api.github.com",
+     "paperclip+agents+orchestration"
+    ]
+   ]
+  },
+  "path or query token len>=24 H>=4.0": {
+   "urls": 68,
+   "share": 0.0602,
+   "examples": [
+    [
+     "api.geckoterminal.com",
+     "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2"
+    ],
+    [
+     "api.geckoterminal.com",
+     "AMnU8vAQvDkayAcyutBL8eyxCoSHUV4CcHUQwuePpump"
+    ],
+    [
+     "api.geckoterminal.com",
+     "GuFezkgWBNR4pXznyD78xaPbceRfBg1cgZgT5e14NMcb,4uQkBKKNxjoKAqb"
+    ],
+    [
+     "api.geckoterminal.com",
+     "W9segRMzaqadQG1SwXa6Dh6ZW7RVKj6P9GWgVURpump"
+    ],
+    [
+     "api.github.com",
+     "08-building-search-applications"
+    ],
+    [
+     "api.rugcheck.xyz",
+     "8J2VUcwne16c5LeYCSGBagPf32tDSFeGDzmD5B7nfmkY"
+    ]
+   ]
+  },
+  "path or query token len>=24 H>=4.5": {
+   "urls": 11,
+   "share": 0.0097,
+   "examples": [
+    [
+     "api.geckoterminal.com",
+     "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2"
+    ],
+    [
+     "api.geckoterminal.com",
+     "AMnU8vAQvDkayAcyutBL8eyxCoSHUV4CcHUQwuePpump"
+    ],
+    [
+     "api.geckoterminal.com",
+     "GuFezkgWBNR4pXznyD78xaPbceRfBg1cgZgT5e14NMcb,4uQkBKKNxjoKAqb"
+    ],
+    [
+     "api.geckoterminal.com",
+     "W9segRMzaqadQG1SwXa6Dh6ZW7RVKj6P9GWgVURpump"
+    ],
+    [
+     "api.rugcheck.xyz",
+     "8J2VUcwne16c5LeYCSGBagPf32tDSFeGDzmD5B7nfmkY"
+    ],
+    [
+     "api.rugcheck.xyz",
+     "BQAeeSowpwEx8Km8GcporcbuLKq4a7EQceH3F2qZpump"
+    ]
+   ]
+  }
+ }
+}

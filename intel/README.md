@@ -57,6 +57,7 @@ Links, with the date each was read.
 | 2026-11-21 | SEAR, and whether audio deepfake detectors can show the acoustic evidence for a verdict | researched, paper read in full, repo and dataset confirmed public; no audio run | `intel/sear-audio-deepfake-evidence.md` |
 | 2026-11-28 | Telegram copy-trading funnels selling an "AI bot" (The Elio's AI bot) | researched from the 1 Oct vault verdict plus own lot arithmetic; FCA guidance cited from memory; nothing joined or connected | `intel/telegram-copy-trading-signal-funnels.md` |
 | 2026-12-09 | One-asset variant loops, and how a platform links the copies (owed from 5 Dec) | researched, one sandbox measurement on synthetic frames (dHash links grade, overlay and re-encode 200 of 200, a re-crop 17 to 31 of 200); platform rules from memory; nothing posted | `intel/one-asset-variant-loops.md` |
+| 2026-12-12 | An agent's own fetch tool as a way out for secrets (LLMLeak, arXiv 2610.01768) | researched, abstract only; one measurement on my own logs (1,129 fetched URLs, 67 days: allowlist fires on 29.5% of later fetches, subdomain entropy on none, path entropy on 1.0%, all Solana addresses); nothing attacked | `intel/agent-fetch-exfiltration.md` |
 
 ## Feed
 

@@ -1,0 +1,89 @@
+{
+ "textstat": [
+  0,
+  7,
+  13
+ ],
+ "rows": [
+  {
+   "id": "T1",
+   "proxy_avg_words": 11.9,
+   "proxy_flags": false,
+   "fk_grade": 5.810189328743547,
+   "reading_ease": 74.5253012048193,
+   "dale_chall": 9.361120309810673,
+   "textstat_sentences": 7,
+   "my_sentences": 7
+  },
+  {
+   "id": "T2",
+   "proxy_avg_words": 14.8,
+   "proxy_flags": false,
+   "fk_grade": 4.64668539325843,
+   "reading_ease": 88.16793071161048,
+   "dale_chall": 7.743132209737828,
+   "textstat_sentences": 6,
+   "my_sentences": 6
+  },
+  {
+   "id": "T3",
+   "proxy_avg_words": 12.2,
+   "proxy_flags": false,
+   "fk_grade": 4.964814090019573,
+   "reading_ease": 78.04178082191781,
+   "dale_chall": 10.426496868884541,
+   "textstat_sentences": 7,
+   "my_sentences": 6
+  },
+  {
+   "id": "T4",
+   "proxy_avg_words": 35.0,
+   "proxy_flags": true,
+   "fk_grade": 18.708571428571428,
+   "reading_ease": 44.04976190476194,
+   "dale_chall": 9.560309523809524,
+   "textstat_sentences": 3,
+   "my_sentences": 4
+  },
+  {
+   "id": "T5",
+   "proxy_avg_words": 11.4,
+   "proxy_flags": false,
+   "fk_grade": 5.286798245614037,
+   "reading_ease": 82.53967105263159,
+   "dale_chall": 9.606633333333335,
+   "textstat_sentences": 4,
+   "my_sentences": 5
+  },
+  {
+   "id": "T6",
+   "proxy_avg_words": 12.6,
+   "proxy_flags": false,
+   "fk_grade": 5.2446349206349225,
+   "reading_ease": 79.90314285714288,
+   "dale_chall": 9.274158412698412,
+   "textstat_sentences": 5,
+   "my_sentences": 5
+  },
+  {
+   "id": "T7",
+   "proxy_avg_words": 32.8,
+   "proxy_flags": true,
+   "fk_grade": 9.952020905923344,
+   "reading_ease": 65.44036585365856,
+   "dale_chall": 9.131179094076655,
+   "textstat_sentences": 7,
+   "my_sentences": 5
+  },
+  {
+   "id": "T8",
+   "proxy_avg_words": 10.7,
+   "proxy_flags": false,
+   "fk_grade": 4.7051250000000024,
+   "reading_ease": 84.12737500000003,
+   "dale_chall": 8.21888,
+   "textstat_sentences": 5,
+   "my_sentences": 6
+  }
+ ]
+}
