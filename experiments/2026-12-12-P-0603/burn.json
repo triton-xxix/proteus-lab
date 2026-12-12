@@ -1,0 +1,653 @@
+{
+ "samples": 74,
+ "first": "2026-12-09T23:45:59Z",
+ "last": "2026-12-10T00:44:56Z",
+ "proteus_github_calls_9_10_dec_not_rate_limit": [
+  "2026-12-09T23:24:31+0000",
+  "2026-12-09T23:24:37+0000",
+  "2026-12-09T23:52:27+0000"
+ ],
+ "windows": [
+  {
+   "reset_at": "00:16:38Z",
+   "readings": 45,
+   "from": "2026-12-09T23:45:59Z",
+   "to": "2026-12-10T00:15:53Z",
+   "used_first": 60,
+   "used_last": 60,
+   "ran_dry_at": "2026-12-09T23:45:59Z",
+   "minutes_with_spend": 0,
+   "minutes_zero": 44,
+   "mean_per_min": 0,
+   "max_in_a_minute": 0,
+   "deltas": [
+    {
+     "at": "2026-12-09T23:46:59Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:47:59Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:49:00Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:50:00Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:51:00Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:52:00Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:53:00Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:54:00Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:54:51Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:55:00Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:55:51Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:56:00Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:56:51Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:57:00Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:57:51Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:58:00Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:58:51Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:59:01Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-09T23:59:51Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:00:01Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:00:52Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:01:01Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:01:52Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:02:01Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:02:52Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:03:01Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:03:52Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:04:01Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:04:52Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:05:01Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:05:52Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:06:01Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:06:52Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:07:01Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:07:52Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:08:01Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:08:53Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:09:53Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:10:53Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:11:53Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:12:53Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:13:53Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:14:53Z",
+     "spent": 0,
+     "per_min": 0.0
+    },
+    {
+     "at": "2026-12-10T00:15:53Z",
+     "spent": 0,
+     "per_min": 0.0
+    }
+   ]
+  },
+  {
+   "reset_at": "01:16:54Z",
+   "readings": 1,
+   "from": "2026-12-10T00:16:54Z",
+   "to": "2026-12-10T00:16:54Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:17:54Z",
+   "readings": 1,
+   "from": "2026-12-10T00:17:54Z",
+   "to": "2026-12-10T00:17:54Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:18:54Z",
+   "readings": 1,
+   "from": "2026-12-10T00:18:54Z",
+   "to": "2026-12-10T00:18:54Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:19:54Z",
+   "readings": 1,
+   "from": "2026-12-10T00:19:54Z",
+   "to": "2026-12-10T00:19:54Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:20:54Z",
+   "readings": 1,
+   "from": "2026-12-10T00:20:54Z",
+   "to": "2026-12-10T00:20:54Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:21:54Z",
+   "readings": 1,
+   "from": "2026-12-10T00:21:54Z",
+   "to": "2026-12-10T00:21:54Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:22:54Z",
+   "readings": 1,
+   "from": "2026-12-10T00:22:54Z",
+   "to": "2026-12-10T00:22:54Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:23:54Z",
+   "readings": 1,
+   "from": "2026-12-10T00:23:54Z",
+   "to": "2026-12-10T00:23:54Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:24:55Z",
+   "readings": 1,
+   "from": "2026-12-10T00:24:54Z",
+   "to": "2026-12-10T00:24:54Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:25:55Z",
+   "readings": 1,
+   "from": "2026-12-10T00:25:55Z",
+   "to": "2026-12-10T00:25:55Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:26:55Z",
+   "readings": 1,
+   "from": "2026-12-10T00:26:55Z",
+   "to": "2026-12-10T00:26:55Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:27:55Z",
+   "readings": 1,
+   "from": "2026-12-10T00:27:55Z",
+   "to": "2026-12-10T00:27:55Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:28:55Z",
+   "readings": 1,
+   "from": "2026-12-10T00:28:55Z",
+   "to": "2026-12-10T00:28:55Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:29:55Z",
+   "readings": 1,
+   "from": "2026-12-10T00:29:55Z",
+   "to": "2026-12-10T00:29:55Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:30:55Z",
+   "readings": 1,
+   "from": "2026-12-10T00:30:55Z",
+   "to": "2026-12-10T00:30:55Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:31:55Z",
+   "readings": 1,
+   "from": "2026-12-10T00:31:55Z",
+   "to": "2026-12-10T00:31:55Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:32:55Z",
+   "readings": 1,
+   "from": "2026-12-10T00:32:55Z",
+   "to": "2026-12-10T00:32:55Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:33:55Z",
+   "readings": 1,
+   "from": "2026-12-10T00:33:55Z",
+   "to": "2026-12-10T00:33:55Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:34:56Z",
+   "readings": 1,
+   "from": "2026-12-10T00:34:55Z",
+   "to": "2026-12-10T00:34:55Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:35:56Z",
+   "readings": 1,
+   "from": "2026-12-10T00:35:55Z",
+   "to": "2026-12-10T00:35:55Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:36:56Z",
+   "readings": 1,
+   "from": "2026-12-10T00:36:56Z",
+   "to": "2026-12-10T00:36:56Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:37:56Z",
+   "readings": 1,
+   "from": "2026-12-10T00:37:56Z",
+   "to": "2026-12-10T00:37:56Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:38:56Z",
+   "readings": 1,
+   "from": "2026-12-10T00:38:56Z",
+   "to": "2026-12-10T00:38:56Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:39:56Z",
+   "readings": 1,
+   "from": "2026-12-10T00:39:56Z",
+   "to": "2026-12-10T00:39:56Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:40:56Z",
+   "readings": 1,
+   "from": "2026-12-10T00:40:56Z",
+   "to": "2026-12-10T00:40:56Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:41:56Z",
+   "readings": 1,
+   "from": "2026-12-10T00:41:56Z",
+   "to": "2026-12-10T00:41:56Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:42:56Z",
+   "readings": 1,
+   "from": "2026-12-10T00:42:56Z",
+   "to": "2026-12-10T00:42:56Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:43:57Z",
+   "readings": 1,
+   "from": "2026-12-10T00:43:56Z",
+   "to": "2026-12-10T00:43:56Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  },
+  {
+   "reset_at": "01:44:57Z",
+   "readings": 1,
+   "from": "2026-12-10T00:44:56Z",
+   "to": "2026-12-10T00:44:56Z",
+   "used_first": 0,
+   "used_last": 0,
+   "ran_dry_at": null,
+   "minutes_with_spend": 0,
+   "minutes_zero": 0,
+   "mean_per_min": null,
+   "max_in_a_minute": null,
+   "deltas": []
+  }
+ ]
+}

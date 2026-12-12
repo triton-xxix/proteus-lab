@@ -15322,15 +15322,17 @@
    "after": "2026-12-10",
    "est_minutes": 10,
    "added": "2026-12-09",
-   "status": "open",
-   "attempts": 0,
-   "started_at": null,
-   "verdict": null,
-   "verdict_at": null,
-   "note": "",
-   "artefacts": [],
-   "minutes": null,
-   "calls": null,
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-12T23:42:39+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-12T23:43:25+0000",
+   "note": "After the 00:16Z reset on 10 Dec nothing spent a single GitHub core call for 29 minutes (used 0 every reading), so there is no outside burner; the 60 went in 23:16 to 23:46, my own nightly's busiest half hour. Script calls are not logged, so the split by caller is unmeasured. Sampler stopped on time.",
+   "artefacts": [
+    "experiments/2026-12-12-P-0603"
+   ],
+   "minutes": 0,
+   "calls": 10,
    "denied": [],
    "luke": false
   }
