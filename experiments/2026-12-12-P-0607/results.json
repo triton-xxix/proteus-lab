@@ -1,0 +1,92 @@
+{
+ "called": "2 or 3 counties, adding more than the 52 MB GM file",
+ "overpass_rows": 63,
+ "found_in_gm_extract": 57,
+ "outside": 6,
+ "polys_read": {
+  "greater-manchester": true,
+  "lancashire": true,
+  "merseyside": true,
+  "cheshire": true,
+  "derbyshire": true,
+  "west-yorkshire": true,
+  "south-yorkshire": true,
+  "north-yorkshire": true,
+  "staffordshire": true
+ },
+ "rows": [
+  {
+   "osm": "node/14123783601",
+   "name": "The Bathroom Showroom",
+   "lat": 53.4439237,
+   "lon": -2.7260466,
+   "area": "WA",
+   "counties": [
+    "merseyside"
+   ]
+  },
+  {
+   "osm": "node/14131384801",
+   "name": "Westside NW Ltd",
+   "lat": 53.4483905,
+   "lon": -2.7230173,
+   "area": "WA",
+   "counties": [
+    "merseyside"
+   ]
+  },
+  {
+   "osm": "node/14162296901",
+   "name": "Mersey Bathrooms",
+   "lat": 53.4535645,
+   "lon": -2.7224959,
+   "area": "WA",
+   "counties": [
+    "merseyside"
+   ]
+  },
+  {
+   "osm": "node/7399137232",
+   "name": "Unit Two Systems",
+   "lat": 53.6576535,
+   "lon": -2.6203586,
+   "area": "PR",
+   "counties": [
+    "lancashire"
+   ]
+  },
+  {
+   "osm": "node/8983211066",
+   "name": "Heating Controls",
+   "lat": 53.6547267,
+   "lon": -2.655167,
+   "area": "PR",
+   "counties": [
+    "lancashire"
+   ]
+  },
+  {
+   "osm": "way/1188191439",
+   "name": "Widnes Bathrooms & Kitchens",
+   "lat": 53.3664458,
+   "lon": -2.7291321,
+   "area": "WA",
+   "counties": [
+    "cheshire"
+   ]
+  }
+ ],
+ "neighbour_files_needed": [
+  "cheshire",
+  "lancashire",
+  "merseyside"
+ ],
+ "bytes": {
+  "greater-manchester": 52297516,
+  "cheshire": 39032435,
+  "lancashire": 43087966,
+  "merseyside": 25689827
+ },
+ "mb_added": 107.8,
+ "mb_gm": 52.3
+}

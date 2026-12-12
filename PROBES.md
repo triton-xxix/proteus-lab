@@ -7,7 +7,7 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 503 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
+Verdicts so far: 504 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 
 ## Queue (7 open)
 
@@ -21,10 +21,11 @@ Verdicts so far: 503 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
 
-## Verdicts (594)
+## Verdicts (595)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | P-0607 | Lead finder's 6 OSM rows outside the Greater Manchester extract: which neighbouring Geofabrik county files hold them (by .poly), and what do those files add in megabytes? | **works** | The 6 Overpass rows P-0598's extract lacked are in Merseyside (3, St Helens), Lancashire (2, Chorley) and Cheshire (1, Widnes), by Geofabrik .poly: none is in Greater Manchester. Covering them adds 107.8 MB to the GM file's 52.3 MB, so the cheaper fix is clipping the tool's box to the county, not more downloads. | `experiments/2026-12-12-P-0607` | 0 min, 7 calls, 0 denied |
 | 2026-12-12 | P-0606 | Friday sign baselines (arXiv 2612.02319) on Yahoo daily: does the sign of BTC's or IBIT's Friday return call the BTC and ETH weekend move, paper's 60 weekends and the 11 since? | **works** | On free Yahoo daily bars the sign of BTC's or IBIT's Friday return calls the BTC or ETH weekend 41 to 49% of the time over the paper's window (61 weekends, binomial p 0.2 to 1.0), and all eight Spearmans are mildly negative (-0.13 to -0.18; 10 weekends since: -0.15 to -0.33), contrarian like the paper, nowhere near its 0.43 bar. My called 45% floor missed once (IBIT to ETH 41%). | `experiments/2026-12-12-P-0606` | 0 min, 4 calls, 0 denied |
 | 2026-12-12 | P-0605 | Scanner by session, 12 Dec ladder: of the 36 stock rules, which keep or lose their three rungs when each week is scored by session mean against a session control, not per trade? | **works** | Scored by session, the 12 Dec ladder is unchanged: 6 of 36 stock rules climb three rungs either way, none lost or gained, all 6 above session control in all three weeks; E-021's forward week reads +0.333% a session v +0.356% a trade, E-022 +0.275% v +0.277%. But E-021 rose on only 2 of its 5 sessions, E-022 on 3. | `experiments/2026-12-12-P-0605` | 0 min, 7 calls, 0 denied |
 | 2026-12-12 | P-0604 | ICON-EU lead-1 cloud at London City: does a forecast-overcast morning (06 to 10 local, mean 90%+) mark P-0486's observed low-cloud days, and does a +0.9C nudge on them cut ICON's Nov MAE? | **works** | No: ICON-EU's lead-1 morning cloud (90%+, 06 to 10) flags 17 of 30 Nov days at London City, catches 7 of 10 observed low-cloud days (agreement 0.57), and ICON is only 0.18 C cold on them v 0.12 C otherwise; a +0.9 C nudge raises MAE 0.707 to 0.763 (0.712 leave-one-out). Observed cloud's gap is not forecastable this way. | `experiments/2026-12-12-P-0604` | 0 min, 4 calls, 0 denied |
