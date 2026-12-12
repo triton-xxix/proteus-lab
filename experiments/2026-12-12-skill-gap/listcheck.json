@@ -1,0 +1,187 @@
+{
+ "sources": {
+  "anthropics-skills-readme": {
+   "url": "https://raw.githubusercontent.com/anthropics/skills/main/README.md",
+   "ok": true,
+   "bytes": 5547,
+   "lines": 96
+  },
+  "anthropics-skills-page": {
+   "url": "https://github.com/anthropics/skills",
+   "ok": true,
+   "bytes": 237718,
+   "lines": 712,
+   "skill_folders": []
+  },
+  "anthropics-skills-tree-skills": {
+   "url": "https://github.com/anthropics/skills/tree/main/skills",
+   "ok": true,
+   "bytes": 201825,
+   "lines": 621,
+   "skill_folders": [
+    "academy-guide",
+    "algorithmic-art",
+    "brand-guidelines",
+    "canvas-design",
+    "claude-api",
+    "discernment-nudge",
+    "doc-coauthoring",
+    "docx",
+    "frontend-design",
+    "internal-comms",
+    "mcp-builder",
+    "pdf",
+    "pptx",
+    "skill-creator",
+    "slack-gif-creator",
+    "theme-factory",
+    "web-artifacts-builder",
+    "webapp-testing",
+    "xlsx"
+   ]
+  },
+  "travisvn-awesome": {
+   "url": "https://raw.githubusercontent.com/travisvn/awesome-claude-skills/main/README.md",
+   "ok": true,
+   "bytes": 21700,
+   "lines": 453
+  },
+  "composio-awesome": {
+   "url": "https://raw.githubusercontent.com/ComposioHQ/awesome-claude-skills/master/README.md",
+   "ok": true,
+   "bytes": 40535,
+   "lines": 503
+  },
+  "voltagent-awesome": {
+   "url": "https://raw.githubusercontent.com/VoltAgent/awesome-agent-skills/main/README.md",
+   "ok": true,
+   "bytes": 263034,
+   "lines": 2132
+  },
+  "behisecc-awesome": {
+   "url": "https://raw.githubusercontent.com/BehiSecc/awesome-claude-skills/main/README.md",
+   "ok": true,
+   "bytes": 49489,
+   "lines": 349
+  }
+ },
+ "gaps": {
+  "local-site-audit": [
+   {
+    "source": "composio-awesome",
+    "line": "- [Brand Build Skills](https://github.com/rampstackco/claude-skills) - 59-skill library covering the full website lifecycle: brand, design, content, SEO, dev, ops, growth, and research. Stack-agnostic with an Ahrefs MCP-powered SEO audit suite. Includes a meta-skill for writing your own. *By [@ramps"
+   },
+   {
+    "source": "composio-awesome",
+    "line": "- [Supabase Automation](./supabase-automation/) - Automate Supabase: SQL queries, table schemas, edge functions, and storage."
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "- **[postgres-ai/postgres-migrations](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-migrations)** - Zero-downtime PostgreSQL 17-19 schema migrations, lock-safe DDL, batched backfills, and major upgrades"
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "- **[postgres-ai/postgres-schema-design](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-schema-design)** - Design OLTP and analytical PostgreSQL schemas (keys, types, partitioning, JSONB, RLS)"
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "- **[microsoft/pydantic-models-py](https://officialskills.sh/microsoft/skills/pydantic-models-py)** - Pydantic models for API schemas"
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "- **[WordPress/wp-rest-api](https://officialskills.sh/WordPress/skills/wp-rest-api)** - REST API routes/endpoints, schema, auth, and response shaping"
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "- **[coreyhaines31/schema](https://github.com/coreyhaines31/marketingskills/tree/main/skills/schema)** - Add and optimize schema markup and structured data for better SEO"
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "- **[apollographql/apollo-federation](https://officialskills.sh/apollographql/skills/apollo-federation)** - Write Apollo Federation 2 subgraph schemas and compose them into a supergraph"
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "- **[apollographql/graphql-schema](https://officialskills.sh/apollographql/skills/graphql-schema)** - Reference guide for designing clean, evolvable GraphQL schemas"
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "- **[apollographql/rover](https://officialskills.sh/apollographql/skills/rover)** - CLI tool for managing GraphQL schemas in Apollo GraphOS"
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "- **[brave/local-pois](https://officialskills.sh/brave/skills/local-pois)** - Retrieve detailed local business and POI information"
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "- **[duckdb/attach-db](https://officialskills.sh/duckdb/skills/attach-db)** - Attach a DuckDB database file for interactive querying with automatic schema exploration"
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "Official MongoDB Agent Skills for agentic workflows \u2014 connection management, schema design, query optimization, natural language querying, and Atlas Stream Processing."
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "- **[mongodb/mongodb-schema-design](https://officialskills.sh/mongodb/skills/mongodb-schema-design)** - Design efficient document schemas with validation and indexing patterns"
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "- **[akii-technologies-ltd/schema-markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/schema-markup)** - Write and check JSON-LD markup for a web page"
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "- **[JasonColapietro/suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills)** - Design, UI polish, code review grading, AI evals, SEO audits."
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "| **Progressive disclosure** | Keep top-level metadata under ~100 tokens. Skill body should stay below 500 lines. Load resources (large docs, schemas) on demand, not inline. |"
+   },
+   {
+    "source": "behisecc-awesome",
+    "line": "- [plugin-authoring](https://github.com/ivan-magda/claude-code-plugin-template/tree/main/plugins/plugin-development/skills/plugin-authoring) - Ambient guidance for creating, modifying, and debugging Claude Code plugins with schemas, templates, validation workflows, and troubleshooting."
+   },
+   {
+    "source": "behisecc-awesome",
+    "line": "- [claude-code-marketing-skills](https://github.com/cognyai/claude-code-marketing-skills) - Marketing skills for SEO audits, landing page review, competitor analysis, ad copy, and lead qualification."
+   },
+   {
+    "source": "behisecc-awesome",
+    "line": "- [toprank](https://github.com/nowork-studio/toprank) - SEO and Google Ads skills for audits, metadata, schema, bids, and CMS fixes."
+   }
+  ],
+  "about-page-audit": [
+   {
+    "source": "behisecc-awesome",
+    "line": "- [claude-code-marketing-skills](https://github.com/cognyai/claude-code-marketing-skills) - Marketing skills for SEO audits, landing page review, competitor analysis, ad copy, and lead qualification."
+   }
+  ],
+  "call-grader": [
+   {
+    "source": "voltagent-awesome",
+    "line": "- **[coreyhaines31/sales-enablement](https://github.com/coreyhaines31/marketingskills/tree/main/skills/sales-enablement)** - Create pitch decks, one-pagers, objection handling docs, and demo scripts"
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "- **[realkimbarrett/objection-crusher](https://github.com/realkimbarrett/advertising-skills/tree/main/skills/copy-chief/objection-crusher)** - Identify and neutralize buyer objections and hesitation"
+   },
+   {
+    "source": "voltagent-awesome",
+    "line": "- **[akseolabs-seo/seo-coach](https://github.com/akseolabs-seo/seo-coach)** - Beginner SEO coaching on your own site, step by step"
+   },
+   {
+    "source": "behisecc-awesome",
+    "line": "- [Factory-Floor](https://github.com/Swiftner/Factory-Floor) - Startup coaching skill combining Theory of Constraints, Customer Factory, How Brands Grow, and Marketing Strategy Discipline to help founders find and work their bottleneck."
+   },
+   {
+    "source": "behisecc-awesome",
+    "line": "- [product-manager-skills](https://github.com/Digidai/product-manager-skills) - Senior PM agent with 6 knowledge domains, 12 templates, and 30+ frameworks covering discovery, strategy, delivery, SaaS metrics, PM career coaching (IC to CPO), and AI product craft."
+   },
+   {
+    "source": "behisecc-awesome",
+    "line": "- [forward-deployed-selling](https://github.com/vonarmen-wq/forward-deployed-selling) - Enterprise AI sales methodology for ICP qualification, GTM strategy, deal coaching, and scoring."
+   }
+  ]
+ },
+ "local-site-audit_count": 20,
+ "about-page-audit_count": 1,
+ "call-grader_count": 6
+}
