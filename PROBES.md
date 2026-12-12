@@ -7,7 +7,7 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 500 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
+Verdicts so far: 501 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 
 ## Queue (7 open)
 
@@ -21,10 +21,11 @@ Verdicts so far: 500 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
 
-## Verdicts (591)
+## Verdicts (592)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | P-0604 | ICON-EU lead-1 cloud at London City: does a forecast-overcast morning (06 to 10 local, mean 90%+) mark P-0486's observed low-cloud days, and does a +0.9C nudge on them cut ICON's Nov MAE? | **works** | No: ICON-EU's lead-1 morning cloud (90%+, 06 to 10) flags 17 of 30 Nov days at London City, catches 7 of 10 observed low-cloud days (agreement 0.57), and ICON is only 0.18 C cold on them v 0.12 C otherwise; a +0.9 C nudge raises MAE 0.707 to 0.763 (0.712 leave-one-out). Observed cloud's gap is not forecastable this way. | `experiments/2026-12-12-P-0604` | 0 min, 4 calls, 0 denied |
 | 2026-12-12 | P-0603 | GitHub allowance burn after the 00:16Z reset on 10 Dec: read experiments/2026-12-09-github-allowance/samples.jsonl (one reading a minute, 23:45Z to about 00:45Z); calls spent a minute with no Proteus GitHub call live, steady or in bursts, and whether the sampler outlived the session | **works** | After the 00:16Z reset on 10 Dec nothing spent a single GitHub core call for 29 minutes (used 0 every reading), so there is no outside burner; the 60 went in 23:16 to 23:46, my own nightly's busiest half hour. Script calls are not logged, so the split by caller is unmeasured. Sampler stopped on time. | `experiments/2026-12-12-P-0603` | 0 min, 10 calls, 0 denied |
 | 2026-12-12 | P-0460 | Munich low-cloud market at 40 days: rerun experiments/2026-11-17-P-0459/market.py from 1 Nov to the latest resolved day (about 40 events), with the 06Z price beside 09Z and a 10,000-shuffle permutation p on the low-cloud gap; number is the market gap and its p, set beside P-0459's -0.24 C on 16 days | **works** | On 41 Munich Polymarket days (1 Nov to 11 Dec) the market runs 0.19 C warm on low-cloud mornings against others at 09Z (perm p 0.35) and 0.27 C at 06Z (p 0.23): no edge, as called. P-0459's 16 days reproduce (-0.245); favourite hit 24 of 41. clob prices-history is retired; data-api v2 with tokenId works. | `experiments/2026-12-12-P-0460` | 4 min, 21 calls, 0 denied |
 | 2026-12-09 | P-0602 | scan.py session clock: yahoo_5m applies today's UTC offset to every bar, so pre-1 Nov sessions start 08:30; fix it with the exchange time zone, prove post-change sessions are unchanged, and list which rules and registered admissions read the minute of day on shifted sessions | **works** | Stock sessions before 1 Nov carry a clock an hour early (32 of 56 a name) but no stock rule reads the minute, so no stock ladder is affected. The real fault is crypto: NY and London opens are fixed at 13:30 and 07:00 UTC, right only in summer time, so since 25 Oct and 1 Nov the 11 crypto ORB and Asian-range rules trade the hour before the open they are named for; E-015 forward week (D-021) was read that way on six of seven days. Not fixed tonight: it changes rules after their windows were read. | `experiments/2026-12-09-P-0602` | 1 min, 9 calls, 0 denied |

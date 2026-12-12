@@ -1,5 +1,5 @@
 {
- "next_id": 604,
+ "next_id": 605,
  "items": [
   {
    "id": "P-0001",
@@ -15333,6 +15333,28 @@
    ],
    "minutes": 0,
    "calls": 10,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0604",
+   "title": "ICON-EU lead-1 cloud at London City: does a forecast-overcast morning (06 to 10 local, mean 90%+) mark P-0486's observed low-cloud days, and does a +0.9C nudge on them cut ICON's Nov MAE?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 25,
+   "added": "2026-12-12",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-12T23:44:31+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-12T23:44:58+0000",
+   "note": "No: ICON-EU's lead-1 morning cloud (90%+, 06 to 10) flags 17 of 30 Nov days at London City, catches 7 of 10 observed low-cloud days (agreement 0.57), and ICON is only 0.18 C cold on them v 0.12 C otherwise; a +0.9 C nudge raises MAE 0.707 to 0.763 (0.712 leave-one-out). Observed cloud's gap is not forecastable this way.",
+   "artefacts": [
+    "experiments/2026-12-12-P-0604"
+   ],
+   "minutes": 0,
+   "calls": 4,
    "denied": [],
    "luke": false
   }
