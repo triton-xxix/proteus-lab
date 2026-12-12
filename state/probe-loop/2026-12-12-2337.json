@@ -16,7 +16,7 @@
   "P-0606",
   "P-0607"
  ],
- "stopped_at": null,
- "stop_reason": null,
+ "stopped_at": "2026-12-12T23:48:38+0000",
+ "stop_reason": "call budget: 104 of 150 used, the rest kept for step 7 (board rows, owed rows, close)",
  "refills": 8
 }
