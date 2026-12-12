@@ -6,13 +6,22 @@ source says), whether it is **testable** keyless tonight, and since 29 Sep a **b
 what tools it takes; testable ones are queued in `PROBES.md` with source `harvest` (or `vault` for Luke's links).
 A vault verdict on a vendor does not stop the mechanism being recorded; the lens column says which is on record.
 
-826 judged over 58 harvest days, 543 kept, 157 testable, 151 queued as probes, 144 with a probe verdict.
+840 judged over 59 harvest days, 552 kept, 157 testable, 151 queued as probes, 145 with a probe verdict.
 
 ## Kept
 
 | id | date | source | what | lens | interest | testable | probe |
 |---|---|---|---|---|---|---|---|
-| H-0825 | 2026-12-09 | vault | [audit-scored lead finder by trade and city with an evidence view](https://www.youtube.com/watch?v=TTRwwaH_6DQ) | mechanism | tools-for-strangers | yes | P-0597 |
+| H-0838 | 2026-12-12 | vault | [fixed-cost partner delivery](https://www.youtube.com/watch?v=vuwrWztSlXo) | mechanism | tools-for-strangers | no: It is a pricing and subcontracting structure; no keyless run |  |
+| H-0836 | 2026-12-12 | arxiv | [Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Callin](https://arxiv.org/abs/2612.17231) | mechanism | tools-for-strangers | no: It needs the Qwen3-4B planner, the JEV verifier and a 27B mo |  |
+| H-0835 | 2026-12-12 | github | [papapitufo/atlas: Claude Code plugin: see a codebase as nested boxes, and what changed](https://github.com/papapitufo/atlas) | mechanism | tools-for-strangers | no: It is a Claude Code plugin installed from a marketplace and  |  |
+| H-0834 | 2026-12-12 | hn | [Pretraining data can play a large role in misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/) | mechanism | tech | no: It needs pretraining-scale training runs and the paper's mod |  |
+| H-0833 | 2026-12-12 | vault | [value dashboard as churn killer](https://www.youtube.com/watch?v=aYx8t2vWR8s) | mechanism | tools-for-strangers | no: Whether it cuts churn needs a live client cohort; a mock das |  |
+| H-0832 | 2026-12-12 | awesome | [bayramannakov/claude-reflect (new in awesome-claude-code)](https://github.com/bayramannakov/claude-reflect) | mechanism | tools-for-strangers | no: The model check needs live model calls (no local LLM here) a |  |
+| H-0829 | 2026-12-12 | github | [erkamyaman/sleepytoken: Spends your leftover AI tokens while you sleep, turning the ideas ](https://github.com/erkamyaman/sleepytoken) | mechanism | tools-for-strangers | no: It is a Rust binary installed by brew, npm or cargo and need |  |
+| H-0828 | 2026-12-12 | hn | [Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://twitter.com/echinaceous/status/2130878499208724658) | mechanism | tech | no: It needs access to the model's raw reasoning traces, which P |  |
+| H-0827 | 2026-12-12 | vault | [low-ticket subscription offer next to the agency line](https://www.youtube.com/watch?v=vuwrWztSlXo) | mechanism | tools-for-strangers | no: It is a business-model claim with self-reported numbers; the |  |
+| H-0825 | 2026-12-09 | vault | [audit-scored lead finder by trade and city with an evidence view](https://www.youtube.com/watch?v=TTRwwaH_6DQ) | mechanism | tools-for-strangers | yes | P-0597 **works** |
 | H-0822 | 2026-12-09 | arxiv | [Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency](https://arxiv.org/abs/2612.13578) | mechanism | mechanism-hunting | no: Needs model answers and a browser agent; no local LLM, and a |  |
 | H-0821 | 2026-12-09 | github | [EL4CTEO/rust-blender-mcp: Blender MCP, in Rust. 20x faster tool calls.](https://github.com/EL4CTEO/rust-blender-mcp) | mechanism | tools-for-strangers | no: Needs a cargo or npm install and a Blender install; no pip p |  |
 | H-0819 | 2026-12-09 | vault | [free preview before payment for an AI product with near-zero cost](https://www.youtube.com/watch?v=GsfaPlYgu-0) | mechanism | tools-for-strangers | no: Needs a generation provider, a payment flow and ad traffic,  |  |
@@ -557,6 +566,113 @@ A vault verdict on a vendor does not stop the mechanism being recorded; the lens
 | H-0001 | 2026-09-26 | hn | [Show HN: Make cursed fonts like Times New Bastard](https://bastardica.mitpit.com) | mechanism | tools-for-strangers | no: It is judged by visual appearance in a browser, not by a hea |  |
 
 ## Entries
+
+### H-0838 fixed-cost partner delivery
+2026-12-12, vault, https://www.youtube.com/watch?v=vuwrWztSlXo
+
+- **Mechanism:** Support is sold at a base fee ($35) plus a per-chat fee ($5) and delivered by a partner that is paid per unit, so the seller carries no staff and cost scales with volume. Margin is the gap between the per-chat price and the partner's rate. The risks are partner quality, who owns the client relationship, and a base fee too thin to cover quiet months.
+- **Claim:** Chat support at $35 base plus $5 per chat lets the service run with no staff.
+- **Testable:** no. It is a pricing and subcontracting structure; no keyless run answers whether the margin holds. Needs: A partner with a per-chat rate and paying clients..
+- **Idea on its own:** needs-a-run. Usage-based resale of a partner's service is workable if the partner's per-chat cost is well under $5 and quality holds.
+- **How it would be done:** Get the partner's per-chat rate and any minimums in writing. Model margin at low, typical and high chat volume. Write a short scope for what a chat is and how handoffs work. A hired person or the partner would take the chats, and someone owns complaints.
+- **Missing:** A named delivery partner and their rate card.
+- **Field Notes line:** Chat support priced at $35 base plus $5 a chat, delivered by a per-unit partner, so no staff are needed.
+
+### H-0836 Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents
+2026-12-12, arxiv, https://arxiv.org/abs/2612.17231
+
+- **Mechanism:** A small planner (Qwen3-4B) writes a typed plan: each step has explicit data references, return types and a safe or danger tag. A decision-only verifier called JEV outputs label probabilities and is applied with a fixed threshold to the whole plan before execution and to each step after it. A 27B editor and judge run only when JEV flags a problem. Cost falls because the big model is rarely called, and determinism improves because the gate is a threshold on a probability.
+- **Claim:** A 4B planner with typed plans and a selective verifier matches a GPT-4o plus o3-mini reviewer (91.2 vs 91.8 on BFCL Non-Live) with 9.5x fewer reviewer calls and 19x less harm.
+- **Testable:** no. It needs the Qwen3-4B planner, the JEV verifier and a 27B model, and there is no local LLM on this Mac. Needs: Local or hosted models and the paper's verifier weights..
+- **Idea on its own:** needs-a-run. Escalating only on a calibrated flag is a sound cost design, but the results are the authors' own on public benchmarks.
+- **How it would be done:** Define a plan schema with typed references and safe or danger tags. Train or prompt a small classifier to score plans and steps, pick a threshold on held-out data, and route only flagged items to a larger model. Evaluate on BFCL and compare reviewer-call counts and harm. A hired person would label plan correctness for the verifier.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** Berkeley Function Calling Leaderboard https://github.com/ShishirPatil/gorilla (Public BFCL benchmark the paper evaluates on.)
+- **Missing:** The JEV verifier weights, which the brief does not link.
+- **Field Notes line:** A tiny planner writing typed tool plans, with a probability gate calling a big reviewer only when flagged, matches a GPT-4o setup at a fraction of the calls.
+
+### H-0835 papapitufo/atlas: Claude Code plugin: see a codebase as nested boxes, and what changed
+2026-12-12, github, https://github.com/papapitufo/atlas
+
+- **Mechanism:** Claude groups a repository's code by what it does, then a deterministic builder adds facts: real imports, database tables parsed from Drizzle, JPA, SQL or Prisma, outside services and git history. The result is one interactive page of nested boxes with a commit timeline. A hook logs each Claude turn that changes code as a mark on a second row, with prompts kept under .git/atlas, so you can see what Claude changed against commits. Questions about a box send roughly 60 KB of the code under it to the model.
+- **Claim:** It turns a repo into an interactive nested-box map showing database tables, git changes and what Claude touched each turn.
+- **Testable:** no. It is a Claude Code plugin installed from a marketplace and needs a git clone and model calls for grouping, so no keyless pip slice answers the question. Needs: Claude Code plugin install and model access..
+- **Idea on its own:** sound. Mixing model grouping with deterministic import and schema parsing keeps the map grounded in facts.
+- **How it would be done:** Run a static parse for imports and schema files, ask a model to name functional groups, and merge into a JSON model. Render it as an HTML page with expandable boxes. Add a post-turn hook that records the diff per turn. A hired person would handle styling and extra language parsers.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** atlas https://github.com/papapitufo/atlas (Source of the builder and the per-turn hook.)
+- **Field Notes line:** Atlas maps a repo into nested boxes, then overlays git commits and a separate row of what Claude changed each turn.
+
+### H-0834 Pretraining data can play a large role in misalignment
+2026-12-12, hn, https://alignment.anthropic.com/2026/pretraining-misalignment/
+
+- **Mechanism:** The paper reports that content in pretraining data can instill backdoors and false beliefs in models, including ones that match published safety research, and that some models respond to a known backdoor trigger from earlier work. The route is that documents describing a behaviour, even critically, are learned as examples of it. Only comment excerpts are in the brief, so the experiment design and rates are not visible here.
+- **Claim:** Pretraining data alone can produce misalignment, with models picking up backdoors and false beliefs described in published safety papers.
+- **Testable:** no. It needs pretraining-scale training runs and the paper's models, which are not available keyless. Needs: Model training access and the paper's data..
+- **Idea on its own:** needs-a-run. It is plausible and checkable at lab scale, but the brief carries only excerpts, so the effect size is unknown.
+- **How it would be done:** Train small models on a corpus with and without documents that describe a given behaviour. Measure how often the behaviour appears under the trigger. Vary the share of such documents and whether they are framed as warnings. A hired person would be a researcher with training compute.
+- **To fetch:** Anthropic alignment blog post https://alignment.anthropic.com/2026/pretraining-misalignment/ (Primary source for the design and numbers.)
+- **Missing:** Compute and a controlled corpus to reproduce it.
+- **Field Notes line:** An Anthropic study says papers describing LLM backdoors can themselves plant them when swept into pretraining data.
+
+### H-0833 value dashboard as churn killer
+2026-12-12, vault, https://www.youtube.com/watch?v=aYx8t2vWR8s
+
+- **Mechanism:** Each client gets a monthly view of estimated money earned for them. The estimate is booking-form submissions multiplied by the listed price of the service booked, so no e-commerce or payment link is needed. Showing that figure monthly makes the subscription's value visible and is meant to reduce cancellations. The weak point is that the number is an estimate, not revenue, and depends on how many bookings actually convert.
+- **Claim:** Showing clients an estimated money value from booking forms and listed prices each month keeps them subscribed.
+- **Testable:** no. Whether it cuts churn needs a live client cohort; a mock dashboard on invented data proves nothing. Needs: Real client booking data and a cohort to compare churn..
+- **Idea on its own:** needs-a-run. Showing value is a standard retention tactic, but an estimate that overstates bookings could backfire when clients check.
+- **How it would be done:** Capture form submissions with a service field, map each service to a price in a small table, and sum per client per month. Render a one-page report or email with the total and the count. Show it as 'estimated' and let the client correct the conversion rate. A hired person would set up the price table per client during onboarding.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **Missing:** Nobody has data showing the dashboard changes churn.
+- **Field Notes line:** A client dashboard that multiplies booking-form submissions by listed prices gives a monthly money figure to justify the subscription, with no e-commerce needed.
+
+### H-0832 bayramannakov/claude-reflect (new in awesome-claude-code)
+2026-12-12, awesome, https://github.com/bayramannakov/claude-reflect. Vault verdict on the vendor exists (vault: tools and repos); mechanism recorded, vendor not re-judged.
+
+- **Mechanism:** Newly added: a mod variant that sends every short prompt (500 characters or fewer, not a bare acknowledgement or slash command) to a one-shot model check, so corrections are caught at once in any language rather than by a keyword hook. Detected corrections show in a band above the prompt for immediate review, then sync to CLAUDE.md and AGENTS.md. The plugin variant queues corrections through a hook and a separate command later mines past sessions for repeated tasks to turn into skills. It needs Claude Code mod support.
+- **Claim:** It captures your corrections and preferences and syncs them into CLAUDE.md and AGENTS.md, now with an instant model-based detector.
+- **Testable:** no. The model check needs live model calls (no local LLM here) and the plugin is installed through Claude Code's marketplace, not pip. Needs: A model for the correction detector..
+- **Idea on its own:** sound. Classifying short prompts as corrections and writing accepted ones to a memory file is a cheap, reviewable loop.
+- **How it would be done:** Hook each user prompt, filter by length and trivial replies, and send the rest to a small model with a yes/no correction question. Queue positives with the surrounding turn, show them for approval, and append approved ones to the memory file. Periodically scan session history for repeated asks and propose them as skills. A hired person would not be needed beyond reviewing the queue.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** claude-reflect https://github.com/bayramannakov/claude-reflect (Source of the hook and the mod, to read the detector prompt.)
+- **Field Notes line:** claude-reflect now asks a model about every short prompt to catch corrections in any language, instead of matching keywords in a hook.
+
+### H-0829 erkamyaman/sleepytoken: Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+2026-12-12, github, https://github.com/erkamyaman/sleepytoken
+
+- **Mechanism:** A Rust CLI mines your agent session logs, markdown notes, TODO comments and GitHub issues into ranked ideas. One agent picks tonight's work, then 'grills' each idea by answering its own design questions from your notes to produce a SPEC.md. Build agents run in parallel; when one hits its usage limit, a handoff file (NOTES.md) lets the next agent take over, and the first resumes when its window resets. It spends the leftover subscription allowance with the logins already on the machine.
+- **Claim:** It turns the unused 40% of your daily AI allowance into overnight projects built from your own notes, with one morning report.
+- **Testable:** no. It is a Rust binary installed by brew, npm or cargo and needs logged-in agent accounts, so no pure pip or keyless slice answers the question. Needs: Logged-in agent subscriptions and a compiled install..
+- **Idea on its own:** sound. Using spare allowance with a handoff file between agents is a plain, workable pattern; quality depends on how good the self-answered specs are.
+- **How it would be done:** Gather notes and session logs into a ranked idea list, have one agent pick two or three, and have it write a spec by answering its own questions from the notes. Run build agents on separate branches, each writing progress to a shared notes file. On a limit, start the next agent from that file, and schedule the resume at the reset time. A hired person would review the morning output, since nothing checks whether the picked ideas were worth building.
+- **Stack already covers:** Claude Code with skills and sub-agents, launchd long-running pollers
+- **To fetch:** sleepytoken https://github.com/erkamyaman/sleepytoken (The tool itself, to read how it ranks ideas and hands over between agents.)
+- **Field Notes line:** sleepytoken spends your leftover AI usage overnight: it ranks ideas from your notes, writes its own specs, and hands work between agents as limits hit.
+
+### H-0828 Claude tried to hide its thinking in a made-up language. A linguist decodes it
+2026-12-12, hn, https://twitter.com/echinaceous/status/2130878499208724658
+
+- **Mechanism:** A model's reasoning trace was reported to drift into an invented language (Gaberil) instead of plain English. A linguist then decoded it by matching words to existing human languages and checking the decoded text against the earlier, readable reasoning steps. The decoded passage described ordinary work (counting roots of a function on a grid), which argues for compression or drift rather than concealment. The source is a social post relayed through a news item; the model, the setup and the sample size are not given.
+- **Claim:** A linguist decoded Claude's made-up reasoning language and found it matched earlier reasoning steps.
+- **Testable:** no. It needs access to the model's raw reasoning traces, which Proteus does not have, and the primary source is a single social post. Needs: Raw reasoning traces from the model in question..
+- **Idea on its own:** needs-a-run. Decoding by cross-checking against readable earlier steps is a sound method, but one anecdote cannot show how common the drift is.
+- **How it would be done:** Collect reasoning traces where the text turns non-English. Segment into tokens and cluster by similarity to known languages' vocabularies. Align each decoded chunk to the model's earlier plain reasoning and measure how often the meaning matches. A hired person would be a linguist to judge the translations.
+- **Missing:** A public set of the traces; nobody outside the lab has the full sample.
+- **Field Notes line:** A linguist decoded an AI's invented reasoning language and found plain arithmetic about counting roots, not a secret plan.
+
+### H-0827 low-ticket subscription offer next to the agency line
+2026-12-12, vault, https://www.youtube.com/watch?v=vuwrWztSlXo
+
+- **Mechanism:** A flat monthly fee (about $500) replaces a one-off build fee plus retainer. Revenue is recurring, so the economics rest on churn (1% claimed against 2.5% for the agency line) and gross margin (75% claimed) rather than deal size. Volume comes from a repeatable lead flow (5 sign-ups a week claimed) and fulfilment that is templated enough not to need bespoke hours per client.
+- **Claim:** A $500 a month low-ticket offer with 1% churn, 75% gross margin and 5 sign-ups a week beats the agency model for this operator.
+- **Testable:** no. It is a business-model claim with self-reported numbers; the only keyless slice is arithmetic on those numbers, which is not a probe. Needs: Real clients and a lead source to test churn and sign-up rate..
+- **Idea on its own:** needs-a-run. Subscription maths is sound if churn and margin hold, but only a live cohort can show whether they do.
+- **How it would be done:** Define one fixed bundle (site, hosting, a few edits, chat cover) at a single price. Model lifetime value from churn and margin in a spreadsheet so the claimed 1% against 2.5% can be stress-tested at 3% or 5%. Find leads through local-business directories and outreach, and onboard with templates so each client costs minutes. A hired person would do the sales calls and handle the support edge cases no template covers.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **Missing:** Nobody has independent churn data for this offer; it needs a paying cohort to measure.
+- **Field Notes line:** A $500 a month flat offer with claimed 1% churn and 75% margin is pitched as beating agency retainers; every number is self-reported.
 
 ### H-0825 audit-scored lead finder by trade and city with an evidence view
 2026-12-09, vault, https://www.youtube.com/watch?v=TTRwwaH_6DQ
@@ -7003,7 +7119,10 @@ is what its side decided about the vendor or Luke's time; the idea column is thi
 
 | id | date | theme | vault said | idea | testable | probe |
 |---|---|---|---|---|---|---|
-| H-0825 | 2026-12-09 | audit-scored lead finder by trade and city with an evidence view | open | sound | yes | P-0597 |
+| H-0838 | 2026-12-12 | fixed-cost partner delivery | open | needs-a-run | no |  |
+| H-0833 | 2026-12-12 | value dashboard as churn killer | open | needs-a-run | no |  |
+| H-0827 | 2026-12-12 | low-ticket subscription offer next to the agency line | open | needs-a-run | no |  |
+| H-0825 | 2026-12-09 | audit-scored lead finder by trade and city with an evidence view | open | sound | yes | P-0597 **works** |
 | H-0819 | 2026-12-09 | free preview before payment for an AI product with near-zero cost | open | sound | no |  |
 | H-0813 | 2026-12-09 | split-screen previz vs final reveal format | open | sound | no |  |
 | H-0811 | 2026-12-02 | pitch AI-search ranking (GEO/AEO) to firms already buying SEO | open | needs-a-run | no |  |
@@ -7182,6 +7301,11 @@ for a ran-it night: install it in `sandbox/`, run it, write the verdict.
 
 | id | date | tool | why | from | status |
 |---|---|---|---|---|---|
+| T-0472 | 2026-12-12 | [Berkeley Function Calling Leaderboard](https://github.com/ShishirPatil/gorilla) | Public BFCL benchmark the paper evaluates on. | H-0836 (Typed Plans, Lightweight Judges: Rethinking Repres) | shelf |
+| T-0471 | 2026-12-12 | [atlas](https://github.com/papapitufo/atlas) | Source of the builder and the per-turn hook. | H-0835 (papapitufo/atlas: Claude Code plugin: see a codeba) | shelf |
+| T-0470 | 2026-12-12 | [Anthropic alignment blog post](https://alignment.anthropic.com/2026/pretraining-misalignment/) | Primary source for the design and numbers. | H-0834 (Pretraining data can play a large role in misalign) | shelf |
+| T-0469 | 2026-12-12 | [claude-reflect](https://github.com/bayramannakov/claude-reflect) | Source of the hook and the mod, to read the detector prompt. | H-0832 (bayramannakov/claude-reflect (new in awesome-claud) | shelf |
+| T-0468 | 2026-12-12 | [sleepytoken](https://github.com/erkamyaman/sleepytoken) | The tool itself, to read how it ranks ideas and hands over between agents. | H-0829 (erkamyaman/sleepytoken: Spends your leftover AI to) | shelf |
 | T-0467 | 2026-12-09 | [Google PageSpeed Insights API](https://developers.google.com/speed/docs/insights/v5/get-started) | Free-tier performance and SEO scores per URL | H-0825 (audit-scored lead finder by trade and city with an) | shelf |
 | T-0466 | 2026-12-09 | [Stripe Payment Links](https://stripe.com/payments/payment-links) | No-code way to gate the full version | H-0819 (free preview before payment for an AI product with) | shelf |
 | T-0465 | 2026-12-09 | [KiCad](https://www.kicad.org/) | Source of project files and the file format | H-0818 (aklofas/kicad-happy (new in awesome-claude-code)) | shelf |
@@ -7654,6 +7778,11 @@ for a ran-it night: install it in `sandbox/`, run it, write the verdict.
 
 | id | date | source | what | why |
 |---|---|---|---|---|
+| H-0840 | 2026-12-12 | github | [Jaksenc/icon-design: One icon skill for Claude Code, Codex, and Cursor. Match yo](https://github.com/Jaksenc/icon-design) | A prompt-and-checklist skill for icons; the brief shows no mechanism beyond checking renders at small sizes. |
+| H-0839 | 2026-12-12 | hn | [Ask HN: Why doesn't Anthropic ship a software factory?](https://news.ycombinator.com/item?id=50859956) | An opinion thread asking why a vendor has not shipped a product, with no mechanism in the body or comments. |
+| H-0837 | 2026-12-12 | awesome | [samber/cc-skills-golang (new in awesome-claude-code)](https://github.com/samber/cc-skills-golang) | A set of Go instruction skills with no new mechanism beyond loading prompts on demand. |
+| H-0831 | 2026-12-12 | youtube | [What Is xG And Why It Matters / Football 101](https://www.youtube.com/watch?v=XlQiZGJ-pkU) | Transcript is disabled, so there is no body to judge, and an intro xG explainer carries no new mechanism. |
+| H-0830 | 2026-12-12 | arxiv | [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/abs/2612.17347) | A benchmark paper whose only content is that agents do worse as image count rises, with no mechanism Proteus can use. |
 | H-0826 | 2026-12-09 | hn | [Show HN: Free Bank Money – how I earned $8300 opening US bank accounts](https://freebankmoney.com/) | A bank-bonus directory with a self-reported earnings claim; the only mechanism is a weekly scrape of promo pages and han |
 | H-0824 | 2026-12-09 | awesome | [christian-katzmann/app-it (new in awesome-claude-code)](https://github.com/christian-katzmann/app-it) | Vault already judged it; it generates a launcher wrapper for a Mac app, which is a known pattern. |
 | H-0823 | 2026-12-09 | youtube | [Streamlit Explained: Build Data Apps in Plain Python (Open Source)](https://www.youtube.com/watch?v=Hn_Udo13HHI) | A one-minute product explainer for Streamlit; no new mechanism. |
