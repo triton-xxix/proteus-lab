@@ -1,0 +1,1193 @@
+{
+ "weeks": [
+  [
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11"
+  ],
+  [
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04"
+  ],
+  [
+   "2026-11-19",
+   "2026-11-20",
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25"
+  ]
+ ],
+ "rules": [
+  {
+   "rule": "ORB 5m, target 1R",
+   "rungs_per_trade": 0,
+   "rungs_by_session": 0,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 59,
+     "total_pct": -3.091,
+     "session_mean_pct": -0.0558,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 58,
+     "total_pct": 10.332,
+     "session_mean_pct": 0.1732,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 60,
+     "total_pct": -32.753,
+     "session_mean_pct": -0.5459,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 1
+    }
+   ]
+  },
+  {
+   "rule": "ORB 5m, target 2R",
+   "rungs_per_trade": 0,
+   "rungs_by_session": 0,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 59,
+     "total_pct": -5.015,
+     "session_mean_pct": -0.0863,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 58,
+     "total_pct": 10.891,
+     "session_mean_pct": 0.1781,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 60,
+     "total_pct": -30.843,
+     "session_mean_pct": -0.514,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    }
+   ]
+  },
+  {
+   "rule": "ORB 5m, target close",
+   "rungs_per_trade": 0,
+   "rungs_by_session": 0,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 59,
+     "total_pct": -8.841,
+     "session_mean_pct": -0.1506,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 58,
+     "total_pct": 12.195,
+     "session_mean_pct": 0.1998,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    },
+    {
+     "n": 60,
+     "total_pct": -20.841,
+     "session_mean_pct": -0.3473,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    }
+   ]
+  },
+  {
+   "rule": "ORB 15m, target 1R",
+   "rungs_per_trade": 2,
+   "rungs_by_session": 2,
+   "weeks_above_zero_and_ctrl_by_session": 2,
+   "weeks": [
+    {
+     "n": 56,
+     "total_pct": 9.765,
+     "session_mean_pct": 0.1718,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 57,
+     "total_pct": 6.062,
+     "session_mean_pct": 0.1052,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 57,
+     "total_pct": -6.63,
+     "session_mean_pct": -0.1474,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    }
+   ]
+  },
+  {
+   "rule": "ORB 15m, target 2R",
+   "rungs_per_trade": 3,
+   "rungs_by_session": 3,
+   "weeks_above_zero_and_ctrl_by_session": 3,
+   "weeks": [
+    {
+     "n": 56,
+     "total_pct": 15.529,
+     "session_mean_pct": 0.2746,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 57,
+     "total_pct": 6.611,
+     "session_mean_pct": 0.1126,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    },
+    {
+     "n": 57,
+     "total_pct": 12.44,
+     "session_mean_pct": 0.1704,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    }
+   ]
+  },
+  {
+   "rule": "ORB 15m, target close",
+   "rungs_per_trade": 3,
+   "rungs_by_session": 3,
+   "weeks_above_zero_and_ctrl_by_session": 3,
+   "weeks": [
+    {
+     "n": 56,
+     "total_pct": 12.196,
+     "session_mean_pct": 0.2205,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 1
+    },
+    {
+     "n": 57,
+     "total_pct": 7.052,
+     "session_mean_pct": 0.1193,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    },
+    {
+     "n": 57,
+     "total_pct": 21.446,
+     "session_mean_pct": 0.3205,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    }
+   ]
+  },
+  {
+   "rule": "ORB 30m, target 1R",
+   "rungs_per_trade": 3,
+   "rungs_by_session": 3,
+   "weeks_above_zero_and_ctrl_by_session": 3,
+   "weeks": [
+    {
+     "n": 53,
+     "total_pct": 17.523,
+     "session_mean_pct": 0.307,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 53,
+     "total_pct": 2.594,
+     "session_mean_pct": 0.0292,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    },
+    {
+     "n": 55,
+     "total_pct": 29.059,
+     "session_mean_pct": 0.4221,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    }
+   ]
+  },
+  {
+   "rule": "ORB 30m, target 2R",
+   "rungs_per_trade": 3,
+   "rungs_by_session": 3,
+   "weeks_above_zero_and_ctrl_by_session": 3,
+   "weeks": [
+    {
+     "n": 53,
+     "total_pct": 18.881,
+     "session_mean_pct": 0.3333,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 53,
+     "total_pct": 3.369,
+     "session_mean_pct": 0.0426,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 55,
+     "total_pct": 55.685,
+     "session_mean_pct": 0.8659,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    }
+   ]
+  },
+  {
+   "rule": "ORB 30m, target close",
+   "rungs_per_trade": 3,
+   "rungs_by_session": 3,
+   "weeks_above_zero_and_ctrl_by_session": 3,
+   "weeks": [
+    {
+     "n": 53,
+     "total_pct": 16.694,
+     "session_mean_pct": 0.2969,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 53,
+     "total_pct": 3.376,
+     "session_mean_pct": 0.0427,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 55,
+     "total_pct": 67.791,
+     "session_mean_pct": 1.0677,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    }
+   ]
+  },
+  {
+   "rule": "ORB 15m fade (failed break)",
+   "rungs_per_trade": 1,
+   "rungs_by_session": 1,
+   "weeks_above_zero_and_ctrl_by_session": 2,
+   "weeks": [
+    {
+     "n": 51,
+     "total_pct": 1.893,
+     "session_mean_pct": 0.0962,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 47,
+     "total_pct": -8.058,
+     "session_mean_pct": -0.1854,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 1
+    },
+    {
+     "n": 53,
+     "total_pct": 6.658,
+     "session_mean_pct": 0.1186,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    }
+   ]
+  },
+  {
+   "rule": "ORB 30m fade (failed break)",
+   "rungs_per_trade": 0,
+   "rungs_by_session": 0,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 44,
+     "total_pct": -4.064,
+     "session_mean_pct": -0.1364,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 52,
+     "total_pct": -6.768,
+     "session_mean_pct": -0.1158,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 1
+    },
+    {
+     "n": 48,
+     "total_pct": 13.876,
+     "session_mean_pct": 0.1881,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    }
+   ]
+  },
+  {
+   "rule": "VWAP reversion 1.5 sd",
+   "rungs_per_trade": 0,
+   "rungs_by_session": 0,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 99,
+     "total_pct": -17.937,
+     "session_mean_pct": -0.316,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 107,
+     "total_pct": 0.512,
+     "session_mean_pct": 0.0006,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 95,
+     "total_pct": -80.973,
+     "session_mean_pct": -0.9548,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    }
+   ]
+  },
+  {
+   "rule": "VWAP reversion 2 sd",
+   "rungs_per_trade": 0,
+   "rungs_by_session": 0,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 74,
+     "total_pct": -9.677,
+     "session_mean_pct": -0.1867,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    },
+    {
+     "n": 92,
+     "total_pct": 2.216,
+     "session_mean_pct": 0.0242,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 75,
+     "total_pct": -74.085,
+     "session_mean_pct": -0.9258,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    }
+   ]
+  },
+  {
+   "rule": "VWAP reversion 2.5 sd",
+   "rungs_per_trade": 1,
+   "rungs_by_session": 1,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 58,
+     "total_pct": 2.098,
+     "session_mean_pct": 0.0078,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    },
+    {
+     "n": 62,
+     "total_pct": -0.771,
+     "session_mean_pct": -0.0253,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 50,
+     "total_pct": -62.928,
+     "session_mean_pct": -1.0017,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    }
+   ]
+  },
+  {
+   "rule": "VWAP cross after 11:00, hold to close",
+   "rungs_per_trade": 0,
+   "rungs_by_session": 0,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 40,
+     "total_pct": -8.581,
+     "session_mean_pct": -0.2226,
+     "session_ctrl_pct": -0.03,
+     "sessions": 4,
+     "sessions_up": 0
+    },
+    {
+     "n": 45,
+     "total_pct": -5.775,
+     "session_mean_pct": -0.1247,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 39,
+     "total_pct": 26.925,
+     "session_mean_pct": 0.6381,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    }
+   ]
+  },
+  {
+   "rule": "VWAP cross after 11:00 with the gap",
+   "rungs_per_trade": 0,
+   "rungs_by_session": 0,
+   "weeks_above_zero_and_ctrl_by_session": 0,
+   "weeks": [
+    {
+     "n": 40,
+     "total_pct": -7.979,
+     "session_mean_pct": -0.2194,
+     "session_ctrl_pct": -0.03,
+     "sessions": 4,
+     "sessions_up": 0
+    },
+    {
+     "n": 43,
+     "total_pct": -3.168,
+     "session_mean_pct": -0.0599,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 34,
+     "total_pct": -32.27,
+     "session_mean_pct": -0.9557,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 1
+    }
+   ]
+  },
+  {
+   "rule": "Gap fade 0.5%",
+   "rungs_per_trade": 0,
+   "rungs_by_session": 0,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 34,
+     "total_pct": -7.245,
+     "session_mean_pct": -0.2361,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 41,
+     "total_pct": -9.761,
+     "session_mean_pct": -0.2334,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 50,
+     "total_pct": 17.732,
+     "session_mean_pct": 0.241,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    }
+   ]
+  },
+  {
+   "rule": "Gap fade 1%",
+   "rungs_per_trade": 0,
+   "rungs_by_session": 0,
+   "weeks_above_zero_and_ctrl_by_session": 0,
+   "weeks": [
+    {
+     "n": 22,
+     "total_pct": -7.638,
+     "session_mean_pct": -0.4759,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 25,
+     "total_pct": -11.116,
+     "session_mean_pct": -0.3343,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 1
+    },
+    {
+     "n": 43,
+     "total_pct": 18.169,
+     "session_mean_pct": -0.0697,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    }
+   ]
+  },
+  {
+   "rule": "Gap fade 2%",
+   "rungs_per_trade": 0,
+   "rungs_by_session": 0,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 6,
+     "total_pct": -1.55,
+     "session_mean_pct": -0.5491,
+     "session_ctrl_pct": -0.03,
+     "sessions": 4,
+     "sessions_up": 2
+    },
+    {
+     "n": 9,
+     "total_pct": -2.298,
+     "session_mean_pct": 0.158,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 27,
+     "total_pct": 21.879,
+     "session_mean_pct": -0.6493,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    }
+   ]
+  },
+  {
+   "rule": "Gap and go 0.5%",
+   "rungs_per_trade": 2,
+   "rungs_by_session": 2,
+   "weeks_above_zero_and_ctrl_by_session": 2,
+   "weeks": [
+    {
+     "n": 34,
+     "total_pct": 16.396,
+     "session_mean_pct": 0.1233,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 41,
+     "total_pct": 12.303,
+     "session_mean_pct": 0.2978,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 50,
+     "total_pct": -51.519,
+     "session_mean_pct": -0.9649,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    }
+   ]
+  },
+  {
+   "rule": "Gap and go 1%",
+   "rungs_per_trade": 2,
+   "rungs_by_session": 2,
+   "weeks_above_zero_and_ctrl_by_session": 2,
+   "weeks": [
+    {
+     "n": 22,
+     "total_pct": 14.736,
+     "session_mean_pct": 0.5728,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 25,
+     "total_pct": 12.275,
+     "session_mean_pct": 0.4082,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 43,
+     "total_pct": -48.785,
+     "session_mean_pct": -0.6183,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    }
+   ]
+  },
+  {
+   "rule": "Gap and go 2%",
+   "rungs_per_trade": 2,
+   "rungs_by_session": 2,
+   "weeks_above_zero_and_ctrl_by_session": 2,
+   "weeks": [
+    {
+     "n": 6,
+     "total_pct": 1.19,
+     "session_mean_pct": 0.4891,
+     "session_ctrl_pct": -0.03,
+     "sessions": 4,
+     "sessions_up": 2
+    },
+    {
+     "n": 9,
+     "total_pct": 3.999,
+     "session_mean_pct": 0.0992,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 27,
+     "total_pct": -39.869,
+     "session_mean_pct": -0.3508,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    }
+   ]
+  },
+  {
+   "rule": "RSI(2) 5m, 5/95",
+   "rungs_per_trade": 2,
+   "rungs_by_session": 2,
+   "weeks_above_zero_and_ctrl_by_session": 2,
+   "weeks": [
+    {
+     "n": 226,
+     "total_pct": 2.157,
+     "session_mean_pct": 0.0106,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    },
+    {
+     "n": 198,
+     "total_pct": 1.811,
+     "session_mean_pct": 0.0096,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    },
+    {
+     "n": 214,
+     "total_pct": -17.542,
+     "session_mean_pct": -0.0892,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 1
+    }
+   ]
+  },
+  {
+   "rule": "RSI(2) 5m, 10/90",
+   "rungs_per_trade": 1,
+   "rungs_by_session": 1,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 240,
+     "total_pct": 1.813,
+     "session_mean_pct": 0.0076,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 240,
+     "total_pct": -0.198,
+     "session_mean_pct": -0.0008,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 240,
+     "total_pct": -25.692,
+     "session_mean_pct": -0.107,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 1
+    }
+   ]
+  },
+  {
+   "rule": "RSI(2) 5m, 20/80",
+   "rungs_per_trade": 0,
+   "rungs_by_session": 0,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 240,
+     "total_pct": -2.273,
+     "session_mean_pct": -0.0095,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 240,
+     "total_pct": 5.327,
+     "session_mean_pct": 0.0222,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 240,
+     "total_pct": -3.239,
+     "session_mean_pct": -0.0135,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    }
+   ]
+  },
+  {
+   "rule": "RSI(2) 15m, 5/95",
+   "rungs_per_trade": 2,
+   "rungs_by_session": 2,
+   "weeks_above_zero_and_ctrl_by_session": 2,
+   "weeks": [
+    {
+     "n": 93,
+     "total_pct": 3.91,
+     "session_mean_pct": 0.0547,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    },
+    {
+     "n": 98,
+     "total_pct": 4.541,
+     "session_mean_pct": 0.0475,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    },
+    {
+     "n": 81,
+     "total_pct": -2.333,
+     "session_mean_pct": -0.0162,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    }
+   ]
+  },
+  {
+   "rule": "RSI(2) 15m, 10/90",
+   "rungs_per_trade": 1,
+   "rungs_by_session": 1,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 158,
+     "total_pct": 11.307,
+     "session_mean_pct": 0.0804,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    },
+    {
+     "n": 148,
+     "total_pct": -1.614,
+     "session_mean_pct": -0.0107,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 151,
+     "total_pct": -17.181,
+     "session_mean_pct": -0.1414,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    }
+   ]
+  },
+  {
+   "rule": "RSI(2) 15m, 20/80",
+   "rungs_per_trade": 1,
+   "rungs_by_session": 1,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 224,
+     "total_pct": 10.403,
+     "session_mean_pct": 0.041,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 217,
+     "total_pct": -7.621,
+     "session_mean_pct": -0.0374,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 228,
+     "total_pct": -34.831,
+     "session_mean_pct": -0.1635,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    }
+   ]
+  },
+  {
+   "rule": "Bollinger 20/2 reversion",
+   "rungs_per_trade": 3,
+   "rungs_by_session": 3,
+   "weeks_above_zero_and_ctrl_by_session": 3,
+   "weeks": [
+    {
+     "n": 165,
+     "total_pct": 7.191,
+     "session_mean_pct": 0.0437,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    },
+    {
+     "n": 183,
+     "total_pct": 6.379,
+     "session_mean_pct": 0.0349,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    },
+    {
+     "n": 180,
+     "total_pct": 1.767,
+     "session_mean_pct": 0.0248,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    }
+   ]
+  },
+  {
+   "rule": "Bollinger 20/2.5 reversion",
+   "rungs_per_trade": 2,
+   "rungs_by_session": 2,
+   "weeks_above_zero_and_ctrl_by_session": 2,
+   "weeks": [
+    {
+     "n": 66,
+     "total_pct": 8.89,
+     "session_mean_pct": 0.111,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    },
+    {
+     "n": 80,
+     "total_pct": 2.712,
+     "session_mean_pct": 0.0347,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 60,
+     "total_pct": -15.945,
+     "session_mean_pct": -0.2121,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    }
+   ]
+  },
+  {
+   "rule": "Bollinger 20/2 reversion, ADX under 20",
+   "rungs_per_trade": 0,
+   "rungs_by_session": 0,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 67,
+     "total_pct": -12.401,
+     "session_mean_pct": -0.1634,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 1
+    },
+    {
+     "n": 93,
+     "total_pct": 6.65,
+     "session_mean_pct": 0.0795,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 59,
+     "total_pct": -2.299,
+     "session_mean_pct": -0.4871,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    }
+   ]
+  },
+  {
+   "rule": "First 30m direction into last 30m",
+   "rungs_per_trade": 1,
+   "rungs_by_session": 1,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 60,
+     "total_pct": 7.221,
+     "session_mean_pct": 0.1203,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 60,
+     "total_pct": -6.866,
+     "session_mean_pct": -0.1144,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 0
+    },
+    {
+     "n": 60,
+     "total_pct": -12.379,
+     "session_mean_pct": -0.2063,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 1
+    }
+   ]
+  },
+  {
+   "rule": "First 60m direction into last 60m",
+   "rungs_per_trade": 1,
+   "rungs_by_session": 1,
+   "weeks_above_zero_and_ctrl_by_session": 1,
+   "weeks": [
+    {
+     "n": 60,
+     "total_pct": 4.906,
+     "session_mean_pct": 0.0818,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 60,
+     "total_pct": -2.235,
+     "session_mean_pct": -0.0372,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 60,
+     "total_pct": -9.373,
+     "session_mean_pct": -0.1562,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 1
+    }
+   ]
+  },
+  {
+   "rule": "Morning direction into the afternoon",
+   "rungs_per_trade": 1,
+   "rungs_by_session": 1,
+   "weeks_above_zero_and_ctrl_by_session": 2,
+   "weeks": [
+    {
+     "n": 60,
+     "total_pct": 3.891,
+     "session_mean_pct": 0.0649,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 60,
+     "total_pct": -1.082,
+     "session_mean_pct": -0.018,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    },
+    {
+     "n": 60,
+     "total_pct": 44.81,
+     "session_mean_pct": 0.7468,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    }
+   ]
+  },
+  {
+   "rule": "Opening drive: first bar direction to 11:00",
+   "rungs_per_trade": 0,
+   "rungs_by_session": 0,
+   "weeks_above_zero_and_ctrl_by_session": 0,
+   "weeks": [
+    {
+     "n": 60,
+     "total_pct": -31.846,
+     "session_mean_pct": -0.5308,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 60,
+     "total_pct": -8.536,
+     "session_mean_pct": -0.1423,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 2
+    },
+    {
+     "n": 60,
+     "total_pct": -13.633,
+     "session_mean_pct": -0.2272,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 3
+    }
+   ]
+  },
+  {
+   "rule": "Opening reversal: fade first 30m to 13:00",
+   "rungs_per_trade": 1,
+   "rungs_by_session": 1,
+   "weeks_above_zero_and_ctrl_by_session": 2,
+   "weeks": [
+    {
+     "n": 60,
+     "total_pct": 40.803,
+     "session_mean_pct": 0.68,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    },
+    {
+     "n": 60,
+     "total_pct": -16.072,
+     "session_mean_pct": -0.2679,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 1
+    },
+    {
+     "n": 60,
+     "total_pct": 27.101,
+     "session_mean_pct": 0.4517,
+     "session_ctrl_pct": -0.03,
+     "sessions": 5,
+     "sessions_up": 4
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "climbers_per_trade": 6,
+  "climbers_by_session": 6,
+  "lost_by_session": [],
+  "gained_by_session": [],
+  "three_weeks_above_ctrl_by_session": [
+   "ORB 15m, target 2R",
+   "ORB 15m, target close",
+   "ORB 30m, target 1R",
+   "ORB 30m, target 2R",
+   "ORB 30m, target close",
+   "Bollinger 20/2 reversion"
+  ]
+ }
+}

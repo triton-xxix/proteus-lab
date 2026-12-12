@@ -11,9 +11,10 @@
  "probes": [
   "P-0460",
   "P-0603",
-  "P-0604"
+  "P-0604",
+  "P-0605"
  ],
  "stopped_at": null,
  "stop_reason": null,
- "refills": 4
+ "refills": 6
 }

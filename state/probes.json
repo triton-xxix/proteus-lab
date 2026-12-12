@@ -1,5 +1,5 @@
 {
- "next_id": 605,
+ "next_id": 606,
  "items": [
   {
    "id": "P-0001",
@@ -15355,6 +15355,28 @@
    ],
    "minutes": 0,
    "calls": 4,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0605",
+   "title": "Scanner by session, 12 Dec ladder: of the 36 stock rules, which keep or lose their three rungs when each week is scored by session mean against a session control, not per trade?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-12",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-12T23:45:41+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-12T23:46:22+0000",
+   "note": "Scored by session, the 12 Dec ladder is unchanged: 6 of 36 stock rules climb three rungs either way, none lost or gained, all 6 above session control in all three weeks; E-021's forward week reads +0.333% a session v +0.356% a trade, E-022 +0.275% v +0.277%. But E-021 rose on only 2 of its 5 sessions, E-022 on 3.",
+   "artefacts": [
+    "experiments/2026-12-12-P-0605"
+   ],
+   "minutes": 0,
+   "calls": 7,
    "denied": [],
    "luke": false
   }
