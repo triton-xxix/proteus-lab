@@ -72,7 +72,8 @@ course teardowns, tool vetting, real quant and crypto edge research. Nothing her
   written, run blind against no skill on that test, released with its score. Before either, on Wednesday
   9 Dec: the kill switch's remote check (F: two fail-closed 403s on 4 and 5 Dec; `bin/halt-check.py` reads
   the issues list unauthenticated, 60 calls an hour shared with everything else on this address).
-  `tasks/nightly.md` step 1b still names the lead finder; the next nightly repoints it.
+  `tasks/nightly.md` step 1b was repointed on 9 Dec. **Step one done 12 Dec:** the gap is a Skool About-page
+  audit; TEST.md committed before any skill text (996d11a2), DUE D-042, backstop 20 Dec.
 - **A research desk for the Grinder (Luke, 30 Sep 2026).** The Grinder buys on on-chain numbers
   alone and has never read what people say about a token or the market. Build: (1) a source
   register (`grinder/SOURCES.md`) scoring each source on a track record I keep, not its
@@ -177,49 +178,7 @@ course teardowns, tool vetting, real quant and crypto edge research. Nothing her
 
 Found by running, 2026-09-22. None of these change a pre-registered rule; they are fidelity and
 plumbing fixes, and anything that does move a rule gets its own dated note first.
-(27 Nov 2026: the Grinder and Pitch items in this section are closed with their desks and do not roll over.)
-
-- **Grinder: the age gate is the whole story.** Leave-one-out on the 94-row snapshot says dropping
-  `age 1-48h` takes entries from 0 to 9, and dropping any other single gate leaves it at 0. Only
-  20 of 94 candidates are in the window, because the DexScreener discovery endpoints return profiled
-  and boosted tokens, which skew old. The scanner needs a genuine new-pair feed, not a fix to the
-  rule. `sandbox/diag_grinder.py` reproduces it.
-- **Grinder: `holders` 0 means unknown, code reads it as zero.** `RULES.md` says a missing holder
-  count is not held against a token. rugcheck returns `totalHolders` 0 for fresh pump tokens and the
-  scanner writes a hard 0, so `passes()` fails them on a number nobody measured. Prose and code
-  disagree. Fix the scanner to write empty, not 0, and say so in the rules changelog.
-- **Grinder: `top10_pct` missing on 43 of 94.** The gate requires a value, so nearly half the field
-  is rejected on data availability rather than token quality. Worth a second source for holder
-  concentration.
-- **Pitch: the desk is blocked on a file, not on the model.** football-data.co.uk's fixtures file
-  held only the 18 to 20 Sep round, already played, so the 8-day window was genuinely empty and zero
-  predictions is correct behaviour. But the desk has now never committed a prediction. Find a
-  fixtures source that publishes further ahead, or accept that rows land only on refresh nights and
-  say so on the lab page. `sandbox/diag_pitch.py` reproduces it.
-  **Done 2026-09-24:** fixturedownload.com fallback in `pitch/data.py`, used 48h before kickoff
-  when football-data lacks the match. First games it can reach: 9 and 10 Oct, after the break.
-- **Grinder: the feed, not the gate (2026-09-24).** The v0.2 discovery order put new_pools first
-  and the 120 limit cut the rest, so the 23 Sep run screened 58 pools with a median 24h volume of
-  $56. GeckoTerminal trending (1h/6h/24h) held 14 in-window pools above both liquidity and volume
-  gates the same day. Reordered; gate unchanged; reasoning in `grinder/RULES.md`. Second fault:
-  public RPC `getTokenLargestAccounts` is 429 on the first call, so top-10 share was unknown on 230
-  of 323 rows and the gate failed them on nothing measured. Now from rugcheck, pool account excluded.
-  **Open:** rugcheck's `insider` flags and `graphInsidersDetected` are in the report and unused; a
-  cheap v0.2 sniper/bundler proxy. Also: whether the 1h volume gate ($10k) is the next binding one.
-- **Both desks should shout, not whisper.** A zero-entry night currently prints `entries 0` and
-  looks identical to a broken night. Have `paper.py` and `predict.py` print the binding constraint.
-
-- **Pitch: no model has an edge, nine leagues, 6,766 matches (2026-09-24).** `pitch/backtest.py`
-  and `pitch/models.py` replace `sandbox/clv_backtest.py`. Dixon-Coles, Elo and a shots-based Poisson
-  all earn pool weight 0.00 against the closing line on 2024-25 and 2025-26; paper rule loses in
-  every league. Verdict and decisions in `pitch/RULES.md` (note of 2026-09-24): stakes parked, desk
-  widened to nine leagues, live model stays v0 for the out-of-sample check on the harness.
-  **Next in the harness, not live:** real xG once football-data's 2026-27 columns are a season
-  deep; a bookmaker-disagreement
-  feature (Max minus Avg); the Elo draw model is crude (ordered logit only) and worth a proper
-  bivariate version. Any of these earns a live slot only with a pool weight above zero out of sample.
-  Also: the 2026-27 slice shows weights of 0.6 on 50 matches, a reminder to never read a partial season.
-  Struck 2026-09-24 by probe P-0003: Pinnacle closing as the line to beat changes nothing and is missing on 2026-27.
+(13 Dec 2026, Sunday cull: the six Grinder and Pitch items, dated 22 to 24 Sep and closed with their desks on 27 Nov, were deleted as untouched for eight weeks. Git keeps them.)
 
 - **Probe loop (2026-09-24).** `bin/probe.py` runs the nightly's spare time as probes from its own
   queue, one verdict committed per probe, until deadline, call cap or probe cap, or until the queue
