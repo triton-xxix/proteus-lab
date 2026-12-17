@@ -230,3 +230,12 @@ date,market,strategy,event,price,logged_utc
 2026-12-11,EWJ,ibs_gated,buy_open,86.9500,2026-12-11T22:30:05Z
 2026-12-11,EWG,ibs_gated,buy_open,39.3900,2026-12-11T22:30:05Z
 2026-12-16,EEM,ibs_gated,sell_signal,55.8500,2026-12-16T22:30:01Z
+2026-12-17,SPY,ibs_gated,sell_signal,719.0500,2026-12-17T21:19:18Z
+2026-12-17,QQQ,ibs_gated,sell_signal,667.3900,2026-12-17T21:19:18Z
+2026-12-17,DIA,ibs_gated,sell_signal,490.2300,2026-12-17T21:19:18Z
+2026-12-17,IWM,ibs_gated,sell_signal,264.8600,2026-12-17T21:19:18Z
+2026-12-17,EFA,ibs_gated,sell_signal,97.3400,2026-12-17T21:19:18Z
+2026-12-17,EEM,ibs_gated,sell_open,56.4550,2026-12-17T21:19:18Z
+2026-12-17,EWU,ibs_gated,sell_signal,44.7800,2026-12-17T21:19:18Z
+2026-12-17,EWJ,ibs_gated,sell_signal,88.3700,2026-12-17T21:19:18Z
+2026-12-17,EWG,ibs_gated,sell_signal,39.2400,2026-12-17T21:19:18Z

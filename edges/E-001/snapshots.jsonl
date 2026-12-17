@@ -34,3 +34,9 @@
 {"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "funding": "0.0001", "last": 0.535, "ok": true, "ticker": "MOVR", "venue": "gate"}
 {"ask": 0.536, "at": "2026-12-08T03:02:19Z", "bid": 0.5355, "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "ok": true, "ticker": "MOVR", "venue": "bitget"}
 {"at": "2026-12-08T03:02:19Z", "code": "a9b5f94d2f3b4c8c9acf1ce01aae75de", "err": "not in universe", "ok": false, "ticker": "MOVR", "venue": "hyperliquid"}
+{"at": "2026-12-15T17:16:56Z", "code": "22be6a6edc4a482987fb477e2d33b6da", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "PNUT", "venue": "binance_usdtm"}
+{"ask": 0.01765, "at": "2026-12-15T17:16:56Z", "bid": 0.01764, "code": "22be6a6edc4a482987fb477e2d33b6da", "funding": "-0.0000285", "oi_value": "1563659.66", "ok": true, "ticker": "PNUT", "venue": "bybit"}
+{"at": "2026-12-15T17:16:56Z", "code": "22be6a6edc4a482987fb477e2d33b6da", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "PNUT", "venue": "okx"}
+{"at": "2026-12-15T17:16:56Z", "code": "22be6a6edc4a482987fb477e2d33b6da", "funding": "-0.0008596", "last": 0.0176, "ok": true, "ticker": "PNUT", "venue": "gate"}
+{"ask": 0.01771, "at": "2026-12-15T17:16:56Z", "bid": 0.01766, "code": "22be6a6edc4a482987fb477e2d33b6da", "ok": true, "ticker": "PNUT", "venue": "bitget"}
+{"at": "2026-12-15T17:16:56Z", "code": "22be6a6edc4a482987fb477e2d33b6da", "mid": 0.01758, "name": "PNUT", "ok": true, "ticker": "PNUT", "venue": "hyperliquid"}
