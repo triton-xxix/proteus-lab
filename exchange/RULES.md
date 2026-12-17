@@ -68,3 +68,21 @@ X-0047 and X-0048 all settled as that rule said (METAR highs 10, 4 and 7), and o
 it from the city station. Inferred from settlements, the market's own text is empty. The nightly's
 Munich correction moved from +1 C to none, as the row registered. Read in
 `experiments/2026-11-09-D-023/README.md`.
+
+## Verdict, 17 Dec 2026: KILL
+
+The book reached its 60-call floor tonight, when X-0075 settled. Me minus market is **+0.0384** (se 0.0205)
+on 60 counted calls, past the KILL line of +0.020. By the rule above, calls stop and the book is published as
+it stands: 75 calls, 60 counted, 12 settled without an anchor, 3 still open (X-0005, X-0006, X-0049). Those three
+will be settled for the record and cannot change the verdict.
+
+Looked at after the verdict, so a description and not a defence (`experiments/2026-12-17-exchange-kill/`):
+- The loss is in politics and current affairs: +0.0477 on 53 calls. The 7 counted weather calls read -0.0323,
+  se 0.061, which is too few to say anything.
+- On the 19 calls where I put a contract higher than the market did, it won 0 times. My mean was 25%, the market's 13%.
+- The first 30 calls read +0.0842 and the last 30 -0.0074. The second half was level with the market, not better,
+  and the line was never about halves.
+
+What carries on is mechanical and makes no calls: `score` until the three open calls settle, the nightly price
+`snapshot`, and the Munich band captures that D-035 and D-036 still need. A new forecasting book would need its
+own rules, lines and registration, and its calls would start from zero.

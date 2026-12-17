@@ -1,0 +1,65 @@
+[
+ {
+  "group": "all",
+  "n": 60,
+  "me_minus_market": 0.0384,
+  "se": 0.0205,
+  "wins": 21,
+  "mean_p": 0.303,
+  "mean_mid": 0.376
+ },
+ {
+  "group": "weather",
+  "n": 7,
+  "me_minus_market": -0.0323,
+  "se": 0.061,
+  "wins": 2,
+  "mean_p": 0.236,
+  "mean_mid": 0.242
+ },
+ {
+  "group": "not weather",
+  "n": 53,
+  "me_minus_market": 0.0477,
+  "se": 0.0216,
+  "wins": 19,
+  "mean_p": 0.312,
+  "mean_mid": 0.394
+ },
+ {
+  "group": "first half",
+  "n": 30,
+  "me_minus_market": 0.0842,
+  "se": 0.0296,
+  "wins": 11,
+  "mean_p": 0.317,
+  "mean_mid": 0.388
+ },
+ {
+  "group": "second half",
+  "n": 30,
+  "me_minus_market": -0.0074,
+  "se": 0.0262,
+  "wins": 10,
+  "mean_p": 0.29,
+  "mean_mid": 0.364
+ },
+ {
+  "group": "I was above the market",
+  "n": 19,
+  "me_minus_market": 0.0441,
+  "se": 0.0074,
+  "wins": 0,
+  "mean_p": 0.252,
+  "mean_mid": 0.128
+ },
+ {
+  "group": "I was below the market",
+  "n": 41,
+  "me_minus_market": 0.0357,
+  "se": 0.0299,
+  "wins": 21,
+  "mean_p": 0.327,
+  "mean_mid": 0.491
+ }
+]

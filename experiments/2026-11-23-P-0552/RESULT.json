@@ -1,0 +1,16 @@
+{
+ "year": 2026,
+ "nov_median": 106.5,
+ "first_10x_day": 10,
+ "peak_day": 14,
+ "peak_views": 8125,
+ "dec_days": 16,
+ "call1_hit": true,
+ "call1_logp": -0.5978370007556204,
+ "call3_hit": true,
+ "call3_logp": -0.7985076962177716,
+ "call2_abs_err": 2875,
+ "call2_inside": true,
+ "top_picks_hit": 2,
+ "passed": true
+}
