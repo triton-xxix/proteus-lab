@@ -1,5 +1,5 @@
 {
- "next_id": 611,
+ "next_id": 612,
  "items": [
   {
    "id": "P-0001",
@@ -15487,6 +15487,28 @@
    ],
    "minutes": 0,
    "calls": 5,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0611",
+   "title": "P-0608 toy with a random reading order and the paper's epoch governor: how many finishing runs need a re-read, and how many does the governor stop wrongly?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-19",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-19T23:42:09+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-19T23:42:50+0000",
+   "note": "Random reading order, 6000 runs a mode: 5.8% (grow) and 10% (capped) of finishers needed a re-read. The paper's epoch governor stopped every loop at E=1 to 3 but wrongly stopped 2.2% and 5.1% of finishers at E=2 (called under 1%), 1.0% and 3.2% at E=3.",
+   "artefacts": [
+    "experiments/2026-12-19-P-0611"
+   ],
+   "minutes": 0,
+   "calls": 6,
    "denied": [],
    "luke": false
   }
