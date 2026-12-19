@@ -1,0 +1,177 @@
+{
+ "weeks": 11,
+ "pass": 7,
+ "holds_without_best": 3,
+ "before_admission_window": {
+  "weeks": 6,
+  "pass": 2,
+  "holds_without_best": 1
+ },
+ "rows": [
+  {
+   "week": [
+    "2026-09-30",
+    "2026-10-06"
+   ],
+   "n": 53,
+   "sessions": 5,
+   "session_mean_pct": -0.2992,
+   "control_pct": -0.0341,
+   "pass": false,
+   "sessions_up": 2,
+   "without_best_pct": -0.4072,
+   "holds_without_best": false,
+   "in_sample": false
+  },
+  {
+   "week": [
+    "2026-10-07",
+    "2026-10-13"
+   ],
+   "n": 53,
+   "sessions": 5,
+   "session_mean_pct": 0.0031,
+   "control_pct": -0.037,
+   "pass": true,
+   "sessions_up": 2,
+   "without_best_pct": -0.0896,
+   "holds_without_best": false,
+   "in_sample": false
+  },
+  {
+   "week": [
+    "2026-10-14",
+    "2026-10-20"
+   ],
+   "n": 53,
+   "sessions": 5,
+   "session_mean_pct": 0.4249,
+   "control_pct": -0.0377,
+   "pass": true,
+   "sessions_up": 4,
+   "without_best_pct": 0.2801,
+   "holds_without_best": true,
+   "in_sample": false
+  },
+  {
+   "week": [
+    "2026-10-21",
+    "2026-10-27"
+   ],
+   "n": 56,
+   "sessions": 5,
+   "session_mean_pct": -0.1781,
+   "control_pct": -0.0247,
+   "pass": false,
+   "sessions_up": 1,
+   "without_best_pct": -0.3334,
+   "holds_without_best": false,
+   "in_sample": false
+  },
+  {
+   "week": [
+    "2026-10-28",
+    "2026-11-03"
+   ],
+   "n": 51,
+   "sessions": 5,
+   "session_mean_pct": -0.2648,
+   "control_pct": -0.0319,
+   "pass": false,
+   "sessions_up": 2,
+   "without_best_pct": -0.3729,
+   "holds_without_best": false,
+   "in_sample": false
+  },
+  {
+   "week": [
+    "2026-11-04",
+    "2026-11-11"
+   ],
+   "n": 57,
+   "sessions": 5,
+   "session_mean_pct": -0.2842,
+   "control_pct": -0.0246,
+   "pass": false,
+   "sessions_up": 2,
+   "without_best_pct": -0.4628,
+   "holds_without_best": false,
+   "in_sample": false
+  },
+  {
+   "week": [
+    "2026-11-12",
+    "2026-11-18"
+   ],
+   "n": 58,
+   "sessions": 5,
+   "session_mean_pct": 0.0475,
+   "control_pct": -0.0266,
+   "pass": true,
+   "sessions_up": 2,
+   "without_best_pct": -0.0629,
+   "holds_without_best": false,
+   "in_sample": true
+  },
+  {
+   "week": [
+    "2026-11-19",
+    "2026-11-25"
+   ],
+   "n": 55,
+   "sessions": 5,
+   "session_mean_pct": 0.8659,
+   "control_pct": -0.0421,
+   "pass": true,
+   "sessions_up": 3,
+   "without_best_pct": 0.359,
+   "holds_without_best": true,
+   "in_sample": true
+  },
+  {
+   "week": [
+    "2026-11-30",
+    "2026-12-04"
+   ],
+   "n": 53,
+   "sessions": 5,
+   "session_mean_pct": 0.0426,
+   "control_pct": -0.0242,
+   "pass": true,
+   "sessions_up": 3,
+   "without_best_pct": -0.0197,
+   "holds_without_best": false,
+   "in_sample": true
+  },
+  {
+   "week": [
+    "2026-12-07",
+    "2026-12-11"
+   ],
+   "n": 53,
+   "sessions": 5,
+   "session_mean_pct": 0.3274,
+   "control_pct": -0.0232,
+   "pass": true,
+   "sessions_up": 2,
+   "without_best_pct": -0.0456,
+   "holds_without_best": false,
+   "in_sample": true
+  },
+  {
+   "week": [
+    "2026-12-14",
+    "2026-12-18"
+   ],
+   "n": 55,
+   "sessions": 5,
+   "session_mean_pct": 0.5418,
+   "control_pct": -0.0316,
+   "pass": true,
+   "sessions_up": 4,
+   "without_best_pct": 0.4237,
+   "holds_without_best": true,
+   "in_sample": true
+  }
+ ]
+}

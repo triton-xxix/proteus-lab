@@ -1,5 +1,5 @@
 {
- "next_id": 615,
+ "next_id": 616,
  "items": [
   {
    "id": "P-0001",
@@ -15575,6 +15575,28 @@
    ],
    "minutes": 1,
    "calls": 12,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0615",
+   "title": "E-021 ORB 30m 2R over every five-session week Yahoo 5m holds: how often does it pass by session, and how often without its best day?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 15,
+   "added": "2026-12-19",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-19T23:47:51+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-19T23:48:26+0000",
+   "note": "E-021 by session over 11 weeks, 30 Sep to 18 Dec: 7 pass (called about 60 percent), 3 hold without their best day. Before its 12 Nov admission window it passed 2 of 6 and lost 4; since 12 Nov 5 of 5. A mid-November regime or a lucky run, not a rule that always worked.",
+   "artefacts": [
+    "experiments/2026-12-19-P-0615"
+   ],
+   "minutes": 0,
+   "calls": 4,
    "denied": [],
    "luke": false
   }
