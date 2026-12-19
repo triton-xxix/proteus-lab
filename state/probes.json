@@ -1,5 +1,5 @@
 {
- "next_id": 609,
+ "next_id": 610,
  "items": [
   {
    "id": "P-0001",
@@ -15443,6 +15443,28 @@
    ],
    "minutes": 1,
    "calls": 11,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0609",
+   "title": "Polymarket London daily high, 1 Nov to 11 Dec: does P-0486's low-cloud gap (+0.52C on 17 days) hold on 41 days with a permutation p?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 25,
+   "added": "2026-12-19",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-19T23:38:07+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-19T23:40:31+0000",
+   "note": "London low-cloud market gap on 41 days (13 low): +0.231C, permutation p 0.25, called about +0.25 and p over 0.05; Nov-only +0.373 reproduces P-0486 on the new data-api endpoint (clob history now 410). Noise; the row closes.",
+   "artefacts": [
+    "experiments/2026-12-19-P-0609"
+   ],
+   "minutes": 2,
+   "calls": 6,
    "denied": [],
    "luke": false
   }
