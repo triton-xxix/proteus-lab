@@ -1,0 +1,34 @@
+{
+ "n": 60,
+ "events": 50,
+ "base_rate": 0.35,
+ "brier_me": 0.1924,
+ "brier_market": 0.1541,
+ "gap": 0.0384,
+ "brier_always_base_rate": 0.2275,
+ "auc_me": 0.62,
+ "auc_market": 0.835,
+ "brier_me_isotonic_in_sample": 0.1792,
+ "brier_market_isotonic_in_sample": 0.1356,
+ "gap_both_rescaled": 0.0436,
+ "share_of_gap_best_rescale_of_me_recovers": 0.35,
+ "opposite_side_calls": 9,
+ "opposite_side_i_was_right": 4,
+ "opposite_side_share_of_loss": 0.19,
+ "same_side_less_sure_than_market": {
+  "n": 26,
+  "share_of_loss": 0.42
+ },
+ "same_side_as_sure_or_surer": {
+  "n": 25,
+  "share_of_loss": 0.4
+ },
+ "gap_95_by_event": [
+  -0.0011,
+  0.0761
+ ],
+ "auc_gap_95_by_event": [
+  -0.362,
+  -0.095
+ ]
+}
