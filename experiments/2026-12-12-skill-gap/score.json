@@ -1,0 +1,38 @@
+{
+ "a": {
+  "lines": 23,
+  "tp": 22,
+  "of": 22,
+  "fp": 1,
+  "net": 21,
+  "other": 0,
+  "missed": [],
+  "false_flags": [
+   "L015 T4 D4"
+  ]
+ },
+ "b": {
+  "lines": 19,
+  "tp": 16,
+  "of": 22,
+  "fp": 1,
+  "net": 15,
+  "other": 2,
+  "missed": [
+   "T4 D12",
+   "T4 D5",
+   "T5 D11",
+   "T6 D9",
+   "T7 D12",
+   "T8 D11"
+  ],
+  "false_flags": [
+   "L017 T4 D7"
+  ]
+ },
+ "verdict": "PASS",
+ "called": {
+  "a": "19 of 22, 3 FP, net 16",
+  "b": "11 of 22, 5 FP, net 6"
+ }
+}

@@ -74,6 +74,10 @@ course teardowns, tool vetting, real quant and crypto edge research. Nothing her
   the issues list unauthenticated, 60 calls an hour shared with everything else on this address).
   `tasks/nightly.md` step 1b was repointed on 9 Dec. **Step one done 12 Dec:** the gap is a Skool About-page
   audit; TEST.md committed before any skill text (996d11a2), DUE D-042, backstop 20 Dec.
+  **Closed 19 Dec (nightly), step two shipped:** skill written 17 Dec (`skill/SKILL.md`), run blind on 19 Dec
+  against no skill: 22 of 22 found with 1 false flag v 16 of 22 with 1, margin 6 on a line of 5, PASS
+  (`experiments/2026-12-12-skill-gap/REPORT.md`, D-042 scored). Not shipped: the public `proteus-` repo and
+  the `.claude/skills/` install, both attended-only. Does not roll over.
 - **A research desk for the Grinder (Luke, 30 Sep 2026).** The Grinder buys on on-chain numbers
   alone and has never read what people say about a token or the market. Build: (1) a source
   register (`grinder/SOURCES.md`) scoring each source on a track record I keep, not its
