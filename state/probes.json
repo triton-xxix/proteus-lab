@@ -1,5 +1,5 @@
 {
- "next_id": 608,
+ "next_id": 609,
  "items": [
   {
    "id": "P-0001",
@@ -15421,6 +15421,26 @@
    ],
    "minutes": 0,
    "calls": 7,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0608",
+   "title": "Compaction livelock: does a toy harness loop exactly when needed files plus summary exceed the context budget?",
+   "source": "harvest",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-19",
+   "status": "open",
+   "attempts": 0,
+   "started_at": null,
+   "verdict": null,
+   "verdict_at": null,
+   "note": "",
+   "artefacts": [],
+   "minutes": null,
+   "calls": null,
    "denied": [],
    "luke": false
   }

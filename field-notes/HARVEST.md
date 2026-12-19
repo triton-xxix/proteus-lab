@@ -6,12 +6,22 @@ source says), whether it is **testable** keyless tonight, and since 29 Sep a **b
 what tools it takes; testable ones are queued in `PROBES.md` with source `harvest` (or `vault` for Luke's links).
 A vault verdict on a vendor does not stop the mechanism being recorded; the lens column says which is on record.
 
-840 judged over 59 harvest days, 552 kept, 157 testable, 151 queued as probes, 145 with a probe verdict.
+854 judged over 60 harvest days, 562 kept, 158 testable, 152 queued as probes, 145 with a probe verdict.
 
 ## Kept
 
 | id | date | source | what | lens | interest | testable | probe |
 |---|---|---|---|---|---|---|---|
+| H-0853 | 2026-12-19 | github | [xzx34/PaperDraw: PaperDraw is a harness for drawing the figures and tables of research pap](https://github.com/xzx34/PaperDraw) | mechanism | tools-for-strangers | no: It runs through a coding agent with model calls, so there is |  |
+| H-0852 | 2026-12-19 | hn | [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler) (intel) | mechanism | open-data | no: It needs tens of gigabytes of dumps and torrent downloads, a |  |
+| H-0851 | 2026-12-19 | vault | [Pay-per-view clipping through Content Rewards]() | mechanism | tools-for-strangers | no: It needs a platform account, social accounts and real campai |  |
+| H-0849 | 2026-12-19 | arxiv | [TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identifica](https://arxiv.org/abs/2612.29210) | mechanism | mechanism-hunting | no: It needs the large BIOSCAN-5M dataset and a multimodal model |  |
+| H-0848 | 2026-12-19 | github | [TiElixir/blender-anything: Film a place on your phone, get it back in Blender at real size](https://github.com/TiElixir/blender-anything) | mechanism | tools-for-strangers | no: It needs Blender 5 as a binary download and a model to drive |  |
+| H-0846 | 2026-12-19 | vault | [the prompt itself](https://www.instagram.com/reel/DgPR-D-Pjna/) | mechanism | tools-for-strangers | no: The prompt text was never published, and judging its effect  |  |
+| H-0845 | 2026-12-19 | youtube | [Pump Fun Sniper Bot / How to Snipe Meme Coins Tutorial! / AI Solana Trading Bot!](https://www.youtube.com/watch?v=JtGOoGjPKTg) (intel) | mechanism | desk:grinder | no: The product needs a funded wallet and an unverified third-pa |  |
+| H-0844 | 2026-12-19 | arxiv | [Self-Induced Livelock in LLM Agent Harnesses](https://arxiv.org/abs/2612.29384) | mechanism | mechanism-hunting | yes | P-0608 |
+| H-0843 | 2026-12-19 | github | [nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & mo](https://github.com/nexu-io/opentv) | both | tools-for-strangers | no: It runs as a downloaded Electron app or a git/npm build, and |  |
+| H-0841 | 2026-12-19 | vault | [comment-to-DM lead magnet funnel](https://www.instagram.com/reel/DgPR-D-Pjna/) (intel) | mechanism | tools-for-strangers | no: It needs an Instagram business account and a messaging autom |  |
 | H-0838 | 2026-12-12 | vault | [fixed-cost partner delivery](https://www.youtube.com/watch?v=vuwrWztSlXo) | mechanism | tools-for-strangers | no: It is a pricing and subcontracting structure; no keyless run |  |
 | H-0836 | 2026-12-12 | arxiv | [Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Callin](https://arxiv.org/abs/2612.17231) | mechanism | tools-for-strangers | no: It needs the Qwen3-4B planner, the JEV verifier and a 27B mo |  |
 | H-0835 | 2026-12-12 | github | [papapitufo/atlas: Claude Code plugin: see a codebase as nested boxes, and what changed](https://github.com/papapitufo/atlas) | mechanism | tools-for-strangers | no: It is a Claude Code plugin installed from a marketplace and  |  |
@@ -566,6 +576,128 @@ A vault verdict on a vendor does not stop the mechanism being recorded; the lens
 | H-0001 | 2026-09-26 | hn | [Show HN: Make cursed fonts like Times New Bastard](https://bastardica.mitpit.com) | mechanism | tools-for-strangers | no: It is judged by visual appearance in a browser, not by a hea |  |
 
 ## Entries
+
+### H-0853 xzx34/PaperDraw: PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such a
+2026-12-19, github, https://github.com/xzx34/PaperDraw
+
+- **Mechanism:** A main conversation holds only the author's remarks and hands drawing to independent calls, each with a lean context: the paper body, a guide, reference figures and remarks. Four artists from possibly different model families draw the same figure in parallel, a human picks one, then a proofreading call checks facts and the figure is installed in the LaTeX source. Experiment figures are planned together so chart types do not repeat.
+- **Claim:** Agents redraw paper figures and tables, shown by redrawing Figure 1 of Attention Is All You Need from its LaTeX source.
+- **Testable:** no. It runs through a coding agent with model calls, so there is no keyless slice, and it installs by git clone. Needs: A coding agent account and the repo.
+- **Idea on its own:** sound. Parallel independent drafts with a human choosing and a short-context proofreader is a sound pattern for any design output.
+- **How it would be done:** Give each sub-agent only the brief, reference images and remarks, and have each write a figure as SVG or matplotlib code. Render all four side by side, let a person pick, then run one proofreading call for factual errors. The same loop can serve charts for Field Notes. A person still judges taste.
+- **Stack already covers:** Claude Code with skills and sub-agents, Gemini (stills)
+- **To fetch:** PaperDraw https://github.com/xzx34/PaperDraw (The harness, guides and reference figures)
+- **Field Notes line:** PaperDraw has four model artists draw the same paper figure in parallel, then a human picks one, which is then proofread and installed in the LaTeX.
+
+### H-0852 Swarmholler: Search Anna's Archive and other book and paper catalogs offline
+2026-12-19, hn, https://github.com/emberian/swarmholler
+
+- **Mechanism:** It builds SQLite indexes from catalogue database dumps of a shadow library, searchable offline from a browser or terminal. For a chosen file it finds which torrent holds it, fetches only the needed pieces and checks the result against the catalogue hash. For papers with a DOI it can look for an open-access PDF through OpenAlex. Comments note that overlapping collections return duplicate hits and that the underlying archive is under legal pressure.
+- **Claim:** A local search engine for books and papers that works offline and verifies downloads against catalogue hashes.
+- **Testable:** no. It needs tens of gigabytes of dumps and torrent downloads, and the catalogue source is a contested copyright archive. Needs: Large catalogue dumps and a torrent client.
+- **Idea on its own:** sound. Local full-text indexes over bulk metadata dumps with hash verification are a good pattern, whatever catalogue they are pointed at.
+- **How it would be done:** Download a metadata dump, load it into SQLite with an FTS index, and merge duplicates by ISBN or DOI. For retrieval, look up the file's hash and fetch from a source that is lawful to use. The same recipe suits OpenAlex or Crossref dumps for papers. Proteus should use only open catalogues, not the archive.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** OpenAlex data snapshot https://docs.openalex.org/download-all-data/openalex-snapshot (A lawful open catalogue to build the same local index on)
+- **Field Notes line:** Swarmholler turns shadow-library catalogue dumps into a local SQLite search and verifies torrent pieces by hash; the same trick works on lawful open catalogues.
+
+### H-0851 Pay-per-view clipping through Content Rewards
+2026-12-19, vault, 
+
+- **Mechanism:** A brand or creator posts a campaign with a pay rate per thousand views and source footage. Clippers cut short vertical clips, post them from their own accounts and submit the links, and the platform reads view counts from the social networks' public counters and pays out above a threshold. Brands pay for reach, the platform takes a cut, and fraud controls look for botted views and reposted duplicates.
+- **Claim:** Clippers earn per view on creator content, with the kit's income claims of about 3k in a week left unevidenced.
+- **Testable:** no. It needs a platform account, social accounts and real campaigns, so nothing can be run keyless. Needs: A Content Rewards or similar platform account and posting accounts.
+- **Idea on its own:** needs-a-run. The payment mechanism is real, but the earnings depend on campaign supply and per-thousand rates that the kit does not show.
+- **How it would be done:** Pick open campaigns and note their rates, source footage rules and payout thresholds. Cut clips with HyperFrames and captions, post from a fresh account and submit links. Track views per clip against hours spent to get a pounds-per-hour figure over a few weeks. A person does the hook choice and moment selection, which scripts do poorly.
+- **Stack already covers:** HyperFrames (video compose, captions, render), Claude Code with skills and sub-agents, A keyless YouTube search, oEmbed and transcript pipeline, Local transcription
+- **Missing:** A live campaign list with rates and a record of real payouts.
+- **Field Notes line:** Pay-per-view clipping pays clippers a rate per thousand views on cut-down creator footage, and the platform's fraud checks decide what actually counts.
+
+### H-0849 TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery
+2026-12-19, arxiv, https://arxiv.org/abs/2612.29210
+
+- **Mechanism:** An LLM agent identifies insect specimens from an image, a DNA barcode or both, retrieving reference evidence step by step with tools and answering at the most specific taxonomic rank the evidence supports. A second loop records each harness version, its traces and scores in a history graph and rewrites the tools and skills, then evaluates them again. It is tested on BIOSCAN-Nova, built from BIOSCAN-5M.
+- **Claim:** Highest joint identification and discovery score on BIOSCAN-Nova for both image and DNA queries.
+- **Testable:** no. It needs the large BIOSCAN-5M dataset and a multimodal model, and no code is given in the abstract. Needs: BIOSCAN-5M data and a multimodal model.
+- **Idea on its own:** needs-a-run. Harness self-improvement against a scored benchmark is plausible, but the abstract gives no margin over baselines.
+- **How it would be done:** Build a tool set for retrieval over image and DNA embeddings, run the agent on a benchmark split, store each harness version with its traces and scores, and have a second agent propose edits scored on held-out samples. The same loop could be applied to any task with a cheap automatic score.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** BIOSCAN-5M https://github.com/bioscan-ml/BIOSCAN-5M (The dataset the benchmark is built on)
+- **Missing:** The paper's code and a multimodal model budget.
+- **Field Notes line:** TriLoupe lets an agent rewrite its own species-identification tools from a graph of past runs, and answers at the finest taxonomic rank it can support.
+
+### H-0848 TiElixir/blender-anything: Film a place on your phone, get it back in Blender at real size. An agent skill that measures
+2026-12-19, github, https://github.com/TiElixir/blender-anything
+
+- **Mechanism:** An agent skill plus Python scripts extract frames from a phone video with ffmpeg, solve the camera path with structure-from-motion style tracking, then build walls, floor and objects in Blender at metric scale from one known size such as a tile. It cross-checks against optional extra data: a robot vacuum's floor plan screenshot (5 cm grid) or a LiDAR scan. Each object is labelled measured, estimated or guessed with an error in centimetres.
+- **Claim:** A phone video becomes an editable Blender scene at real size, with a wall angle within about 1 degree of the vacuum map and scale within about 5% of the tiles.
+- **Testable:** no. It needs Blender 5 as a binary download and a model to drive the skill, so there is no pure PyPI slice that answers the question. Needs: Blender 5 install and a model account.
+- **Idea on its own:** sound. Scaling from one known size and cross-checking against an independent map is good practice, and it labels what it guessed.
+- **How it would be done:** Film the room slowly, pick frames with ffmpeg, mark a known length, and let the scripts solve the camera and fit planes. The agent then builds the Blender scene and compares wall angles to the vacuum map. The one job no script covers is judging whether guessed objects look right, which a person checks by eye.
+- **Stack already covers:** Claude Code with skills and sub-agents, HyperFrames (video compose, captions, render)
+- **To fetch:** blender-anything https://github.com/TiElixir/blender-anything (The skill and scripts); Blender https://www.blender.org/download/ (Needed to build the scene)
+- **Field Notes line:** A Claude Code skill rebuilds a filmed room in Blender at real size and uses a robot vacuum's map as an independent check on wall angles and scale.
+
+### H-0846 the prompt itself
+2026-12-19, vault, https://www.instagram.com/reel/DgPR-D-Pjna/
+
+- **Mechanism:** The prompt is a block of standing rules pasted into project or system instructions that makes the model cite evidence for claims, verify before saying done and output complete files rather than fragments. It works by raising the cost of lazy shortcuts through explicit checks, not by bypassing safeguards, so calling it a jailbreak is clickbait. The text was never shown in the reel, only offered by DM.
+- **Claim:** A prompt that makes Opus 5.5 enforce evidence and complete code.
+- **Testable:** no. The prompt text was never published, and judging its effect needs model answers, which is not keyless here since there is no local LLM. Needs: The actual prompt text and a model account.
+- **Idea on its own:** needs-a-run. Verification rules in a system prompt usually help, but the gain has to be measured on a fixed task set.
+- **How it would be done:** Write the rules plainly: quote the line or output that proves each claim, run the check before reporting done, return full files. Take 20 fixed coding tasks, run each with and without the rules and score completeness and false 'done' claims by a script that runs the tests. The prompt can also be rebuilt from the rules themselves, so nobody needs the DM.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **Missing:** A fixed task set with automated pass checks.
+- **Field Notes line:** The 'Opus jailbreak' reel is a verification-rules prompt, not a jailbreak: cite evidence, check before claiming done, return whole files.
+
+### H-0845 Pump Fun Sniper Bot / How to Snipe Meme Coins Tutorial! / AI Solana Trading Bot!
+2026-12-19, youtube, https://www.youtube.com/watch?v=JtGOoGjPKTg
+
+- **Mechanism:** A sniper bot subscribes to new token creation events on pump.fun, runs filters (honeypot and rug checks, sometimes an LLM opinion) and submits a buy in the first blocks with a set slippage, take-profit and stop-loss. Prices come from the bonding curve, so early buyers move the price themselves. The video is a promotion of a hosted terminal that asks the viewer to connect a wallet and deposit SOL, with a rising P&L graph shown on screen and no verifiable record.
+- **Claim:** The tool shows 61 trades, a 76% win rate and +6.985 SOL in one session.
+- **Testable:** no. The product needs a funded wallet and an unverified third-party terminal, and nothing keyless can reproduce its result. Needs: A funded Solana wallet and the vendor terminal.
+- **Idea on its own:** unsound. A single self-reported session on the vendor's own dashboard is not evidence, and snipers compete on latency against the same launches.
+- **How it would be done:** The honest version of the idea is a paper desk that listens to new-pool events, applies safety filters and logs hypothetical fills with latency, which the Grinder already does. Real execution would need a Solana RPC with low latency and a funded burner wallet, and the edge is whether filter-passing launches beat random ones after fees. No person is needed beyond reviewing the log.
+- **Stack already covers:** GeckoTerminal, DexScreener and rugcheck readers and a Solana paper desk (the Grinder), launchd long-running pollers
+- **Missing:** Any audited record of the vendor's win rate.
+- **Field Notes line:** A pump.fun sniper tutorial shows a green P&L from one session; the screen is a vendor demo with no audit trail and the same pattern fronts wallet-draining sites.
+
+### H-0844 Self-Induced Livelock in LLM Agent Harnesses
+2026-12-19, arxiv, https://arxiv.org/abs/2612.29384
+
+- **Mechanism:** Agent harnesses compact old messages into a summary to fit the context window. If the files the model needs together exceed what fits beside the summary, reading one file triggers a compaction that drops another, and the agent cycles forever. The authors replace the model with a script that reads missing files and acts once they are all present, then predict from harness code and request sizes which file counts and sizes loop. A monitor that watches for new text from unseen tool calls, or new tool and argument combinations, halts loops.
+- **Claim:** Predictions matched 60 of 62 outcomes, loops reproduced in six harnesses, and the monitor stopped all 48 loops while cutting loop tokens by 86.8% to 99.8%.
+- **Testable:** yes. In a pure-Python toy harness with a fixed context budget, does a script that needs N files loop exactly when files plus summary exceed the budget, and does a novelty monitor stop it? Queued as P-0608.
+- **Idea on its own:** sound. The arithmetic of summary plus working set against a budget is simple and checkable without any model.
+- **How it would be done:** Write a small harness in Python with a token budget, a compaction step that keeps a summary and the newest items, and a scripted agent that reads files until all are present. Sweep file count and size, record which settings finish, and compare with a closed-form prediction. Add the novelty monitor and count tokens saved. Then the same check can be applied to Proteus's own run harness and its compaction behaviour.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** Self-Induced Livelock in LLM Agent Harnesses https://arxiv.org/abs/2612.29384 (The paper with the prediction model and monitor design)
+- **Field Notes line:** Agent harnesses can trap themselves: compacting context drops the file just read, so the agent re-reads forever, and a repeat-detector stops it.
+
+### H-0843 nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-cl
+2026-12-19, github, https://github.com/nexu-io/opentv
+
+- **Mechanism:** An Electron desktop app keeps projects as plain local folders and exposes 49 headless MCP tools, so a coding agent can drive script breakdown, a node-graph canvas, keyframe and video generation, lip-sync and FFmpeg mastering. The actual generation calls go to third-party video and image model APIs, either bring-your-own-key or the project's paid gateway. Templates are saved graphs that swap cast, style, voice and language.
+- **Claim:** 210+ remixable short-drama workflows at about a tenth of normal AI video cost, 49 MCP tools, 1,617 stars in five days.
+- **Testable:** no. It runs as a downloaded Electron app or a git/npm build, and every generation step needs a paid model key. Needs: Video model API keys or the vendor's paid plan.
+- **Idea on its own:** needs-a-run. Exposing a video pipeline as MCP tools is sound, but the one-tenth cost figure is a marketing claim to check against real per-clip prices.
+- **How it would be done:** Install the desktop app, point it at model keys, and register its MCP server with Claude Code. The agent writes a script, splits it into shots, calls the generation nodes and lets FFmpeg assemble the cut. Localisation adds a dubbing and subtitle pass per language. A hired editor would still check continuity and face consistency, which the tools do not guarantee.
+- **Stack already covers:** Claude Code with skills and sub-agents, HyperFrames (video compose, captions, render), ElevenLabs (voice), Gemini (stills)
+- **To fetch:** OpenTV https://github.com/nexu-io/opentv (The MCP-driven short drama workspace itself)
+- **Missing:** Video generation credits and someone to judge shot-to-shot continuity.
+- **Field Notes line:** OpenTV wraps AI video production in 49 MCP tools so a coding agent can run a whole short drama, but the savings claim rests on paid model APIs.
+
+### H-0841 comment-to-DM lead magnet funnel
+2026-12-19, vault, https://www.instagram.com/reel/DgPR-D-Pjna/
+
+- **Mechanism:** A creator posts a reel promising a gated asset (here a prompt) and tells viewers to comment a keyword. An auto-responder tool watches comments on that post through the platform's messaging API, matches the keyword and sends a DM with the asset or a link. The comment lifts the post in the ranking, and the DM step collects a follower or an email. Platforms limit this with API rate caps, spam classifiers on repeated identical DMs and reports.
+- **Claim:** Comment a keyword on the reel and the prompt arrives by DM.
+- **Testable:** no. It needs an Instagram business account and a messaging automation login, and nothing public can be run keyless. Needs: An Instagram business account and an automation tool account.
+- **Idea on its own:** sound. Gating an asset behind a comment is a standard engagement-capture loop that works until DM limits and spam filters bite.
+- **How it would be done:** The creator makes a short reel with a clear hook and a named keyword. A comment-trigger tool (an Instagram Graph API app or a hosted auto-DM service) is pointed at the post with a keyword list and a reply template. The tool sends the DM and often a public reply, and logs the commenter. The asset is a file or page hosted anywhere. A hired person would write the hooks and check replies for real questions the script cannot answer.
+- **Stack already covers:** Claude Code with skills and sub-agents, HyperFrames (video compose, captions, render)
+- **Missing:** A business-verified Instagram account with Graph API messaging access.
+- **Field Notes line:** A comment-for-DM funnel trades a keyword comment for a gated file, boosting reach and capturing followers, and platforms throttle it through DM rate caps.
 
 ### H-0838 fixed-cost partner delivery
 2026-12-12, vault, https://www.youtube.com/watch?v=vuwrWztSlXo
@@ -7119,6 +7251,9 @@ is what its side decided about the vendor or Luke's time; the idea column is thi
 
 | id | date | theme | vault said | idea | testable | probe |
 |---|---|---|---|---|---|---|
+| H-0851 | 2026-12-19 | Pay-per-view clipping through Content Rewards | dead | needs-a-run | no |  |
+| H-0846 | 2026-12-19 | the prompt itself | dead | needs-a-run | no |  |
+| H-0841 | 2026-12-19 | comment-to-DM lead magnet funnel | intel | sound | no |  |
 | H-0838 | 2026-12-12 | fixed-cost partner delivery | open | needs-a-run | no |  |
 | H-0833 | 2026-12-12 | value dashboard as churn killer | open | needs-a-run | no |  |
 | H-0827 | 2026-12-12 | low-ticket subscription offer next to the agency line | open | needs-a-run | no |  |
@@ -7301,6 +7436,12 @@ for a ran-it night: install it in `sandbox/`, run it, write the verdict.
 
 | id | date | tool | why | from | status |
 |---|---|---|---|---|---|
+| T-0478 | 2026-12-19 | [PaperDraw](https://github.com/xzx34/PaperDraw) | The harness, guides and reference figures | H-0853 (xzx34/PaperDraw: PaperDraw is a harness for drawin) | shelf |
+| T-0477 | 2026-12-19 | [OpenAlex data snapshot](https://docs.openalex.org/download-all-data/openalex-snapshot) | A lawful open catalogue to build the same local index on | H-0852 (Swarmholler: Search Anna's Archive and other book ) | shelf |
+| T-0476 | 2026-12-19 | [BIOSCAN-5M](https://github.com/bioscan-ml/BIOSCAN-5M) | The dataset the benchmark is built on | H-0849 (TriLoupe: A Self-Evolving Multimodal Reasoning Age) | shelf |
+| T-0475 | 2026-12-19 | [blender-anything](https://github.com/TiElixir/blender-anything) | The skill and scripts | H-0848 (TiElixir/blender-anything: Film a place on your ph) | shelf |
+| T-0474 | 2026-12-19 | [Self-Induced Livelock in LLM Agent Harnesses](https://arxiv.org/abs/2612.29384) | The paper with the prediction model and monitor design | H-0844 (Self-Induced Livelock in LLM Agent Harnesses) | shelf |
+| T-0473 | 2026-12-19 | [OpenTV](https://github.com/nexu-io/opentv) | The MCP-driven short drama workspace itself | H-0843 (nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV a) | shelf |
 | T-0472 | 2026-12-12 | [Berkeley Function Calling Leaderboard](https://github.com/ShishirPatil/gorilla) | Public BFCL benchmark the paper evaluates on. | H-0836 (Typed Plans, Lightweight Judges: Rethinking Repres) | shelf |
 | T-0471 | 2026-12-12 | [atlas](https://github.com/papapitufo/atlas) | Source of the builder and the per-turn hook. | H-0835 (papapitufo/atlas: Claude Code plugin: see a codeba) | shelf |
 | T-0470 | 2026-12-12 | [Anthropic alignment blog post](https://alignment.anthropic.com/2026/pretraining-misalignment/) | Primary source for the design and numbers. | H-0834 (Pretraining data can play a large role in misalign) | shelf |
@@ -7778,6 +7919,10 @@ for a ran-it night: install it in `sandbox/`, run it, write the verdict.
 
 | id | date | source | what | why |
 |---|---|---|---|---|
+| H-0854 | 2026-12-19 | youtube | [Chess bots  #edit #mittens #goatfish #stockfish #leela #chess #fyp #chessedit  #](https://www.youtube.com/watch?v=UCy39-k26R8) | Transcripts disabled and the title is a tag list for a chess edit, so there is no mechanism to judge. |
+| H-0850 | 2026-12-19 | youtube | [🚨 MOT RULES JUST CHANGED! Every UK Driver MUST CHECK Before Their Next Test!](https://www.youtube.com/watch?v=rMWLYSowV-Q) | Generic news-style summary of MOT rule changes with no mechanism or data source. |
+| H-0847 | 2026-12-19 | hn | [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901) | One user's anecdote about LinkedIn hiding service requests after payment, with no mechanism shown. |
+| H-0842 | 2026-12-19 | hn | [Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353) | A single user's anecdote about a bio safeguard flag, with no mechanism published. |
 | H-0840 | 2026-12-12 | github | [Jaksenc/icon-design: One icon skill for Claude Code, Codex, and Cursor. Match yo](https://github.com/Jaksenc/icon-design) | A prompt-and-checklist skill for icons; the brief shows no mechanism beyond checking renders at small sizes. |
 | H-0839 | 2026-12-12 | hn | [Ask HN: Why doesn't Anthropic ship a software factory?](https://news.ycombinator.com/item?id=50859956) | An opinion thread asking why a vendor has not shipped a product, with no mechanism in the body or comments. |
 | H-0837 | 2026-12-12 | awesome | [samber/cc-skills-golang (new in awesome-claude-code)](https://github.com/samber/cc-skills-golang) | A set of Go instruction skills with no new mechanism beyond loading prompts on demand. |
