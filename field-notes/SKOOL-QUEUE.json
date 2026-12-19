@@ -1525,7 +1525,7 @@
    "track": 12,
    "title": "Chatbot Challenge: lesson videos for the niche challenges and ad hoc builds (35)",
    "model": "haiku",
-   "status": "queued",
+   "status": "read",
    "files": [
     "field-notes/skool/transcripts/chatbot-lesson-3-day-roofing-agency-challenge-day-1-recap-building-the-foun.txt",
     "field-notes/skool/transcripts/chatbot-lesson-ad-hoc-builds-tools-demos-more-a-power-wheels-party-bot-w-ja.txt",
@@ -1537,27 +1537,35 @@
     "field-notes/skool/transcripts/chatbot-lesson-ad-hoc-builds-tools-demos-more-window-cleaning-service-quote.txt",
     "field-notes/skool/transcripts/chatbot-lesson-voice-make-ghl-chat-vapi-make-ghl-closebot.txt"
    ],
-   "why": "Title-and-opening triage; mark the two or three worth a full read. Goal line: Luke's joins from the 13 Nov directory scan (field-notes/SKOOL-DIRECTORY-2026-11-13.md) picked this room for the frameworks gap on voice and chat bots for home-service trades, Neptune's own clients. The frameworks index has AI automation and Database reactivation; judge what is new against them, what repeats them with more examples, and what is pointed at the locked Agency-in-a-Box (GHL + Assistable) and AI Masterclasses. Judge the mechanism, not the vendor; UK PECR and GDPR apply to any SMS or cold contact step. Pulled 5 Dec 2026."
+   "why": "Title-and-opening triage; mark the two or three worth a full read. Goal line: Luke's joins from the 13 Nov directory scan (field-notes/SKOOL-DIRECTORY-2026-11-13.md) picked this room for the frameworks gap on voice and chat bots for home-service trades, Neptune's own clients. The frameworks index has AI automation and Database reactivation; judge what is new against them, what repeats them with more examples, and what is pointed at the locked Agency-in-a-Box (GHL + Assistable) and AI Masterclasses. Judge the mechanism, not the vendor; UK PECR and GDPR apply to any SMS or cold contact step. Pulled 5 Dec 2026.",
+   "assigned": "2026-12-17",
+   "tries": 1,
+   "verdict": "PARK",
+   "digest": "state/agents/skool/2026-12-17-S-69.md"
   },
   {
    "id": "S-70",
    "track": 12,
    "title": "Skool Growth Accelerator (Mete Olmez): Start Here and the owner's 306 feed posts (about 30k words)",
    "model": "sonnet",
-   "status": "queued",
+   "status": "read",
    "files": [
     "field-notes/skool/growthacc-01-start-here.md",
     "field-notes/skool/growthacc-posts-owner.md",
     "field-notes/skool/growthacc-posts-members.md"
    ],
-   "why": "Only Start Here is open; the rest is level-locked, so the owner's posts are the room. Member posts are trimmed; skim for the question mix. Goal line: the planned Skool community (the Launch a Skool framework, built from Launch Lab, Magnetic Memberships and Grow Your Skool). Judge what this room adds against that framework: growth tactics with numbers, what the owner answers most, and what points at the level-locked courses (Level 2, Level 3, Legacy resources). Pulled 5 Dec 2026."
+   "why": "Only Start Here is open; the rest is level-locked, so the owner's posts are the room. Member posts are trimmed; skim for the question mix. Goal line: the planned Skool community (the Launch a Skool framework, built from Launch Lab, Magnetic Memberships and Grow Your Skool). Judge what this room adds against that framework: growth tactics with numbers, what the owner answers most, and what points at the level-locked courses (Level 2, Level 3, Legacy resources). Pulled 5 Dec 2026.",
+   "assigned": "2026-12-17",
+   "tries": 1,
+   "verdict": "SKIP",
+   "digest": "state/agents/skool/2026-12-17-S-70.md"
   },
   {
    "id": "S-71",
    "track": 12,
    "title": "Skool Growth Accelerator: the videos in the owner's posts (11)",
    "model": "haiku",
-   "status": "queued",
+   "status": "read",
    "files": [
     "field-notes/skool/transcripts/growthacc-post-2025-06-12-videos-are-back.txt",
     "field-notes/skool/transcripts/growthacc-post-2025-06-25-new-video-the-biggest-lie-about-habits.txt",
@@ -1571,7 +1579,11 @@
     "field-notes/skool/transcripts/growthacc-post-2026-09-02-funniest-video-i-ve-seen-all-day.txt",
     "field-notes/skool/transcripts/growthacc-post-2026-10-28-mete-da-pianist.txt"
    ],
-   "why": "Title-and-opening triage of the videos the owner posts link to. Goal line: the planned Skool community (the Launch a Skool framework, built from Launch Lab, Magnetic Memberships and Grow Your Skool). Judge what this room adds against that framework: growth tactics with numbers, what the owner answers most, and what points at the level-locked courses (Level 2, Level 3, Legacy resources). Pulled 5 Dec 2026."
+   "why": "Title-and-opening triage of the videos the owner posts link to. Goal line: the planned Skool community (the Launch a Skool framework, built from Launch Lab, Magnetic Memberships and Grow Your Skool). Judge what this room adds against that framework: growth tactics with numbers, what the owner answers most, and what points at the level-locked courses (Level 2, Level 3, Legacy resources). Pulled 5 Dec 2026.",
+   "assigned": "2026-12-19",
+   "tries": 1,
+   "verdict": "PARK",
+   "digest": "state/agents/skool/2026-12-19-S-71.md"
   }
  ]
 }
