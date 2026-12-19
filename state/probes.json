@@ -1,5 +1,5 @@
 {
- "next_id": 610,
+ "next_id": 611,
  "items": [
   {
    "id": "P-0001",
@@ -15465,6 +15465,28 @@
    ],
    "minutes": 2,
    "calls": 6,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0610",
+   "title": "E-021 and E-022 second forward week 14-18 Dec scored by session, not trade: above zero and above control, and how many sessions carry it?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-19",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-19T23:40:51+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-19T23:41:27+0000",
+   "note": "By session, E-021 and E-022 pass 14-18 Dec too: +0.542% and +0.310% a session v controls -0.025% and -0.039% (p 0.009, 0.071), 4 of 5 sessions up. Week one rode on 10 Dec alone (without it both about -0.045%); week two holds without its best day (+0.424%, +0.148%).",
+   "artefacts": [
+    "experiments/2026-12-19-P-0610"
+   ],
+   "minutes": 0,
+   "calls": 5,
    "denied": [],
    "luke": false
   }

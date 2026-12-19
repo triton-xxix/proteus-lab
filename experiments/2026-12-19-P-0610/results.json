@@ -1,0 +1,156 @@
+{
+ "weeks": {
+  "F1": [
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11"
+  ],
+  "F2": [
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18"
+  ]
+ },
+ "E-022": {
+  "rule": "ORB 15m, target 2R",
+  "F1": {
+   "sessions": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+   ],
+   "n": 56,
+   "trades_by_session": {
+    "2026-12-07": 10,
+    "2026-12-08": 11,
+    "2026-12-09": 12,
+    "2026-12-10": 11,
+    "2026-12-11": 12
+   },
+   "per_trade_mean_pct": 0.2763,
+   "total_pct": 15.474,
+   "session_mean_pct": 0.2736,
+   "session_means_pct": {
+    "2026-12-07": -0.1855,
+    "2026-12-08": -0.2278,
+    "2026-12-09": 0.1794,
+    "2026-12-10": 1.5427,
+    "2026-12-11": 0.0593
+   },
+   "sessions_positive": 3,
+   "session_mean_without_best_pct": -0.0436,
+   "best_session_pct": 1.5427,
+   "session_control_mean_pct": -0.032,
+   "p_by_session": 0.08,
+   "above_zero_and_control_by_session": true
+  },
+  "F2": {
+   "sessions": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "n": 59,
+   "trades_by_session": {
+    "2026-12-14": 11,
+    "2026-12-15": 12,
+    "2026-12-16": 12,
+    "2026-12-17": 12,
+    "2026-12-18": 12
+   },
+   "per_trade_mean_pct": 0.3079,
+   "total_pct": 18.167,
+   "session_mean_pct": 0.3103,
+   "session_means_pct": {
+    "2026-12-14": 0.4511,
+    "2026-12-15": 0.761,
+    "2026-12-16": -0.8937,
+    "2026-12-17": 0.96,
+    "2026-12-18": 0.2732
+   },
+   "sessions_positive": 4,
+   "session_mean_without_best_pct": 0.1479,
+   "best_session_pct": 0.96,
+   "session_control_mean_pct": -0.0388,
+   "p_by_session": 0.071,
+   "above_zero_and_control_by_session": true
+  }
+ },
+ "E-021": {
+  "rule": "ORB 30m, target 2R",
+  "F1": {
+   "sessions": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+   ],
+   "n": 53,
+   "trades_by_session": {
+    "2026-12-07": 10,
+    "2026-12-08": 9,
+    "2026-12-09": 12,
+    "2026-12-10": 11,
+    "2026-12-11": 11
+   },
+   "per_trade_mean_pct": 0.3501,
+   "total_pct": 18.554,
+   "session_mean_pct": 0.3274,
+   "session_means_pct": {
+    "2026-12-07": -0.1943,
+    "2026-12-08": -0.1807,
+    "2026-12-09": -0.0084,
+    "2026-12-10": 1.8192,
+    "2026-12-11": 0.2012
+   },
+   "sessions_positive": 2,
+   "session_mean_without_best_pct": -0.0456,
+   "best_session_pct": 1.8192,
+   "session_control_mean_pct": -0.029,
+   "p_by_session": 0.048,
+   "above_zero_and_control_by_session": true
+  },
+  "F2": {
+   "sessions": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "n": 55,
+   "trades_by_session": {
+    "2026-12-14": 10,
+    "2026-12-15": 12,
+    "2026-12-16": 12,
+    "2026-12-17": 10,
+    "2026-12-18": 11
+   },
+   "per_trade_mean_pct": 0.5097,
+   "total_pct": 28.034,
+   "session_mean_pct": 0.5418,
+   "session_means_pct": {
+    "2026-12-14": 0.8899,
+    "2026-12-15": 0.6475,
+    "2026-12-16": -0.5074,
+    "2026-12-17": 1.0142,
+    "2026-12-18": 0.6648
+   },
+   "sessions_positive": 4,
+   "session_mean_without_best_pct": 0.4237,
+   "best_session_pct": 1.0142,
+   "session_control_mean_pct": -0.0245,
+   "p_by_session": 0.009,
+   "above_zero_and_control_by_session": true
+  }
+ }
+}

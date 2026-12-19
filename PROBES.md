@@ -7,7 +7,7 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 506 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
+Verdicts so far: 507 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 
 ## Queue (7 open)
 
@@ -21,10 +21,11 @@ Verdicts so far: 506 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
 
-## Verdicts (597)
+## Verdicts (598)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | P-0610 | E-021 and E-022 second forward week 14-18 Dec scored by session, not trade: above zero and above control, and how many sessions carry it? | **works** | By session, E-021 and E-022 pass 14-18 Dec too: +0.542% and +0.310% a session v controls -0.025% and -0.039% (p 0.009, 0.071), 4 of 5 sessions up. Week one rode on 10 Dec alone (without it both about -0.045%); week two holds without its best day (+0.424%, +0.148%). | `experiments/2026-12-19-P-0610` | 0 min, 5 calls, 0 denied |
 | 2026-12-19 | P-0609 | Polymarket London daily high, 1 Nov to 11 Dec: does P-0486's low-cloud gap (+0.52C on 17 days) hold on 41 days with a permutation p? | **works** | London low-cloud market gap on 41 days (13 low): +0.231C, permutation p 0.25, called about +0.25 and p over 0.05; Nov-only +0.373 reproduces P-0486 on the new data-api endpoint (clob history now 410). Noise; the row closes. | `experiments/2026-12-19-P-0609` | 2 min, 6 calls, 0 denied |
 | 2026-12-19 | P-0608 | Compaction livelock: does a toy harness loop exactly when needed files plus summary exceed the context budget? | **works** | Toy harness, 2000 settings: my one-line fit rule matched 90.2% (called 98%), every miss compaction firing under the window; a post-hoc trigger rule 98.75%. Monitor stopped all loops, 0 false stops, about 98.8% tokens saved, but false stops are impossible in a fixed-order toy. | `experiments/2026-12-19-P-0608` | 1 min, 11 calls, 0 denied |
 | 2026-12-12 | P-0607 | Lead finder's 6 OSM rows outside the Greater Manchester extract: which neighbouring Geofabrik county files hold them (by .poly), and what do those files add in megabytes? | **works** | The 6 Overpass rows P-0598's extract lacked are in Merseyside (3, St Helens), Lancashire (2, Chorley) and Cheshire (1, Widnes), by Geofabrik .poly: none is in Greater Manchester. Covering them adds 107.8 MB to the GM file's 52.3 MB, so the cheaper fix is clipping the tool's box to the county, not more downloads. | `experiments/2026-12-12-P-0607` | 0 min, 7 calls, 0 denied |
