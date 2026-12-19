@@ -1,0 +1,215 @@
+{
+ "all": {
+  "pass": 9,
+  "weeks": 21,
+  "rate": 0.429,
+  "binom_p": 0.664
+ },
+ "by_week": {
+  "1": {
+   "pass": 6,
+   "weeks": 14,
+   "rate": 0.429,
+   "binom_p": 0.791
+  },
+  "2": {
+   "pass": 3,
+   "weeks": 6,
+   "rate": 0.5,
+   "binom_p": 1.0
+  },
+  "3": {
+   "pass": 0,
+   "weeks": 1,
+   "rate": 0.0,
+   "binom_p": 1.0
+  }
+ },
+ "by_family": {
+  "ORB": {
+   "pass": 5,
+   "weeks": 9,
+   "rate": 0.556,
+   "binom_p": 1.0
+  },
+  "VWAP": {
+   "pass": 1,
+   "weeks": 2,
+   "rate": 0.5,
+   "binom_p": 1.0
+  },
+  "direction": {
+   "pass": 2,
+   "weeks": 5,
+   "rate": 0.4,
+   "binom_p": 1.0
+  },
+  "gap": {
+   "pass": 1,
+   "weeks": 3,
+   "rate": 0.333,
+   "binom_p": 1.0
+  },
+  "reversion": {
+   "pass": 0,
+   "weeks": 2,
+   "rate": 0.0,
+   "binom_p": 0.5
+  }
+ },
+ "after_a_pass": {
+  "pass": 3,
+  "weeks": 7,
+  "rate": 0.429,
+  "binom_p": 1.0
+ },
+ "weeks": [
+  {
+   "due": "D-017",
+   "edge": "E-011",
+   "verdict": "FAIL",
+   "week": 1,
+   "family": "direction"
+  },
+  {
+   "due": "D-017",
+   "edge": "E-012",
+   "verdict": "FAIL",
+   "week": 1,
+   "family": "ORB"
+  },
+  {
+   "due": "D-019",
+   "edge": "E-013",
+   "verdict": "PASS",
+   "week": 1,
+   "family": "VWAP"
+  },
+  {
+   "due": "D-025",
+   "edge": "E-013",
+   "verdict": "FAIL",
+   "week": 2,
+   "family": "VWAP"
+  },
+  {
+   "due": "D-019",
+   "edge": "E-014",
+   "verdict": "PASS",
+   "week": 1,
+   "family": "ORB"
+  },
+  {
+   "due": "D-025",
+   "edge": "E-014",
+   "verdict": "FAIL",
+   "week": 2,
+   "family": "ORB"
+  },
+  {
+   "due": "D-021",
+   "edge": "E-015",
+   "verdict": "FAIL",
+   "week": 1,
+   "family": "ORB"
+  },
+  {
+   "due": "D-021",
+   "edge": "E-016",
+   "verdict": "PASS",
+   "week": 1,
+   "family": "direction"
+  },
+  {
+   "due": "D-025",
+   "edge": "E-016",
+   "verdict": "PASS",
+   "week": 2,
+   "family": "direction"
+  },
+  {
+   "due": "D-029",
+   "edge": "E-016",
+   "verdict": "FAIL",
+   "week": 3,
+   "family": "direction"
+  },
+  {
+   "due": "D-026",
+   "edge": "E-017",
+   "verdict": "FAIL",
+   "week": 1,
+   "family": "gap"
+  },
+  {
+   "due": "D-026",
+   "edge": "E-018",
+   "verdict": "FAIL",
+   "week": 1,
+   "family": "direction"
+  },
+  {
+   "due": "D-027",
+   "edge": "E-019",
+   "verdict": "FAIL",
+   "week": 1,
+   "family": "ORB"
+  },
+  {
+   "due": "D-031",
+   "edge": "E-020",
+   "verdict": "PASS",
+   "week": 1,
+   "family": "gap"
+  },
+  {
+   "due": "D-038",
+   "edge": "E-020",
+   "verdict": "FAIL",
+   "week": 2,
+   "family": "gap"
+  },
+  {
+   "due": "D-040",
+   "edge": "E-021",
+   "verdict": "PASS",
+   "week": 1,
+   "family": "ORB"
+  },
+  {
+   "due": "D-043",
+   "edge": "E-021",
+   "verdict": "PASS",
+   "week": 2,
+   "family": "ORB"
+  },
+  {
+   "due": "D-040",
+   "edge": "E-022",
+   "verdict": "PASS",
+   "week": 1,
+   "family": "ORB"
+  },
+  {
+   "due": "D-043",
+   "edge": "E-022",
+   "verdict": "PASS",
+   "week": 2,
+   "family": "ORB"
+  },
+  {
+   "due": "D-041",
+   "edge": "E-023",
+   "verdict": "FAIL",
+   "week": 1,
+   "family": "reversion"
+  },
+  {
+   "due": "D-041",
+   "edge": "E-024",
+   "verdict": "FAIL",
+   "week": 1,
+   "family": "reversion"
+  }
+ ]
+}

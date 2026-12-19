@@ -1,5 +1,5 @@
 {
- "next_id": 613,
+ "next_id": 614,
  "items": [
   {
    "id": "P-0001",
@@ -15531,6 +15531,28 @@
    ],
    "minutes": 0,
    "calls": 5,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0613",
+   "title": "Edge desk forward weeks recounted by script from DUE.md: pass rate against a coin (binomial p), by week number and rule family",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 15,
+   "added": "2026-12-19",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-19T23:44:15+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-19T23:44:54+0000",
+   "note": "Scripted recount from DUE.md matches the hand count: 9 passes in 21 forward weeks (43%), binomial p 0.66 against a coin; after a pass, 3 of 6. ORB best at 5 of 9, but 4 of those are E-021 and E-022, one bet twice. One parse bug fixed (D-031 named E-017).",
+   "artefacts": [
+    "experiments/2026-12-19-P-0613"
+   ],
+   "minutes": 0,
+   "calls": 6,
    "denied": [],
    "luke": false
   }
