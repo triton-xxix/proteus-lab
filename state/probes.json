@@ -1,5 +1,5 @@
 {
- "next_id": 612,
+ "next_id": 613,
  "items": [
   {
    "id": "P-0001",
@@ -15509,6 +15509,28 @@
    ],
    "minutes": 0,
    "calls": 6,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0612",
+   "title": "Hyperliquid vaults eleven weeks on: of the 236 open vaults over 10k on 3 Oct, how many are closed now, and has the closed and losing share moved?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-19",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-19T23:43:14+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-19T23:43:54+0000",
+   "note": "Hyperliquid vaults 3 Oct to 19 Dec: closed 67.3% to 68.2%, losing share of closed 71.0% both times (called both). Of the 236 funded open vaults, only 13 closed (called 15%), but 71% of the 223 still open lost ground, together -33.3M dollars; funded under water all-time 39% to 47%.",
+   "artefacts": [
+    "experiments/2026-12-19-P-0612"
+   ],
+   "minutes": 0,
+   "calls": 5,
    "denied": [],
    "luke": false
   }

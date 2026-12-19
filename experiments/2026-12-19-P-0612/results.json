@@ -1,0 +1,36 @@
+{
+ "pulled_utc": "2026-12-19T23:43:39Z",
+ "then_2026_10_03": {
+  "vaults": 9476,
+  "closed": 6379,
+  "closed_share": 0.6732,
+  "closed_negative_share_of_nonzero": 0.7095,
+  "closed_sum_pnl_usd": -24287010,
+  "funded_open": 236,
+  "funded_alltime_negative_share": 0.3941
+ },
+ "now": {
+  "vaults": 9482,
+  "closed": 6466,
+  "closed_share": 0.6819,
+  "closed_negative_share_of_nonzero": 0.71,
+  "closed_sum_pnl_usd": -24899682,
+  "funded_open": 192,
+  "funded_alltime_negative_share": 0.4688
+ },
+ "cohort_3oct_funded_open": 236,
+ "cohort_fate": {
+  "still_open": 223,
+  "closed": 13,
+  "missing": 0,
+  "still_open_ge_10k": 170
+ },
+ "cohort_closed_share": 0.0551,
+ "cohort_closed_tvl_then_usd": 993586,
+ "cohort_closed_alltime_negative": 10,
+ "cohort_closed_with_pnl": 13,
+ "cohort_open_pnl_change_positive_share": 0.2915,
+ "cohort_open_pnl_change_sum_usd": -33340358,
+ "born_since": 6,
+ "born_since_closed": 0
+}
