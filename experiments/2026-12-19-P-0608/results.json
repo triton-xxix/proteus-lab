@@ -1,0 +1,381 @@
+{
+ "n": 2000,
+ "modes": {
+  "grow": {
+   "outcomes": {
+    "done": 958,
+    "loop": 71,
+    "oversized": 971
+   },
+   "prediction_agrees": 1803,
+   "mismatches": [
+    {
+     "cfg": 3,
+     "pred_done": true,
+     "outcome": "oversized",
+     "turns": 88,
+     "need": 31647,
+     "W": 32000,
+     "Tc": 24002,
+     "K": 6333
+    },
+    {
+     "cfg": 8,
+     "pred_done": true,
+     "outcome": "oversized",
+     "turns": 69,
+     "need": 31356,
+     "W": 32000,
+     "Tc": 22161,
+     "K": 8187
+    },
+    {
+     "cfg": 14,
+     "pred_done": true,
+     "outcome": "oversized",
+     "turns": 138,
+     "need": 54053,
+     "W": 64000,
+     "Tc": 47110,
+     "K": 24077
+    },
+    {
+     "cfg": 67,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 31130,
+     "W": 32000,
+     "Tc": 19839,
+     "K": 5814
+    },
+    {
+     "cfg": 85,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 54418,
+     "W": 64000,
+     "Tc": 39455,
+     "K": 11547
+    },
+    {
+     "cfg": 92,
+     "pred_done": true,
+     "outcome": "oversized",
+     "turns": 262,
+     "need": 49469,
+     "W": 64000,
+     "Tc": 41141,
+     "K": 15483
+    },
+    {
+     "cfg": 99,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 59437,
+     "W": 64000,
+     "Tc": 43821,
+     "K": 13739
+    },
+    {
+     "cfg": 103,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 51445,
+     "W": 64000,
+     "Tc": 40743,
+     "K": 23771
+    },
+    {
+     "cfg": 128,
+     "pred_done": true,
+     "outcome": "oversized",
+     "turns": 24,
+     "need": 15278,
+     "W": 16000,
+     "Tc": 10949,
+     "K": 4755
+    },
+    {
+     "cfg": 145,
+     "pred_done": true,
+     "outcome": "oversized",
+     "turns": 85,
+     "need": 28579,
+     "W": 32000,
+     "Tc": 25500,
+     "K": 15555
+    },
+    {
+     "cfg": 173,
+     "pred_done": true,
+     "outcome": "oversized",
+     "turns": 281,
+     "need": 30313,
+     "W": 32000,
+     "Tc": 23442,
+     "K": 9135
+    },
+    {
+     "cfg": 194,
+     "pred_done": true,
+     "outcome": "oversized",
+     "turns": 229,
+     "need": 63500,
+     "W": 64000,
+     "Tc": 48033,
+     "K": 17322
+    },
+    {
+     "cfg": 195,
+     "pred_done": true,
+     "outcome": "oversized",
+     "turns": 133,
+     "need": 61413,
+     "W": 64000,
+     "Tc": 41494,
+     "K": 14382
+    },
+    {
+     "cfg": 221,
+     "pred_done": true,
+     "outcome": "oversized",
+     "turns": 174,
+     "need": 30185,
+     "W": 32000,
+     "Tc": 20643,
+     "K": 11381
+    },
+    {
+     "cfg": 232,
+     "pred_done": true,
+     "outcome": "oversized",
+     "turns": 34,
+     "need": 14382,
+     "W": 16000,
+     "Tc": 12187,
+     "K": 6368
+    }
+   ],
+   "monitor_by_patience": {
+    "1": {
+     "loops_stopped": 71,
+     "loops": 71,
+     "false_stops": 0,
+     "done": 958,
+     "saved_min": 0.9807,
+     "saved_median": 0.9882
+    },
+    "2": {
+     "loops_stopped": 71,
+     "loops": 71,
+     "false_stops": 0,
+     "done": 958,
+     "saved_min": 0.9785,
+     "saved_median": 0.9864
+    },
+    "3": {
+     "loops_stopped": 71,
+     "loops": 71,
+     "false_stops": 0,
+     "done": 958,
+     "saved_min": 0.9757,
+     "saved_median": 0.9835
+    }
+   }
+  },
+  "capped": {
+   "outcomes": {
+    "done": 958,
+    "loop": 957,
+    "oversized": 85
+   },
+   "prediction_agrees": 1803,
+   "mismatches": [
+    {
+     "cfg": 3,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 31647,
+     "W": 32000,
+     "Tc": 24002,
+     "K": 6333
+    },
+    {
+     "cfg": 8,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 31356,
+     "W": 32000,
+     "Tc": 22161,
+     "K": 8187
+    },
+    {
+     "cfg": 14,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 54053,
+     "W": 64000,
+     "Tc": 47110,
+     "K": 24077
+    },
+    {
+     "cfg": 67,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 31130,
+     "W": 32000,
+     "Tc": 19839,
+     "K": 5814
+    },
+    {
+     "cfg": 85,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 54418,
+     "W": 64000,
+     "Tc": 39455,
+     "K": 11547
+    },
+    {
+     "cfg": 92,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 49469,
+     "W": 64000,
+     "Tc": 41141,
+     "K": 15483
+    },
+    {
+     "cfg": 99,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 59437,
+     "W": 64000,
+     "Tc": 43821,
+     "K": 13739
+    },
+    {
+     "cfg": 103,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 51445,
+     "W": 64000,
+     "Tc": 40743,
+     "K": 23771
+    },
+    {
+     "cfg": 128,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 15278,
+     "W": 16000,
+     "Tc": 10949,
+     "K": 4755
+    },
+    {
+     "cfg": 145,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 28579,
+     "W": 32000,
+     "Tc": 25500,
+     "K": 15555
+    },
+    {
+     "cfg": 173,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 30313,
+     "W": 32000,
+     "Tc": 23442,
+     "K": 9135
+    },
+    {
+     "cfg": 194,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 63500,
+     "W": 64000,
+     "Tc": 48033,
+     "K": 17322
+    },
+    {
+     "cfg": 195,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 61413,
+     "W": 64000,
+     "Tc": 41494,
+     "K": 14382
+    },
+    {
+     "cfg": 221,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 30185,
+     "W": 32000,
+     "Tc": 20643,
+     "K": 11381
+    },
+    {
+     "cfg": 232,
+     "pred_done": true,
+     "outcome": "loop",
+     "turns": 300,
+     "need": 14382,
+     "W": 16000,
+     "Tc": 12187,
+     "K": 6368
+    }
+   ],
+   "monitor_by_patience": {
+    "1": {
+     "loops_stopped": 957,
+     "loops": 957,
+     "false_stops": 0,
+     "done": 958,
+     "saved_min": 0.9761,
+     "saved_median": 0.9887
+    },
+    "2": {
+     "loops_stopped": 957,
+     "loops": 957,
+     "false_stops": 0,
+     "done": 958,
+     "saved_min": 0.9738,
+     "saved_median": 0.9856
+    },
+    "3": {
+     "loops_stopped": 957,
+     "loops": 957,
+     "false_stops": 0,
+     "done": 958,
+     "saved_min": 0.9704,
+     "saved_median": 0.9822
+    }
+   }
+  }
+ },
+ "agree2": {
+  "grow": 1975,
+  "capped": 1975
+ }
+}
