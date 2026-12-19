@@ -1,5 +1,5 @@
 {
- "next_id": 614,
+ "next_id": 615,
  "items": [
   {
    "id": "P-0001",
@@ -15553,6 +15553,28 @@
    ],
    "minutes": 0,
    "calls": 6,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0614",
+   "title": "Skool About-page skill on 30 real groups from discovery page one: how many fail description over 150 words, a link on the About page, sentences over 20 words?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-19",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-19T23:45:47+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-19T23:47:34+0000",
+   "note": "30 real Skool groups from discovery page one: description over 150 words 0 of 30 (median 21), link in About 1 of 29, long sentences 0 of 29; called 10, 40 and 30 percent, all missed. Owner about line over 76 characters 14 of 30: the one scriptable check that bites on real pages.",
+   "artefacts": [
+    "experiments/2026-12-19-P-0614"
+   ],
+   "minutes": 1,
+   "calls": 12,
    "denied": [],
    "luke": false
   }

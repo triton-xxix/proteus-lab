@@ -1,0 +1,317 @@
+{
+ "groups": 30,
+ "about_read": 29,
+ "errors": [],
+ "about_keys": [
+  "lpDescription"
+ ],
+ "D1_desc_over_150": 0,
+ "D3_owner_bio_over_76": 14,
+ "owner_bio_found": 30,
+ "desc_words_median": 21,
+ "D10_link_in_about": 1,
+ "D12_avg_sentence_over_20": 0,
+ "median_about_words": 158,
+ "rows": [
+  {
+   "slug": "noeai-premium",
+   "desc_words": 28,
+   "owner_bio_chars": 58,
+   "about_key": "lpDescription",
+   "about_words": 148,
+   "sentences": 14,
+   "avg_sentence_words": 10.4,
+   "links": 0
+  },
+  {
+   "slug": "mattryder",
+   "desc_words": 22,
+   "owner_bio_chars": 146,
+   "about_key": "lpDescription",
+   "about_words": 177,
+   "sentences": 11,
+   "avg_sentence_words": 16.1,
+   "links": 0
+  },
+  {
+   "slug": "club-de-monetizacion-1765",
+   "desc_words": 21,
+   "owner_bio_chars": 146,
+   "about_key": "lpDescription",
+   "about_words": 114,
+   "sentences": 14,
+   "avg_sentence_words": 7.5,
+   "links": 0
+  },
+  {
+   "slug": "claudecodeclub",
+   "desc_words": 24,
+   "owner_bio_chars": 98,
+   "about_key": "lpDescription",
+   "about_words": 174,
+   "sentences": 26,
+   "avg_sentence_words": 6.5,
+   "links": 0
+  },
+  {
+   "slug": "aivideobootcamp",
+   "desc_words": 21,
+   "owner_bio_chars": 27,
+   "about_key": "lpDescription",
+   "about_words": 140,
+   "sentences": 18,
+   "avg_sentence_words": 7.6,
+   "links": 0
+  },
+  {
+   "slug": "imperio",
+   "desc_words": 15,
+   "owner_bio_chars": 105,
+   "about_key": "lpDescription",
+   "about_words": 119,
+   "sentences": 16,
+   "avg_sentence_words": 7.3,
+   "links": 0
+  },
+  {
+   "slug": "la-tribu-divisual",
+   "desc_words": 21,
+   "owner_bio_chars": 81,
+   "about_key": "lpDescription",
+   "about_words": 161,
+   "sentences": 15,
+   "avg_sentence_words": 10.7,
+   "links": 0
+  },
+  {
+   "slug": "godtierecom",
+   "desc_words": 22,
+   "owner_bio_chars": 91,
+   "about_key": "lpDescription",
+   "about_words": 162,
+   "sentences": 19,
+   "avg_sentence_words": 8.5,
+   "links": 0
+  },
+  {
+   "slug": "knox",
+   "desc_words": 22,
+   "owner_bio_chars": 85,
+   "about_key": "lpDescription",
+   "about_words": 184,
+   "sentences": 24,
+   "avg_sentence_words": 7.7,
+   "links": 0
+  },
+  {
+   "slug": "wholesailors",
+   "desc_words": 21,
+   "owner_bio_chars": 62,
+   "about_key": "lpDescription",
+   "about_words": 175,
+   "sentences": 19,
+   "avg_sentence_words": 9.0,
+   "links": 0
+  },
+  {
+   "slug": "agenticaiacademy",
+   "desc_words": 18,
+   "owner_bio_chars": 52,
+   "about_key": "lpDescription",
+   "about_words": 150,
+   "sentences": 16,
+   "avg_sentence_words": 9.1,
+   "links": 0
+  },
+  {
+   "slug": "adschool",
+   "desc_words": 21,
+   "owner_bio_chars": 67,
+   "about_key": "lpDescription",
+   "about_words": 147,
+   "sentences": 26,
+   "avg_sentence_words": 5.5,
+   "links": 0
+  },
+  {
+   "slug": "aisystems",
+   "desc_words": 25,
+   "owner_bio_chars": 19,
+   "about_key": "lpDescription",
+   "about_words": 158,
+   "sentences": 19,
+   "avg_sentence_words": 8.2,
+   "links": 0
+  },
+  {
+   "slug": "makerschool",
+   "desc_words": 27,
+   "owner_bio_chars": 114,
+   "about_key": "lpDescription",
+   "about_words": 175,
+   "sentences": 17,
+   "avg_sentence_words": 10.3,
+   "links": 0
+  },
+  {
+   "slug": "sbc",
+   "desc_words": 23,
+   "owner_bio_chars": 124,
+   "about_key": "lpDescription",
+   "about_words": 179,
+   "sentences": 17,
+   "avg_sentence_words": 10.4,
+   "links": 0
+  },
+  {
+   "slug": "genhq",
+   "desc_words": 19,
+   "owner_bio_chars": 20,
+   "about_key": "lpDescription",
+   "about_words": 164,
+   "sentences": 20,
+   "avg_sentence_words": 8.2,
+   "links": 0
+  },
+  {
+   "slug": "email-marketerz",
+   "desc_words": 21,
+   "owner_bio_chars": 50,
+   "about_key": "lpDescription",
+   "about_words": 155,
+   "sentences": 11,
+   "avg_sentence_words": 13.7,
+   "links": 0
+  },
+  {
+   "slug": "healthislooks",
+   "desc_words": 9,
+   "owner_bio_chars": 48,
+   "about_key": "lpDescription",
+   "about_words": 174,
+   "sentences": 14,
+   "avg_sentence_words": 12.4,
+   "links": 0
+  },
+  {
+   "slug": "aiautomationsbyjack",
+   "desc_words": 12,
+   "owner_bio_chars": 119,
+   "about_key": "lpDescription",
+   "about_words": 104,
+   "sentences": 18,
+   "avg_sentence_words": 5.4,
+   "links": 0
+  },
+  {
+   "slug": "adcreatorslab",
+   "desc_words": 20,
+   "owner_bio_chars": 76,
+   "about_key": "lpDescription",
+   "about_words": 137,
+   "sentences": 15,
+   "avg_sentence_words": 8.4,
+   "links": 0
+  },
+  {
+   "slug": "movement",
+   "desc_words": 22,
+   "owner_bio_chars": 14,
+   "about_key": "lpDescription",
+   "about_words": 145,
+   "sentences": 11,
+   "avg_sentence_words": 12.8,
+   "links": 0
+  },
+  {
+   "slug": "jhmacademy",
+   "desc_words": 16,
+   "owner_bio_chars": 27,
+   "about_key": "lpDescription",
+   "about_words": 160,
+   "sentences": 22,
+   "avg_sentence_words": 7.2,
+   "links": 0
+  },
+  {
+   "slug": "muzik-kampus",
+   "desc_words": 11,
+   "owner_bio_chars": 26,
+   "about_key": "lpDescription",
+   "about_words": 152,
+   "sentences": 22,
+   "avg_sentence_words": 6.5,
+   "links": 0
+  },
+  {
+   "slug": "generation-ia",
+   "desc_words": 29,
+   "owner_bio_chars": 110,
+   "about_key": "lpDescription",
+   "about_words": 189,
+   "sentences": 25,
+   "avg_sentence_words": 7.5,
+   "links": 0
+  },
+  {
+   "slug": "claudeforcoaches",
+   "desc_words": 16,
+   "owner_bio_chars": 110,
+   "about_key": "lpDescription",
+   "about_words": 147,
+   "sentences": 18,
+   "avg_sentence_words": 8.1,
+   "links": 0
+  },
+  {
+   "slug": "m97-9814",
+   "desc_words": 18,
+   "owner_bio_chars": 18,
+   "about_key": "lpDescription",
+   "about_words": 4,
+   "sentences": 1,
+   "avg_sentence_words": 4.0,
+   "links": 0
+  },
+  {
+   "slug": "the-c-network",
+   "desc_words": 22,
+   "owner_bio_chars": 2,
+   "about_key": "lpDescription",
+   "about_words": 162,
+   "sentences": 17,
+   "avg_sentence_words": 9.4,
+   "links": 5
+  },
+  {
+   "slug": "title-8-academy",
+   "desc_words": 18,
+   "owner_bio_chars": 145,
+   "about_key": "lpDescription",
+   "about_words": 174,
+   "sentences": 20,
+   "avg_sentence_words": 8.6,
+   "links": 0
+  },
+  {
+   "slug": "apex-crypto-community",
+   "desc_words": 27,
+   "owner_bio_chars": 134,
+   "about_key": "lpDescription",
+   "about_words": 157,
+   "sentences": 13,
+   "avg_sentence_words": 12.1,
+   "links": 0
+  },
+  {
+   "slug": "skateiq",
+   "desc_words": 6,
+   "owner_bio_chars": 20,
+   "about_key": "lpDescription",
+   "about_words": 111,
+   "sentences": 14,
+   "avg_sentence_words": 7.6,
+   "links": 0
+  }
+ ]
+}

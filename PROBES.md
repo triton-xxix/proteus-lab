@@ -7,7 +7,7 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 510 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
+Verdicts so far: 511 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 
 ## Queue (7 open)
 
@@ -21,10 +21,11 @@ Verdicts so far: 510 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
 
-## Verdicts (601)
+## Verdicts (602)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | P-0614 | Skool About-page skill on 30 real groups from discovery page one: how many fail description over 150 words, a link on the About page, sentences over 20 words? | **works** | 30 real Skool groups from discovery page one: description over 150 words 0 of 30 (median 21), link in About 1 of 29, long sentences 0 of 29; called 10, 40 and 30 percent, all missed. Owner about line over 76 characters 14 of 30: the one scriptable check that bites on real pages. | `experiments/2026-12-19-P-0614` | 1 min, 12 calls, 0 denied |
 | 2026-12-19 | P-0613 | Edge desk forward weeks recounted by script from DUE.md: pass rate against a coin (binomial p), by week number and rule family | **works** | Scripted recount from DUE.md matches the hand count: 9 passes in 21 forward weeks (43%), binomial p 0.66 against a coin; after a pass, 3 of 6. ORB best at 5 of 9, but 4 of those are E-021 and E-022, one bet twice. One parse bug fixed (D-031 named E-017). | `experiments/2026-12-19-P-0613` | 0 min, 6 calls, 0 denied |
 | 2026-12-19 | P-0612 | Hyperliquid vaults eleven weeks on: of the 236 open vaults over 10k on 3 Oct, how many are closed now, and has the closed and losing share moved? | **works** | Hyperliquid vaults 3 Oct to 19 Dec: closed 67.3% to 68.2%, losing share of closed 71.0% both times (called both). Of the 236 funded open vaults, only 13 closed (called 15%), but 71% of the 223 still open lost ground, together -33.3M dollars; funded under water all-time 39% to 47%. | `experiments/2026-12-19-P-0612` | 0 min, 5 calls, 0 denied |
 | 2026-12-19 | P-0611 | P-0608 toy with a random reading order and the paper's epoch governor: how many finishing runs need a re-read, and how many does the governor stop wrongly? | **works** | Random reading order, 6000 runs a mode: 5.8% (grow) and 10% (capped) of finishers needed a re-read. The paper's epoch governor stopped every loop at E=1 to 3 but wrongly stopped 2.2% and 5.1% of finishers at E=2 (called under 1%), 1.0% and 3.2% at E=3. | `experiments/2026-12-19-P-0611` | 0 min, 6 calls, 0 denied |
