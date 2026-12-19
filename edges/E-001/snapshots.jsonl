@@ -40,3 +40,81 @@
 {"at": "2026-12-15T17:16:56Z", "code": "22be6a6edc4a482987fb477e2d33b6da", "funding": "-0.0008596", "last": 0.0176, "ok": true, "ticker": "PNUT", "venue": "gate"}
 {"ask": 0.01771, "at": "2026-12-15T17:16:56Z", "bid": 0.01766, "code": "22be6a6edc4a482987fb477e2d33b6da", "ok": true, "ticker": "PNUT", "venue": "bitget"}
 {"at": "2026-12-15T17:16:56Z", "code": "22be6a6edc4a482987fb477e2d33b6da", "mid": 0.01758, "name": "PNUT", "ok": true, "ticker": "PNUT", "venue": "hyperliquid"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "PUNDIAI", "venue": "binance_usdtm"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "params error: symbol invalid", "ok": false, "ticker": "PUNDIAI", "venue": "bybit"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "PUNDIAI", "venue": "okx"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "PUNDIAI", "venue": "gate"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "PUNDIAI", "venue": "bitget"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "not in universe", "ok": false, "ticker": "PUNDIAI", "venue": "hyperliquid"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "XCX", "venue": "binance_usdtm"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "params error: symbol invalid", "ok": false, "ticker": "XCX", "venue": "bybit"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "XCX", "venue": "okx"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "XCX", "venue": "gate"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "XCX", "venue": "bitget"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "not in universe", "ok": false, "ticker": "XCX", "venue": "hyperliquid"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "OBT", "venue": "binance_usdtm"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "OK", "ok": false, "ticker": "OBT", "venue": "bybit"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "OBT", "venue": "okx"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "funding": "0.00005", "last": 0.00486, "ok": true, "ticker": "OBT", "venue": "gate"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "OBT", "venue": "bitget"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "not in universe", "ok": false, "ticker": "OBT", "venue": "hyperliquid"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "NS", "venue": "binance_usdtm"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "OK", "ok": false, "ticker": "NS", "venue": "bybit"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "NS", "venue": "okx"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "funding": "0.00005", "last": 0.1443, "ok": true, "ticker": "NS", "venue": "gate"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "NS", "venue": "bitget"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "not in universe", "ok": false, "ticker": "NS", "venue": "hyperliquid"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "DMC", "venue": "binance_usdtm"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "OK", "ok": false, "ticker": "DMC", "venue": "bybit"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "DMC", "venue": "okx"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "funding": "0.000012", "last": 0.001231, "ok": true, "ticker": "DMC", "venue": "gate"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "DMC", "venue": "bitget"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "not in universe", "ok": false, "ticker": "DMC", "venue": "hyperliquid"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "FLY", "venue": "binance_usdtm"}
+{"ask": 18.6, "at": "2026-12-18T09:32:57Z", "bid": 18.55, "code": "a543ea55453b49dc814182362a390471", "funding": "0", "oi_value": "145705.05", "ok": true, "ticker": "FLY", "venue": "bybit"}
+{"ask": 18.59, "at": "2026-12-18T09:32:57Z", "bid": 18.46, "code": "a543ea55453b49dc814182362a390471", "ok": true, "ticker": "FLY", "venue": "okx"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "funding": "0.00005", "last": 0.0849, "ok": true, "ticker": "FLY", "venue": "gate"}
+{"ask": 18.6, "at": "2026-12-18T09:32:57Z", "bid": 18.58, "code": "a543ea55453b49dc814182362a390471", "ok": true, "ticker": "FLY", "venue": "bitget"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "not in universe", "ok": false, "ticker": "FLY", "venue": "hyperliquid"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "GAIN", "venue": "binance_usdtm"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "params error: symbol invalid", "ok": false, "ticker": "GAIN", "venue": "bybit"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "GAIN", "venue": "okx"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "GAIN", "venue": "gate"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "GAIN", "venue": "bitget"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "not in universe", "ok": false, "ticker": "GAIN", "venue": "hyperliquid"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "LYN", "venue": "binance_usdtm"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "OK", "ok": false, "ticker": "LYN", "venue": "bybit"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "LYN", "venue": "okx"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "funding": "0.0000125", "last": 0.00348, "ok": true, "ticker": "LYN", "venue": "gate"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "LYN", "venue": "bitget"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "not in universe", "ok": false, "ticker": "LYN", "venue": "hyperliquid"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "MAT", "venue": "binance_usdtm"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "params error: symbol invalid", "ok": false, "ticker": "MAT", "venue": "bybit"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "MAT", "venue": "okx"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "funding": "0.00005", "last": 0.986, "ok": true, "ticker": "MAT", "venue": "gate"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "MAT", "venue": "bitget"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "not in universe", "ok": false, "ticker": "MAT", "venue": "hyperliquid"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "BABYSHARK", "venue": "binance_usdtm"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "params error: symbol invalid", "ok": false, "ticker": "BABYSHARK", "venue": "bybit"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "BABYSHARK", "venue": "okx"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "BABYSHARK", "venue": "gate"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "BABYSHARK", "venue": "bitget"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "not in universe", "ok": false, "ticker": "BABYSHARK", "venue": "hyperliquid"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "POP", "venue": "binance_usdtm"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "params error: symbol invalid", "ok": false, "ticker": "POP", "venue": "bybit"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "POP", "venue": "okx"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "POP", "venue": "gate"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "POP", "venue": "bitget"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "not in universe", "ok": false, "ticker": "POP", "venue": "hyperliquid"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "PIGGY", "venue": "binance_usdtm"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "OK", "ok": false, "ticker": "PIGGY", "venue": "bybit"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "PIGGY", "venue": "okx"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "funding": "0.000012", "last": 0.0268, "ok": true, "ticker": "PIGGY", "venue": "gate"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "PIGGY", "venue": "bitget"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "not in universe", "ok": false, "ticker": "PIGGY", "venue": "hyperliquid"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "NODE", "venue": "binance_usdtm"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "OK", "ok": false, "ticker": "NODE", "venue": "bybit"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.", "ok": false, "ticker": "NODE", "venue": "okx"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "funding": "0.00005", "last": 0.04064, "ok": true, "ticker": "NODE", "venue": "gate"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "NODE", "venue": "bitget"}
+{"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "not in universe", "ok": false, "ticker": "NODE", "venue": "hyperliquid"}

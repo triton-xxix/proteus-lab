@@ -1,0 +1,3118 @@
+{
+ "run_at": "2026-12-19T23:28:27+00:00",
+ "span": {
+  "stock_weeks": [
+   "2026-12-14 to 2026-12-18",
+   "2026-12-07 to 2026-12-11",
+   "2026-11-30 to 2026-12-04"
+  ],
+  "coin_weeks": [
+   "2026-12-12 to 2026-12-18",
+   "2026-12-05 to 2026-12-11",
+   "2026-11-28 to 2026-12-04"
+  ],
+  "stock_blocks": 11,
+  "coin_blocks": 4,
+  "stock_w1_sessions": [
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18"
+  ],
+  "coin_w1_days": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18"
+  ]
+ },
+ "rules": [
+  {
+   "kind": "stock",
+   "rule": "ORB 5m, target 1R",
+   "W1": {
+    "n": 60,
+    "total_pct": 1.241,
+    "mean_pct": 0.0207,
+    "win_pct": 61.7,
+    "control_mean_pct": -0.0066,
+    "p": 0.43
+   },
+   "W2": {
+    "n": 59,
+    "total_pct": -3.129,
+    "mean_pct": -0.053,
+    "win_pct": 55.9,
+    "control_mean_pct": -0.0257,
+    "p": 0.617
+   },
+   "W3": {
+    "n": 58,
+    "total_pct": 10.332,
+    "mean_pct": 0.1781,
+    "win_pct": 62.1,
+    "control_mean_pct": -0.0344,
+    "p": 0.047
+   },
+   "rungs": 1,
+   "pooled_W1_W3": {
+    "n": 177,
+    "total_pct": 8.444,
+    "mean_pct": 0.0477,
+    "win_pct": 59.9,
+    "control_mean_pct": -0.0366,
+    "p": 0.103
+   },
+   "blocks_positive": 4,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -1.87,
+    "QQQ": -2.94,
+    "IWM": 1.618,
+    "TSLA": 1.321,
+    "NVDA": 4.101,
+    "META": -0.152,
+    "AMD": -7.158,
+    "AAPL": 1.865,
+    "AMZN": 2.178,
+    "MSFT": -0.273,
+    "GOOGL": 4.837,
+    "NFLX": 4.917
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "ORB 5m, target 2R",
+   "W1": {
+    "n": 60,
+    "total_pct": 6.448,
+    "mean_pct": 0.1075,
+    "win_pct": 56.7,
+    "control_mean_pct": -0.0346,
+    "p": 0.25
+   },
+   "W2": {
+    "n": 59,
+    "total_pct": -5.053,
+    "mean_pct": -0.0856,
+    "win_pct": 40.7,
+    "control_mean_pct": -0.0269,
+    "p": 0.66
+   },
+   "W3": {
+    "n": 58,
+    "total_pct": 10.891,
+    "mean_pct": 0.1878,
+    "win_pct": 53.4,
+    "control_mean_pct": -0.0175,
+    "p": 0.157
+   },
+   "rungs": 1,
+   "pooled_W1_W3": {
+    "n": 177,
+    "total_pct": 12.286,
+    "mean_pct": 0.0694,
+    "win_pct": 50.3,
+    "control_mean_pct": -0.0251,
+    "p": 0.153
+   },
+   "blocks_positive": 5,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -1.493,
+    "QQQ": -3.293,
+    "IWM": 0.032,
+    "TSLA": 3.973,
+    "NVDA": 1.659,
+    "META": -2.836,
+    "AMD": 0.257,
+    "AAPL": 2.0,
+    "AMZN": 1.219,
+    "MSFT": 1.087,
+    "GOOGL": 5.436,
+    "NFLX": 4.246
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "ORB 5m, target close",
+   "W1": {
+    "n": 60,
+    "total_pct": 14.027,
+    "mean_pct": 0.2338,
+    "win_pct": 56.7,
+    "control_mean_pct": -0.0222,
+    "p": 0.16
+   },
+   "W2": {
+    "n": 59,
+    "total_pct": -9.09,
+    "mean_pct": -0.1541,
+    "win_pct": 39.0,
+    "control_mean_pct": -0.0157,
+    "p": 0.773
+   },
+   "W3": {
+    "n": 58,
+    "total_pct": 12.195,
+    "mean_pct": 0.2103,
+    "win_pct": 53.4,
+    "control_mean_pct": -0.0212,
+    "p": 0.13
+   },
+   "rungs": 1,
+   "pooled_W1_W3": {
+    "n": 177,
+    "total_pct": 17.132,
+    "mean_pct": 0.0968,
+    "win_pct": 49.7,
+    "control_mean_pct": -0.0258,
+    "p": 0.157
+   },
+   "blocks_positive": 5,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": 1.248,
+    "QQQ": -0.861,
+    "IWM": 2.606,
+    "TSLA": 1.814,
+    "NVDA": 1.533,
+    "META": -4.633,
+    "AMD": -0.977,
+    "AAPL": 1.862,
+    "AMZN": 1.532,
+    "MSFT": 0.564,
+    "GOOGL": 7.726,
+    "NFLX": 4.715
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "ORB 15m, target 1R",
+   "W1": {
+    "n": 59,
+    "total_pct": 12.687,
+    "mean_pct": 0.215,
+    "win_pct": 66.1,
+    "control_mean_pct": -0.0189,
+    "p": 0.1
+   },
+   "W2": {
+    "n": 56,
+    "total_pct": 9.751,
+    "mean_pct": 0.1741,
+    "win_pct": 57.1,
+    "control_mean_pct": -0.0268,
+    "p": 0.11
+   },
+   "W3": {
+    "n": 57,
+    "total_pct": 6.062,
+    "mean_pct": 0.1064,
+    "win_pct": 59.6,
+    "control_mean_pct": -0.0339,
+    "p": 0.117
+   },
+   "rungs": 3,
+   "pooled_W1_W3": {
+    "n": 172,
+    "total_pct": 28.5,
+    "mean_pct": 0.1657,
+    "win_pct": 61.0,
+    "control_mean_pct": -0.0368,
+    "p": 0.017
+   },
+   "blocks_positive": 6,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -0.928,
+    "QQQ": 2.502,
+    "IWM": -0.944,
+    "TSLA": -0.119,
+    "NVDA": -0.024,
+    "META": 4.771,
+    "AMD": -3.109,
+    "AAPL": 6.655,
+    "AMZN": 0.827,
+    "MSFT": 6.309,
+    "GOOGL": 7.927,
+    "NFLX": 4.633
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "ORB 15m, target 2R",
+   "W1": {
+    "n": 59,
+    "total_pct": 18.167,
+    "mean_pct": 0.3079,
+    "win_pct": 64.4,
+    "control_mean_pct": -0.0122,
+    "p": 0.07
+   },
+   "W2": {
+    "n": 56,
+    "total_pct": 15.474,
+    "mean_pct": 0.2763,
+    "win_pct": 53.6,
+    "control_mean_pct": -0.0154,
+    "p": 0.077
+   },
+   "W3": {
+    "n": 57,
+    "total_pct": 6.611,
+    "mean_pct": 0.116,
+    "win_pct": 57.9,
+    "control_mean_pct": -0.0272,
+    "p": 0.227
+   },
+   "rungs": 3,
+   "pooled_W1_W3": {
+    "n": 172,
+    "total_pct": 40.252,
+    "mean_pct": 0.234,
+    "win_pct": 58.7,
+    "control_mean_pct": -0.0201,
+    "p": 0.013
+   },
+   "blocks_positive": 6,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": 1.147,
+    "QQQ": 4.728,
+    "IWM": 0.492,
+    "TSLA": 0.238,
+    "NVDA": -2.768,
+    "META": 6.636,
+    "AMD": 2.196,
+    "AAPL": 6.314,
+    "AMZN": 1.853,
+    "MSFT": 6.152,
+    "GOOGL": 11.586,
+    "NFLX": 1.678
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "ORB 15m, target close",
+   "W1": {
+    "n": 59,
+    "total_pct": 20.746,
+    "mean_pct": 0.3516,
+    "win_pct": 64.4,
+    "control_mean_pct": -0.0256,
+    "p": 0.06
+   },
+   "W2": {
+    "n": 56,
+    "total_pct": 11.946,
+    "mean_pct": 0.2133,
+    "win_pct": 53.6,
+    "control_mean_pct": -0.0319,
+    "p": 0.133
+   },
+   "W3": {
+    "n": 57,
+    "total_pct": 7.052,
+    "mean_pct": 0.1237,
+    "win_pct": 57.9,
+    "control_mean_pct": -0.0381,
+    "p": 0.213
+   },
+   "rungs": 3,
+   "pooled_W1_W3": {
+    "n": 172,
+    "total_pct": 39.744,
+    "mean_pct": 0.2311,
+    "win_pct": 58.7,
+    "control_mean_pct": -0.0323,
+    "p": 0.033
+   },
+   "blocks_positive": 6,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": 2.403,
+    "QQQ": 5.256,
+    "IWM": 2.0,
+    "TSLA": 0.356,
+    "NVDA": -2.768,
+    "META": 4.931,
+    "AMD": 0.889,
+    "AAPL": 6.177,
+    "AMZN": 1.01,
+    "MSFT": 6.153,
+    "GOOGL": 10.836,
+    "NFLX": 2.503
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "ORB 30m, target 1R",
+   "W1": {
+    "n": 55,
+    "total_pct": 26.521,
+    "mean_pct": 0.4822,
+    "win_pct": 80.0,
+    "control_mean_pct": -0.0494,
+    "p": 0.0
+   },
+   "W2": {
+    "n": 53,
+    "total_pct": 17.227,
+    "mean_pct": 0.325,
+    "win_pct": 62.3,
+    "control_mean_pct": -0.0299,
+    "p": 0.023
+   },
+   "W3": {
+    "n": 53,
+    "total_pct": 2.594,
+    "mean_pct": 0.0489,
+    "win_pct": 50.9,
+    "control_mean_pct": -0.0282,
+    "p": 0.34
+   },
+   "rungs": 3,
+   "pooled_W1_W3": {
+    "n": 161,
+    "total_pct": 46.342,
+    "mean_pct": 0.2878,
+    "win_pct": 64.6,
+    "control_mean_pct": -0.0382,
+    "p": 0.0
+   },
+   "blocks_positive": 6,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": 4.655,
+    "QQQ": 2.606,
+    "IWM": 0.45,
+    "TSLA": 1.315,
+    "NVDA": 7.205,
+    "META": 3.366,
+    "AMD": 2.122,
+    "AAPL": 6.383,
+    "AMZN": 3.02,
+    "MSFT": 6.365,
+    "GOOGL": 8.614,
+    "NFLX": 0.24
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "ORB 30m, target 2R",
+   "W1": {
+    "n": 55,
+    "total_pct": 28.034,
+    "mean_pct": 0.5097,
+    "win_pct": 78.2,
+    "control_mean_pct": -0.0297,
+    "p": 0.0
+   },
+   "W2": {
+    "n": 53,
+    "total_pct": 18.554,
+    "mean_pct": 0.3501,
+    "win_pct": 56.6,
+    "control_mean_pct": -0.0319,
+    "p": 0.053
+   },
+   "W3": {
+    "n": 53,
+    "total_pct": 3.369,
+    "mean_pct": 0.0636,
+    "win_pct": 50.9,
+    "control_mean_pct": -0.0358,
+    "p": 0.293
+   },
+   "rungs": 3,
+   "pooled_W1_W3": {
+    "n": 161,
+    "total_pct": 49.957,
+    "mean_pct": 0.3103,
+    "win_pct": 62.1,
+    "control_mean_pct": -0.0215,
+    "p": 0.007
+   },
+   "blocks_positive": 6,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": 4.885,
+    "QQQ": 3.054,
+    "IWM": 2.495,
+    "TSLA": 2.261,
+    "NVDA": 4.304,
+    "META": 4.035,
+    "AMD": 2.213,
+    "AAPL": 6.26,
+    "AMZN": 3.452,
+    "MSFT": 5.623,
+    "GOOGL": 11.258,
+    "NFLX": 0.117
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "ORB 30m, target close",
+   "W1": {
+    "n": 55,
+    "total_pct": 27.954,
+    "mean_pct": 0.5083,
+    "win_pct": 78.2,
+    "control_mean_pct": -0.0273,
+    "p": 0.007
+   },
+   "W2": {
+    "n": 53,
+    "total_pct": 16.367,
+    "mean_pct": 0.3088,
+    "win_pct": 56.6,
+    "control_mean_pct": -0.0365,
+    "p": 0.05
+   },
+   "W3": {
+    "n": 53,
+    "total_pct": 3.376,
+    "mean_pct": 0.0637,
+    "win_pct": 50.9,
+    "control_mean_pct": -0.0202,
+    "p": 0.35
+   },
+   "rungs": 3,
+   "pooled_W1_W3": {
+    "n": 161,
+    "total_pct": 47.697,
+    "mean_pct": 0.2963,
+    "win_pct": 62.1,
+    "control_mean_pct": -0.0214,
+    "p": 0.007
+   },
+   "blocks_positive": 5,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": 4.925,
+    "QQQ": 3.054,
+    "IWM": 2.692,
+    "TSLA": 2.261,
+    "NVDA": 4.304,
+    "META": 4.035,
+    "AMD": 2.213,
+    "AAPL": 5.956,
+    "AMZN": 2.307,
+    "MSFT": 5.599,
+    "GOOGL": 10.233,
+    "NFLX": 0.117
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "ORB 15m fade (failed break)",
+   "W1": {
+    "n": 50,
+    "total_pct": 1.467,
+    "mean_pct": 0.0293,
+    "win_pct": 28.0,
+    "control_mean_pct": -0.0298,
+    "p": 0.28
+   },
+   "W2": {
+    "n": 51,
+    "total_pct": 1.893,
+    "mean_pct": 0.0371,
+    "win_pct": 33.3,
+    "control_mean_pct": -0.034,
+    "p": 0.19
+   },
+   "W3": {
+    "n": 47,
+    "total_pct": -8.058,
+    "mean_pct": -0.1715,
+    "win_pct": 12.8,
+    "control_mean_pct": -0.0257,
+    "p": 0.997
+   },
+   "rungs": 2,
+   "pooled_W1_W3": {
+    "n": 148,
+    "total_pct": -4.698,
+    "mean_pct": -0.0317,
+    "win_pct": 25.0,
+    "control_mean_pct": -0.028,
+    "p": 0.513
+   },
+   "blocks_positive": 8,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": 0.156,
+    "QQQ": 1.563,
+    "IWM": 0.02,
+    "TSLA": -5.427,
+    "NVDA": 0.178,
+    "META": 0.542,
+    "AMD": 5.546,
+    "AAPL": -1.588,
+    "AMZN": -2.042,
+    "MSFT": 0.014,
+    "GOOGL": -1.555,
+    "NFLX": -2.106
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "ORB 30m fade (failed break)",
+   "W1": {
+    "n": 46,
+    "total_pct": -13.068,
+    "mean_pct": -0.2841,
+    "win_pct": 6.5,
+    "control_mean_pct": -0.0345,
+    "p": 1.0
+   },
+   "W2": {
+    "n": 44,
+    "total_pct": -4.064,
+    "mean_pct": -0.0924,
+    "win_pct": 15.9,
+    "control_mean_pct": -0.0266,
+    "p": 0.847
+   },
+   "W3": {
+    "n": 52,
+    "total_pct": -6.768,
+    "mean_pct": -0.1302,
+    "win_pct": 17.3,
+    "control_mean_pct": -0.0334,
+    "p": 0.957
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 142,
+    "total_pct": -23.901,
+    "mean_pct": -0.1683,
+    "win_pct": 13.4,
+    "control_mean_pct": -0.0284,
+    "p": 1.0
+   },
+   "blocks_positive": 3,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": 0.328,
+    "QQQ": -1.196,
+    "IWM": 0.338,
+    "TSLA": -2.621,
+    "NVDA": -2.555,
+    "META": -1.684,
+    "AMD": -5.215,
+    "AAPL": -1.522,
+    "AMZN": -2.21,
+    "MSFT": -1.988,
+    "GOOGL": -1.141,
+    "NFLX": -4.436
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "VWAP reversion 1.5 sd",
+   "W1": {
+    "n": 99,
+    "total_pct": -41.027,
+    "mean_pct": -0.4144,
+    "win_pct": 49.5,
+    "control_mean_pct": -0.0325,
+    "p": 0.997
+   },
+   "W2": {
+    "n": 99,
+    "total_pct": -17.9,
+    "mean_pct": -0.1808,
+    "win_pct": 55.6,
+    "control_mean_pct": -0.0231,
+    "p": 0.903
+   },
+   "W3": {
+    "n": 107,
+    "total_pct": 0.512,
+    "mean_pct": 0.0048,
+    "win_pct": 66.4,
+    "control_mean_pct": -0.0292,
+    "p": 0.343
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 305,
+    "total_pct": -58.415,
+    "mean_pct": -0.1915,
+    "win_pct": 57.4,
+    "control_mean_pct": -0.0279,
+    "p": 0.977
+   },
+   "blocks_positive": 3,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -7.19,
+    "QQQ": -4.001,
+    "IWM": -6.315,
+    "TSLA": -1.329,
+    "NVDA": -7.499,
+    "META": -2.034,
+    "AMD": -4.126,
+    "AAPL": -1.23,
+    "AMZN": -1.408,
+    "MSFT": -9.891,
+    "GOOGL": -10.576,
+    "NFLX": -2.816
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "VWAP reversion 2 sd",
+   "W1": {
+    "n": 81,
+    "total_pct": -37.189,
+    "mean_pct": -0.4591,
+    "win_pct": 42.0,
+    "control_mean_pct": -0.0165,
+    "p": 1.0
+   },
+   "W2": {
+    "n": 73,
+    "total_pct": -9.558,
+    "mean_pct": -0.1309,
+    "win_pct": 54.8,
+    "control_mean_pct": -0.0274,
+    "p": 0.727
+   },
+   "W3": {
+    "n": 92,
+    "total_pct": 2.216,
+    "mean_pct": 0.0241,
+    "win_pct": 70.7,
+    "control_mean_pct": -0.0269,
+    "p": 0.327
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 246,
+    "total_pct": -44.532,
+    "mean_pct": -0.181,
+    "win_pct": 56.5,
+    "control_mean_pct": -0.0299,
+    "p": 0.963
+   },
+   "blocks_positive": 4,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -6.144,
+    "QQQ": -1.936,
+    "IWM": -3.322,
+    "TSLA": 0.512,
+    "NVDA": -4.129,
+    "META": -2.054,
+    "AMD": -1.162,
+    "AAPL": -0.215,
+    "AMZN": -2.942,
+    "MSFT": -9.396,
+    "GOOGL": -11.368,
+    "NFLX": -2.374
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "VWAP reversion 2.5 sd",
+   "W1": {
+    "n": 69,
+    "total_pct": -26.235,
+    "mean_pct": -0.3802,
+    "win_pct": 39.1,
+    "control_mean_pct": -0.0323,
+    "p": 0.973
+   },
+   "W2": {
+    "n": 58,
+    "total_pct": 2.186,
+    "mean_pct": 0.0377,
+    "win_pct": 60.3,
+    "control_mean_pct": -0.0244,
+    "p": 0.383
+   },
+   "W3": {
+    "n": 62,
+    "total_pct": -0.771,
+    "mean_pct": -0.0124,
+    "win_pct": 66.1,
+    "control_mean_pct": -0.0321,
+    "p": 0.453
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 189,
+    "total_pct": -24.819,
+    "mean_pct": -0.1313,
+    "win_pct": 54.5,
+    "control_mean_pct": -0.0327,
+    "p": 0.857
+   },
+   "blocks_positive": 4,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -4.537,
+    "QQQ": -0.915,
+    "IWM": -3.605,
+    "TSLA": 1.397,
+    "NVDA": -0.344,
+    "META": 0.035,
+    "AMD": -1.595,
+    "AAPL": 0.022,
+    "AMZN": -0.46,
+    "MSFT": -6.156,
+    "GOOGL": -6.392,
+    "NFLX": -2.271
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "VWAP cross after 11:00, hold to close",
+   "W1": {
+    "n": 35,
+    "total_pct": 4.535,
+    "mean_pct": 0.1296,
+    "win_pct": 45.7,
+    "control_mean_pct": -0.0378,
+    "p": 0.253
+   },
+   "W2": {
+    "n": 40,
+    "total_pct": -8.424,
+    "mean_pct": -0.2106,
+    "win_pct": 47.5,
+    "control_mean_pct": -0.0295,
+    "p": 0.857
+   },
+   "W3": {
+    "n": 45,
+    "total_pct": -5.775,
+    "mean_pct": -0.1283,
+    "win_pct": 42.2,
+    "control_mean_pct": -0.0277,
+    "p": 0.773
+   },
+   "rungs": 1,
+   "pooled_W1_W3": {
+    "n": 120,
+    "total_pct": -9.664,
+    "mean_pct": -0.0805,
+    "win_pct": 45.0,
+    "control_mean_pct": -0.0239,
+    "p": 0.683
+   },
+   "blocks_positive": 8,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": 1.08,
+    "QQQ": 1.907,
+    "IWM": -0.157,
+    "TSLA": -3.336,
+    "NVDA": -1.231,
+    "META": -6.168,
+    "AMD": -3.469,
+    "AAPL": -5.127,
+    "AMZN": 0.595,
+    "MSFT": 3.587,
+    "GOOGL": 3.565,
+    "NFLX": -0.911
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "VWAP cross after 11:00 with the gap",
+   "W1": {
+    "n": 33,
+    "total_pct": 5.684,
+    "mean_pct": 0.1722,
+    "win_pct": 45.5,
+    "control_mean_pct": -0.0359,
+    "p": 0.247
+   },
+   "W2": {
+    "n": 40,
+    "total_pct": -8.289,
+    "mean_pct": -0.2072,
+    "win_pct": 50.0,
+    "control_mean_pct": -0.0232,
+    "p": 0.897
+   },
+   "W3": {
+    "n": 43,
+    "total_pct": -3.168,
+    "mean_pct": -0.0737,
+    "win_pct": 46.5,
+    "control_mean_pct": -0.0268,
+    "p": 0.63
+   },
+   "rungs": 1,
+   "pooled_W1_W3": {
+    "n": 116,
+    "total_pct": -5.772,
+    "mean_pct": -0.0498,
+    "win_pct": 47.4,
+    "control_mean_pct": -0.0219,
+    "p": 0.64
+   },
+   "blocks_positive": 4,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": 1.918,
+    "QQQ": -1.937,
+    "IWM": -0.209,
+    "TSLA": -3.044,
+    "NVDA": 1.445,
+    "META": -2.834,
+    "AMD": 6.231,
+    "AAPL": -2.928,
+    "AMZN": -2.686,
+    "MSFT": 1.98,
+    "GOOGL": -2.413,
+    "NFLX": -1.294
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "Gap fade 0.5%",
+   "W1": {
+    "n": 33,
+    "total_pct": -18.122,
+    "mean_pct": -0.5492,
+    "win_pct": 51.5,
+    "control_mean_pct": -0.0209,
+    "p": 0.907
+   },
+   "W2": {
+    "n": 34,
+    "total_pct": -7.295,
+    "mean_pct": -0.2146,
+    "win_pct": 58.8,
+    "control_mean_pct": -0.0239,
+    "p": 0.767
+   },
+   "W3": {
+    "n": 41,
+    "total_pct": -9.761,
+    "mean_pct": -0.2381,
+    "win_pct": 61.0,
+    "control_mean_pct": -0.0353,
+    "p": 0.74
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 108,
+    "total_pct": -35.178,
+    "mean_pct": -0.3257,
+    "win_pct": 57.4,
+    "control_mean_pct": -0.0168,
+    "p": 0.983
+   },
+   "blocks_positive": 6,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -0.722,
+    "QQQ": -4.319,
+    "IWM": -1.96,
+    "TSLA": 0.527,
+    "NVDA": -3.09,
+    "META": -5.377,
+    "AMD": -13.326,
+    "AAPL": 0.631,
+    "AMZN": 3.704,
+    "MSFT": -7.998,
+    "GOOGL": -9.999,
+    "NFLX": 6.751
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "Gap fade 1%",
+   "W1": {
+    "n": 20,
+    "total_pct": -23.662,
+    "mean_pct": -1.1831,
+    "win_pct": 30.0,
+    "control_mean_pct": -0.0049,
+    "p": 0.987
+   },
+   "W2": {
+    "n": 22,
+    "total_pct": -7.688,
+    "mean_pct": -0.3495,
+    "win_pct": 50.0,
+    "control_mean_pct": -0.0407,
+    "p": 0.793
+   },
+   "W3": {
+    "n": 25,
+    "total_pct": -11.116,
+    "mean_pct": -0.4447,
+    "win_pct": 56.0,
+    "control_mean_pct": -0.0376,
+    "p": 0.8
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 67,
+    "total_pct": -42.467,
+    "mean_pct": -0.6338,
+    "win_pct": 46.3,
+    "control_mean_pct": -0.0284,
+    "p": 0.99
+   },
+   "blocks_positive": 6,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -2.042,
+    "QQQ": -3.564,
+    "IWM": 0,
+    "TSLA": 0.527,
+    "NVDA": -3.09,
+    "META": -6.851,
+    "AMD": -16.047,
+    "AAPL": -1.986,
+    "AMZN": 3.86,
+    "MSFT": -5.749,
+    "GOOGL": -10.457,
+    "NFLX": 2.932
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "Gap fade 2%",
+   "W1": {
+    "n": 10,
+    "total_pct": -14.623,
+    "mean_pct": -1.4623,
+    "win_pct": 30.0,
+    "control_mean_pct": -0.0862,
+    "p": 0.893
+   },
+   "W2": {
+    "n": 6,
+    "total_pct": -1.574,
+    "mean_pct": -0.2623,
+    "win_pct": 50.0,
+    "control_mean_pct": -0.039,
+    "p": 0.627
+   },
+   "W3": {
+    "n": 9,
+    "total_pct": -2.298,
+    "mean_pct": -0.2553,
+    "win_pct": 55.6,
+    "control_mean_pct": -0.0148,
+    "p": 0.59
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 25,
+    "total_pct": -18.494,
+    "mean_pct": -0.7398,
+    "win_pct": 44.0,
+    "control_mean_pct": -0.0153,
+    "p": 0.91
+   },
+   "blocks_positive": 5,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": 0,
+    "QQQ": 0,
+    "IWM": 0,
+    "TSLA": 1.207,
+    "NVDA": -0.711,
+    "META": -1.796,
+    "AMD": -13.535,
+    "AAPL": 0,
+    "AMZN": 0,
+    "MSFT": -3.66,
+    "GOOGL": 0,
+    "NFLX": 0
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "Gap and go 0.5%",
+   "W1": {
+    "n": 33,
+    "total_pct": 16.837,
+    "mean_pct": 0.5102,
+    "win_pct": 66.7,
+    "control_mean_pct": -0.0015,
+    "p": 0.127
+   },
+   "W2": {
+    "n": 34,
+    "total_pct": 16.493,
+    "mean_pct": 0.4851,
+    "win_pct": 61.8,
+    "control_mean_pct": -0.041,
+    "p": 0.097
+   },
+   "W3": {
+    "n": 41,
+    "total_pct": 12.303,
+    "mean_pct": 0.3001,
+    "win_pct": 46.3,
+    "control_mean_pct": -0.0545,
+    "p": 0.133
+   },
+   "rungs": 3,
+   "pooled_W1_W3": {
+    "n": 108,
+    "total_pct": 45.633,
+    "mean_pct": 0.4225,
+    "win_pct": 57.4,
+    "control_mean_pct": -0.0245,
+    "p": 0.04
+   },
+   "blocks_positive": 5,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": 2.089,
+    "QQQ": 6.235,
+    "IWM": 0.92,
+    "TSLA": 0.839,
+    "NVDA": 5.004,
+    "META": 3.681,
+    "AMD": 17.455,
+    "AAPL": 2.632,
+    "AMZN": -1.758,
+    "MSFT": 10.033,
+    "GOOGL": 8.947,
+    "NFLX": -10.443
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "Gap and go 1%",
+   "W1": {
+    "n": 20,
+    "total_pct": 22.461,
+    "mean_pct": 1.123,
+    "win_pct": 75.0,
+    "control_mean_pct": -0.0099,
+    "p": 0.047
+   },
+   "W2": {
+    "n": 22,
+    "total_pct": 14.832,
+    "mean_pct": 0.6742,
+    "win_pct": 63.6,
+    "control_mean_pct": -0.0638,
+    "p": 0.077
+   },
+   "W3": {
+    "n": 25,
+    "total_pct": 12.275,
+    "mean_pct": 0.491,
+    "win_pct": 52.0,
+    "control_mean_pct": -0.0414,
+    "p": 0.177
+   },
+   "rungs": 3,
+   "pooled_W1_W3": {
+    "n": 67,
+    "total_pct": 49.568,
+    "mean_pct": 0.7398,
+    "win_pct": 62.7,
+    "control_mean_pct": -0.0212,
+    "p": 0.007
+   },
+   "blocks_positive": 5,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": 1.982,
+    "QQQ": 6.571,
+    "IWM": 0,
+    "TSLA": 0.839,
+    "NVDA": 5.004,
+    "META": 6.244,
+    "AMD": 21.691,
+    "AAPL": 1.926,
+    "AMZN": -2.054,
+    "MSFT": 4.249,
+    "GOOGL": 10.157,
+    "NFLX": -7.04
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "Gap and go 2%",
+   "W1": {
+    "n": 10,
+    "total_pct": 17.069,
+    "mean_pct": 1.7069,
+    "win_pct": 80.0,
+    "control_mean_pct": -0.1314,
+    "p": 0.043
+   },
+   "W2": {
+    "n": 6,
+    "total_pct": 1.214,
+    "mean_pct": 0.2023,
+    "win_pct": 50.0,
+    "control_mean_pct": 0.0142,
+    "p": 0.387
+   },
+   "W3": {
+    "n": 9,
+    "total_pct": 3.999,
+    "mean_pct": 0.4444,
+    "win_pct": 44.4,
+    "control_mean_pct": -0.0645,
+    "p": 0.327
+   },
+   "rungs": 3,
+   "pooled_W1_W3": {
+    "n": 25,
+    "total_pct": 22.282,
+    "mean_pct": 0.8913,
+    "win_pct": 60.0,
+    "control_mean_pct": 0.0069,
+    "p": 0.05
+   },
+   "blocks_positive": 6,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": 0,
+    "QQQ": 0,
+    "IWM": 0,
+    "TSLA": -1.567,
+    "NVDA": 4.456,
+    "META": 1.428,
+    "AMD": 14.425,
+    "AAPL": 0,
+    "AMZN": 0,
+    "MSFT": 3.54,
+    "GOOGL": 0,
+    "NFLX": 0
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "RSI(2) 5m, 5/95",
+   "W1": {
+    "n": 229,
+    "total_pct": -11.623,
+    "mean_pct": -0.0508,
+    "win_pct": 55.0,
+    "control_mean_pct": -0.0301,
+    "p": 0.8
+   },
+   "W2": {
+    "n": 224,
+    "total_pct": 2.217,
+    "mean_pct": 0.0099,
+    "win_pct": 63.4,
+    "control_mean_pct": -0.029,
+    "p": 0.073
+   },
+   "W3": {
+    "n": 198,
+    "total_pct": 1.811,
+    "mean_pct": 0.0091,
+    "win_pct": 59.1,
+    "control_mean_pct": -0.0307,
+    "p": 0.07
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 651,
+    "total_pct": -7.595,
+    "mean_pct": -0.0117,
+    "win_pct": 59.1,
+    "control_mean_pct": -0.0293,
+    "p": 0.13
+   },
+   "blocks_positive": 3,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -0.938,
+    "QQQ": 0.381,
+    "IWM": -1.758,
+    "TSLA": -2.368,
+    "NVDA": 2.796,
+    "META": 2.364,
+    "AMD": -6.254,
+    "AAPL": 0.204,
+    "AMZN": 1.765,
+    "MSFT": -1.901,
+    "GOOGL": 2.343,
+    "NFLX": -4.227
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "RSI(2) 5m, 10/90",
+   "W1": {
+    "n": 240,
+    "total_pct": -9.607,
+    "mean_pct": -0.04,
+    "win_pct": 54.6,
+    "control_mean_pct": -0.0298,
+    "p": 0.667
+   },
+   "W2": {
+    "n": 240,
+    "total_pct": 1.813,
+    "mean_pct": 0.0076,
+    "win_pct": 60.8,
+    "control_mean_pct": -0.0292,
+    "p": 0.087
+   },
+   "W3": {
+    "n": 240,
+    "total_pct": -0.198,
+    "mean_pct": -0.0008,
+    "win_pct": 60.4,
+    "control_mean_pct": -0.0314,
+    "p": 0.097
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 720,
+    "total_pct": -7.992,
+    "mean_pct": -0.0111,
+    "win_pct": 58.6,
+    "control_mean_pct": -0.0303,
+    "p": 0.1
+   },
+   "blocks_positive": 1,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -1.162,
+    "QQQ": 0.132,
+    "IWM": -2.198,
+    "TSLA": 4.035,
+    "NVDA": -0.878,
+    "META": 0.344,
+    "AMD": -1.852,
+    "AAPL": -1.464,
+    "AMZN": 0.182,
+    "MSFT": 0.259,
+    "GOOGL": -1.373,
+    "NFLX": -4.017
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "RSI(2) 5m, 20/80",
+   "W1": {
+    "n": 240,
+    "total_pct": -1.741,
+    "mean_pct": -0.0073,
+    "win_pct": 62.9,
+    "control_mean_pct": -0.0309,
+    "p": 0.17
+   },
+   "W2": {
+    "n": 240,
+    "total_pct": -2.273,
+    "mean_pct": -0.0095,
+    "win_pct": 56.7,
+    "control_mean_pct": -0.0294,
+    "p": 0.227
+   },
+   "W3": {
+    "n": 240,
+    "total_pct": 5.327,
+    "mean_pct": 0.0222,
+    "win_pct": 62.1,
+    "control_mean_pct": -0.0273,
+    "p": 0.013
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 720,
+    "total_pct": 1.313,
+    "mean_pct": 0.0018,
+    "win_pct": 60.6,
+    "control_mean_pct": -0.031,
+    "p": 0.013
+   },
+   "blocks_positive": 1,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -1.229,
+    "QQQ": -0.417,
+    "IWM": -2.488,
+    "TSLA": 5.305,
+    "NVDA": 4.491,
+    "META": -0.933,
+    "AMD": -1.888,
+    "AAPL": -2.263,
+    "AMZN": 2.56,
+    "MSFT": 0.68,
+    "GOOGL": -0.029,
+    "NFLX": -2.475
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "RSI(2) 15m, 5/95",
+   "W1": {
+    "n": 92,
+    "total_pct": -15.99,
+    "mean_pct": -0.1738,
+    "win_pct": 44.6,
+    "control_mean_pct": -0.0316,
+    "p": 0.983
+   },
+   "W2": {
+    "n": 93,
+    "total_pct": 3.852,
+    "mean_pct": 0.0414,
+    "win_pct": 66.7,
+    "control_mean_pct": -0.0286,
+    "p": 0.17
+   },
+   "W3": {
+    "n": 98,
+    "total_pct": 4.541,
+    "mean_pct": 0.0463,
+    "win_pct": 64.3,
+    "control_mean_pct": -0.0287,
+    "p": 0.09
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 283,
+    "total_pct": -7.598,
+    "mean_pct": -0.0268,
+    "win_pct": 58.7,
+    "control_mean_pct": -0.0316,
+    "p": 0.443
+   },
+   "blocks_positive": 4,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -1.081,
+    "QQQ": -2.031,
+    "IWM": 0.961,
+    "TSLA": 2.665,
+    "NVDA": 3.817,
+    "META": -5.194,
+    "AMD": 0.475,
+    "AAPL": -1.982,
+    "AMZN": 0.648,
+    "MSFT": -3.264,
+    "GOOGL": -1.194,
+    "NFLX": -1.418
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "RSI(2) 15m, 10/90",
+   "W1": {
+    "n": 143,
+    "total_pct": -28.963,
+    "mean_pct": -0.2025,
+    "win_pct": 49.0,
+    "control_mean_pct": -0.0348,
+    "p": 1.0
+   },
+   "W2": {
+    "n": 157,
+    "total_pct": 11.304,
+    "mean_pct": 0.072,
+    "win_pct": 62.4,
+    "control_mean_pct": -0.0271,
+    "p": 0.023
+   },
+   "W3": {
+    "n": 148,
+    "total_pct": -1.614,
+    "mean_pct": -0.0109,
+    "win_pct": 61.5,
+    "control_mean_pct": -0.0306,
+    "p": 0.33
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 448,
+    "total_pct": -19.273,
+    "mean_pct": -0.043,
+    "win_pct": 57.8,
+    "control_mean_pct": -0.0305,
+    "p": 0.67
+   },
+   "blocks_positive": 4,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -2.334,
+    "QQQ": -2.39,
+    "IWM": -0.746,
+    "TSLA": 4.07,
+    "NVDA": -1.202,
+    "META": -4.513,
+    "AMD": 0.882,
+    "AAPL": -2.742,
+    "AMZN": -2.604,
+    "MSFT": -5.366,
+    "GOOGL": -2.631,
+    "NFLX": 0.303
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "RSI(2) 15m, 20/80",
+   "W1": {
+    "n": 221,
+    "total_pct": -34.468,
+    "mean_pct": -0.156,
+    "win_pct": 57.9,
+    "control_mean_pct": -0.0315,
+    "p": 0.993
+   },
+   "W2": {
+    "n": 224,
+    "total_pct": 10.371,
+    "mean_pct": 0.0463,
+    "win_pct": 59.8,
+    "control_mean_pct": -0.0303,
+    "p": 0.037
+   },
+   "W3": {
+    "n": 217,
+    "total_pct": -7.621,
+    "mean_pct": -0.0351,
+    "win_pct": 56.2,
+    "control_mean_pct": -0.0298,
+    "p": 0.523
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 662,
+    "total_pct": -31.718,
+    "mean_pct": -0.0479,
+    "win_pct": 58.0,
+    "control_mean_pct": -0.0312,
+    "p": 0.723
+   },
+   "blocks_positive": 3,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -2.138,
+    "QQQ": -2.632,
+    "IWM": -1.494,
+    "TSLA": 2.357,
+    "NVDA": -1.321,
+    "META": -1.577,
+    "AMD": -4.451,
+    "AAPL": -3.119,
+    "AMZN": -1.869,
+    "MSFT": -7.984,
+    "GOOGL": -7.453,
+    "NFLX": -0.037
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "Bollinger 20/2 reversion",
+   "W1": {
+    "n": 186,
+    "total_pct": -16.309,
+    "mean_pct": -0.0877,
+    "win_pct": 49.5,
+    "control_mean_pct": -0.0305,
+    "p": 0.913
+   },
+   "W2": {
+    "n": 164,
+    "total_pct": 7.126,
+    "mean_pct": 0.0435,
+    "win_pct": 51.8,
+    "control_mean_pct": -0.0365,
+    "p": 0.043
+   },
+   "W3": {
+    "n": 183,
+    "total_pct": 6.379,
+    "mean_pct": 0.0349,
+    "win_pct": 56.3,
+    "control_mean_pct": -0.0291,
+    "p": 0.067
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 533,
+    "total_pct": -2.803,
+    "mean_pct": -0.0053,
+    "win_pct": 52.5,
+    "control_mean_pct": -0.0281,
+    "p": 0.15
+   },
+   "blocks_positive": 3,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -0.985,
+    "QQQ": 1.55,
+    "IWM": -0.832,
+    "TSLA": 3.704,
+    "NVDA": 5.368,
+    "META": 5.679,
+    "AMD": -0.057,
+    "AAPL": -5.138,
+    "AMZN": -1.514,
+    "MSFT": -6.034,
+    "GOOGL": -2.374,
+    "NFLX": -2.168
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "Bollinger 20/2.5 reversion",
+   "W1": {
+    "n": 81,
+    "total_pct": -14.161,
+    "mean_pct": -0.1748,
+    "win_pct": 40.7,
+    "control_mean_pct": -0.0293,
+    "p": 0.977
+   },
+   "W2": {
+    "n": 65,
+    "total_pct": 8.861,
+    "mean_pct": 0.1363,
+    "win_pct": 53.8,
+    "control_mean_pct": -0.0246,
+    "p": 0.023
+   },
+   "W3": {
+    "n": 80,
+    "total_pct": 2.712,
+    "mean_pct": 0.0339,
+    "win_pct": 55.0,
+    "control_mean_pct": -0.0348,
+    "p": 0.093
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 226,
+    "total_pct": -2.588,
+    "mean_pct": -0.0115,
+    "win_pct": 49.6,
+    "control_mean_pct": -0.0291,
+    "p": 0.333
+   },
+   "blocks_positive": 2,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -1.08,
+    "QQQ": -0.865,
+    "IWM": -1.606,
+    "TSLA": 2.621,
+    "NVDA": -0.179,
+    "META": 0.943,
+    "AMD": 4.74,
+    "AAPL": -2.857,
+    "AMZN": -1.441,
+    "MSFT": -1.336,
+    "GOOGL": -0.037,
+    "NFLX": -1.491
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "Bollinger 20/2 reversion, ADX under 20",
+   "W1": {
+    "n": 75,
+    "total_pct": -10.304,
+    "mean_pct": -0.1374,
+    "win_pct": 45.3,
+    "control_mean_pct": -0.026,
+    "p": 0.963
+   },
+   "W2": {
+    "n": 66,
+    "total_pct": -12.434,
+    "mean_pct": -0.1884,
+    "win_pct": 34.8,
+    "control_mean_pct": -0.033,
+    "p": 0.963
+   },
+   "W3": {
+    "n": 93,
+    "total_pct": 6.65,
+    "mean_pct": 0.0715,
+    "win_pct": 63.4,
+    "control_mean_pct": -0.0331,
+    "p": 0.017
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 234,
+    "total_pct": -16.088,
+    "mean_pct": -0.0688,
+    "win_pct": 49.6,
+    "control_mean_pct": -0.0291,
+    "p": 0.88
+   },
+   "blocks_positive": 3,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -1.046,
+    "QQQ": -1.126,
+    "IWM": -1.089,
+    "TSLA": -1.378,
+    "NVDA": -2.95,
+    "META": 2.082,
+    "AMD": -2.957,
+    "AAPL": -0.105,
+    "AMZN": -0.245,
+    "MSFT": -1.166,
+    "GOOGL": -1.105,
+    "NFLX": -5.003
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "First 30m direction into last 30m",
+   "W1": {
+    "n": 60,
+    "total_pct": -4.885,
+    "mean_pct": -0.0814,
+    "win_pct": 35.0,
+    "control_mean_pct": -0.0324,
+    "p": 0.787
+   },
+   "W2": {
+    "n": 60,
+    "total_pct": 6.45,
+    "mean_pct": 0.1075,
+    "win_pct": 50.0,
+    "control_mean_pct": -0.0284,
+    "p": 0.027
+   },
+   "W3": {
+    "n": 60,
+    "total_pct": -6.866,
+    "mean_pct": -0.1144,
+    "win_pct": 35.0,
+    "control_mean_pct": -0.0289,
+    "p": 0.93
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 180,
+    "total_pct": -5.301,
+    "mean_pct": -0.0295,
+    "win_pct": 40.0,
+    "control_mean_pct": -0.0261,
+    "p": 0.523
+   },
+   "blocks_positive": 1,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -1.374,
+    "QQQ": -1.375,
+    "IWM": 0.478,
+    "TSLA": 2.722,
+    "NVDA": 0.655,
+    "META": -0.933,
+    "AMD": -3.251,
+    "AAPL": 1.771,
+    "AMZN": -1.206,
+    "MSFT": -0.007,
+    "GOOGL": -2.411,
+    "NFLX": -0.37
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "First 60m direction into last 60m",
+   "W1": {
+    "n": 60,
+    "total_pct": -8.798,
+    "mean_pct": -0.1466,
+    "win_pct": 43.3,
+    "control_mean_pct": -0.0315,
+    "p": 0.903
+   },
+   "W2": {
+    "n": 60,
+    "total_pct": 4.4,
+    "mean_pct": 0.0733,
+    "win_pct": 55.0,
+    "control_mean_pct": -0.0334,
+    "p": 0.103
+   },
+   "W3": {
+    "n": 60,
+    "total_pct": -2.235,
+    "mean_pct": -0.0372,
+    "win_pct": 41.7,
+    "control_mean_pct": -0.0305,
+    "p": 0.537
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 180,
+    "total_pct": -6.633,
+    "mean_pct": -0.0369,
+    "win_pct": 46.7,
+    "control_mean_pct": -0.0295,
+    "p": 0.56
+   },
+   "blocks_positive": 1,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -0.43,
+    "QQQ": -0.829,
+    "IWM": -0.072,
+    "TSLA": 2.719,
+    "NVDA": -4.444,
+    "META": -2.038,
+    "AMD": 2.005,
+    "AAPL": 1.519,
+    "AMZN": -4.603,
+    "MSFT": 0.224,
+    "GOOGL": -0.491,
+    "NFLX": -0.194
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "Morning direction into the afternoon",
+   "W1": {
+    "n": 60,
+    "total_pct": 11.664,
+    "mean_pct": 0.1944,
+    "win_pct": 61.7,
+    "control_mean_pct": -0.0265,
+    "p": 0.11
+   },
+   "W2": {
+    "n": 60,
+    "total_pct": 3.542,
+    "mean_pct": 0.059,
+    "win_pct": 53.3,
+    "control_mean_pct": -0.0421,
+    "p": 0.26
+   },
+   "W3": {
+    "n": 60,
+    "total_pct": -1.082,
+    "mean_pct": -0.018,
+    "win_pct": 46.7,
+    "control_mean_pct": -0.0317,
+    "p": 0.46
+   },
+   "rungs": 2,
+   "pooled_W1_W3": {
+    "n": 180,
+    "total_pct": 14.124,
+    "mean_pct": 0.0785,
+    "win_pct": 53.9,
+    "control_mean_pct": -0.037,
+    "p": 0.107
+   },
+   "blocks_positive": 5,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": 1.36,
+    "QQQ": 2.387,
+    "IWM": 0.517,
+    "TSLA": -2.514,
+    "NVDA": 3.021,
+    "META": -3.315,
+    "AMD": 3.712,
+    "AAPL": 1.816,
+    "AMZN": -0.211,
+    "MSFT": 1.273,
+    "GOOGL": 6.973,
+    "NFLX": -0.895
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "Opening drive: first bar direction to 11:00",
+   "W1": {
+    "n": 60,
+    "total_pct": 5.713,
+    "mean_pct": 0.0952,
+    "win_pct": 60.0,
+    "control_mean_pct": -0.0214,
+    "p": 0.123
+   },
+   "W2": {
+    "n": 60,
+    "total_pct": -31.846,
+    "mean_pct": -0.5308,
+    "win_pct": 31.7,
+    "control_mean_pct": -0.0337,
+    "p": 1.0
+   },
+   "W3": {
+    "n": 60,
+    "total_pct": -8.536,
+    "mean_pct": -0.1423,
+    "win_pct": 48.3,
+    "control_mean_pct": -0.0295,
+    "p": 0.927
+   },
+   "rungs": 1,
+   "pooled_W1_W3": {
+    "n": 180,
+    "total_pct": -34.67,
+    "mean_pct": -0.1926,
+    "win_pct": 46.7,
+    "control_mean_pct": -0.0324,
+    "p": 1.0
+   },
+   "blocks_positive": 6,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": -1.345,
+    "QQQ": -3.891,
+    "IWM": 1.296,
+    "TSLA": -2.757,
+    "NVDA": -6.407,
+    "META": -8.385,
+    "AMD": -0.546,
+    "AAPL": -4.511,
+    "AMZN": -6.392,
+    "MSFT": -1.664,
+    "GOOGL": 1.65,
+    "NFLX": -1.717
+   }
+  },
+  {
+   "kind": "stock",
+   "rule": "Opening reversal: fade first 30m to 13:00",
+   "W1": {
+    "n": 60,
+    "total_pct": -7.822,
+    "mean_pct": -0.1304,
+    "win_pct": 41.7,
+    "control_mean_pct": -0.0262,
+    "p": 0.757
+   },
+   "W2": {
+    "n": 60,
+    "total_pct": 40.803,
+    "mean_pct": 0.68,
+    "win_pct": 58.3,
+    "control_mean_pct": -0.0364,
+    "p": 0.0
+   },
+   "W3": {
+    "n": 60,
+    "total_pct": -16.072,
+    "mean_pct": -0.2679,
+    "win_pct": 35.0,
+    "control_mean_pct": -0.0273,
+    "p": 0.993
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 180,
+    "total_pct": 16.909,
+    "mean_pct": 0.0939,
+    "win_pct": 45.0,
+    "control_mean_pct": -0.0279,
+    "p": 0.063
+   },
+   "blocks_positive": 4,
+   "blocks_with_trades": 11,
+   "by_sym_W1_W3": {
+    "SPY": 1.162,
+    "QQQ": 2.422,
+    "IWM": -1.014,
+    "TSLA": 3.775,
+    "NVDA": 3.945,
+    "META": 0.386,
+    "AMD": 15.098,
+    "AAPL": 1.253,
+    "AMZN": -1.868,
+    "MSFT": -3.064,
+    "GOOGL": 0.31,
+    "NFLX": -5.497
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "ORB London open 15m, target 1R",
+   "W1": {
+    "n": 42,
+    "total_pct": -12.686,
+    "mean_pct": -0.302,
+    "win_pct": 35.7,
+    "control_mean_pct": -0.1316,
+    "p": 0.96
+   },
+   "W2": {
+    "n": 42,
+    "total_pct": 1.662,
+    "mean_pct": 0.0396,
+    "win_pct": 57.1,
+    "control_mean_pct": -0.1152,
+    "p": 0.127
+   },
+   "W3": {
+    "n": 42,
+    "total_pct": -1.985,
+    "mean_pct": -0.0473,
+    "win_pct": 59.5,
+    "control_mean_pct": -0.1171,
+    "p": 0.33
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 126,
+    "total_pct": -13.009,
+    "mean_pct": -0.1032,
+    "win_pct": 50.8,
+    "control_mean_pct": -0.1233,
+    "p": 0.397
+   },
+   "blocks_positive": 1,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": -1.302,
+    "ETHUSDT": -6.06,
+    "SOLUSDT": 1.469,
+    "BNBUSDT": -2.041,
+    "XRPUSDT": -1.094,
+    "DOGEUSDT": -3.98
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "ORB London open 15m, target day end",
+   "W1": {
+    "n": 42,
+    "total_pct": -13.499,
+    "mean_pct": -0.3214,
+    "win_pct": 9.5,
+    "control_mean_pct": -0.1217,
+    "p": 0.793
+   },
+   "W2": {
+    "n": 42,
+    "total_pct": 26.29,
+    "mean_pct": 0.626,
+    "win_pct": 35.7,
+    "control_mean_pct": -0.1114,
+    "p": 0.077
+   },
+   "W3": {
+    "n": 42,
+    "total_pct": -4.071,
+    "mean_pct": -0.0969,
+    "win_pct": 14.3,
+    "control_mean_pct": -0.0828,
+    "p": 0.523
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 126,
+    "total_pct": 8.72,
+    "mean_pct": 0.0692,
+    "win_pct": 19.8,
+    "control_mean_pct": -0.0983,
+    "p": 0.247
+   },
+   "blocks_positive": 1,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": 11.174,
+    "ETHUSDT": -7.653,
+    "SOLUSDT": -2.768,
+    "BNBUSDT": -1.755,
+    "XRPUSDT": 15.549,
+    "DOGEUSDT": -5.827
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "ORB London open 30m, target 1R",
+   "W1": {
+    "n": 42,
+    "total_pct": -16.356,
+    "mean_pct": -0.3894,
+    "win_pct": 33.3,
+    "control_mean_pct": -0.1201,
+    "p": 0.993
+   },
+   "W2": {
+    "n": 42,
+    "total_pct": 9.341,
+    "mean_pct": 0.2224,
+    "win_pct": 69.0,
+    "control_mean_pct": -0.1198,
+    "p": 0.023
+   },
+   "W3": {
+    "n": 42,
+    "total_pct": 3.753,
+    "mean_pct": 0.0894,
+    "win_pct": 61.9,
+    "control_mean_pct": -0.1093,
+    "p": 0.063
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 126,
+    "total_pct": -3.262,
+    "mean_pct": -0.0259,
+    "win_pct": 54.8,
+    "control_mean_pct": -0.1188,
+    "p": 0.137
+   },
+   "blocks_positive": 2,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": 1.029,
+    "ETHUSDT": -6.692,
+    "SOLUSDT": 2.221,
+    "BNBUSDT": 1.776,
+    "XRPUSDT": -2.574,
+    "DOGEUSDT": 0.978
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "ORB London open 30m, target day end",
+   "W1": {
+    "n": 42,
+    "total_pct": -12.807,
+    "mean_pct": -0.3049,
+    "win_pct": 11.9,
+    "control_mean_pct": -0.1457,
+    "p": 0.73
+   },
+   "W2": {
+    "n": 42,
+    "total_pct": 23.547,
+    "mean_pct": 0.5606,
+    "win_pct": 38.1,
+    "control_mean_pct": -0.1308,
+    "p": 0.083
+   },
+   "W3": {
+    "n": 42,
+    "total_pct": -12.863,
+    "mean_pct": -0.3063,
+    "win_pct": 9.5,
+    "control_mean_pct": -0.1534,
+    "p": 0.64
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 126,
+    "total_pct": -2.123,
+    "mean_pct": -0.0169,
+    "win_pct": 19.8,
+    "control_mean_pct": -0.1073,
+    "p": 0.37
+   },
+   "blocks_positive": 1,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": 7.621,
+    "ETHUSDT": -5.036,
+    "SOLUSDT": -8.054,
+    "BNBUSDT": -3.789,
+    "XRPUSDT": 11.021,
+    "DOGEUSDT": -3.887
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "ORB NY open 15m, target 1R",
+   "W1": {
+    "n": 42,
+    "total_pct": -3.727,
+    "mean_pct": -0.0887,
+    "win_pct": 50.0,
+    "control_mean_pct": -0.1228,
+    "p": 0.307
+   },
+   "W2": {
+    "n": 42,
+    "total_pct": 20.289,
+    "mean_pct": 0.4831,
+    "win_pct": 71.4,
+    "control_mean_pct": -0.1253,
+    "p": 0.0
+   },
+   "W3": {
+    "n": 42,
+    "total_pct": 2.613,
+    "mean_pct": 0.0622,
+    "win_pct": 57.1,
+    "control_mean_pct": -0.1344,
+    "p": 0.067
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 126,
+    "total_pct": 19.174,
+    "mean_pct": 0.1522,
+    "win_pct": 59.5,
+    "control_mean_pct": -0.1158,
+    "p": 0.0
+   },
+   "blocks_positive": 2,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": 4.003,
+    "ETHUSDT": 6.581,
+    "SOLUSDT": 2.671,
+    "BNBUSDT": 2.908,
+    "XRPUSDT": -0.238,
+    "DOGEUSDT": 3.25
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "ORB NY open 15m, target day end",
+   "W1": {
+    "n": 42,
+    "total_pct": 1.453,
+    "mean_pct": 0.0346,
+    "win_pct": 19.0,
+    "control_mean_pct": -0.1245,
+    "p": 0.247
+   },
+   "W2": {
+    "n": 42,
+    "total_pct": -15.91,
+    "mean_pct": -0.3788,
+    "win_pct": 26.2,
+    "control_mean_pct": -0.1325,
+    "p": 0.783
+   },
+   "W3": {
+    "n": 42,
+    "total_pct": 57.706,
+    "mean_pct": 1.3739,
+    "win_pct": 21.4,
+    "control_mean_pct": -0.0869,
+    "p": 0.0
+   },
+   "rungs": 1,
+   "pooled_W1_W3": {
+    "n": 126,
+    "total_pct": 43.249,
+    "mean_pct": 0.3432,
+    "win_pct": 22.2,
+    "control_mean_pct": -0.1215,
+    "p": 0.003
+   },
+   "blocks_positive": 2,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": 6.133,
+    "ETHUSDT": 9.577,
+    "SOLUSDT": 16.165,
+    "BNBUSDT": 2.016,
+    "XRPUSDT": -5.776,
+    "DOGEUSDT": 15.135
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "ORB NY open 30m, target 1R",
+   "W1": {
+    "n": 42,
+    "total_pct": -1.276,
+    "mean_pct": -0.0304,
+    "win_pct": 54.8,
+    "control_mean_pct": -0.1251,
+    "p": 0.15
+   },
+   "W2": {
+    "n": 42,
+    "total_pct": 20.013,
+    "mean_pct": 0.4765,
+    "win_pct": 81.0,
+    "control_mean_pct": -0.103,
+    "p": 0.0
+   },
+   "W3": {
+    "n": 41,
+    "total_pct": 14.267,
+    "mean_pct": 0.348,
+    "win_pct": 63.4,
+    "control_mean_pct": -0.1194,
+    "p": 0.0
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 125,
+    "total_pct": 33.004,
+    "mean_pct": 0.264,
+    "win_pct": 66.4,
+    "control_mean_pct": -0.1205,
+    "p": 0.0
+   },
+   "blocks_positive": 2,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": 10.063,
+    "ETHUSDT": 11.792,
+    "SOLUSDT": 5.73,
+    "BNBUSDT": 4.128,
+    "XRPUSDT": -3.445,
+    "DOGEUSDT": 4.737
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "ORB NY open 30m, target day end",
+   "W1": {
+    "n": 42,
+    "total_pct": -1.08,
+    "mean_pct": -0.0257,
+    "win_pct": 23.8,
+    "control_mean_pct": -0.1019,
+    "p": 0.377
+   },
+   "W2": {
+    "n": 42,
+    "total_pct": -24.191,
+    "mean_pct": -0.576,
+    "win_pct": 28.6,
+    "control_mean_pct": -0.1261,
+    "p": 0.89
+   },
+   "W3": {
+    "n": 41,
+    "total_pct": 55.171,
+    "mean_pct": 1.3456,
+    "win_pct": 24.4,
+    "control_mean_pct": -0.1488,
+    "p": 0.0
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 125,
+    "total_pct": 29.899,
+    "mean_pct": 0.2392,
+    "win_pct": 25.6,
+    "control_mean_pct": -0.1338,
+    "p": 0.04
+   },
+   "blocks_positive": 1,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": 2.61,
+    "ETHUSDT": 6.225,
+    "SOLUSDT": 12.695,
+    "BNBUSDT": 2.052,
+    "XRPUSDT": -7.524,
+    "DOGEUSDT": 13.842
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "VWAP (UTC day) reversion 1.5 sd",
+   "W1": {
+    "n": 166,
+    "total_pct": -30.203,
+    "mean_pct": -0.1819,
+    "win_pct": 60.8,
+    "control_mean_pct": -0.1192,
+    "p": 0.687
+   },
+   "W2": {
+    "n": 192,
+    "total_pct": 39.016,
+    "mean_pct": 0.2032,
+    "win_pct": 78.1,
+    "control_mean_pct": -0.1347,
+    "p": 0.01
+   },
+   "W3": {
+    "n": 205,
+    "total_pct": -76.856,
+    "mean_pct": -0.3749,
+    "win_pct": 70.2,
+    "control_mean_pct": -0.1106,
+    "p": 0.95
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 563,
+    "total_pct": -68.043,
+    "mean_pct": -0.1209,
+    "win_pct": 70.2,
+    "control_mean_pct": -0.1138,
+    "p": 0.56
+   },
+   "blocks_positive": 1,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": -19.993,
+    "ETHUSDT": -25.362,
+    "SOLUSDT": -3.97,
+    "BNBUSDT": -3.481,
+    "XRPUSDT": 4.079,
+    "DOGEUSDT": -19.316
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "VWAP (UTC day) reversion 2 sd",
+   "W1": {
+    "n": 144,
+    "total_pct": -18.828,
+    "mean_pct": -0.1308,
+    "win_pct": 60.4,
+    "control_mean_pct": -0.1216,
+    "p": 0.547
+   },
+   "W2": {
+    "n": 156,
+    "total_pct": 39.366,
+    "mean_pct": 0.2523,
+    "win_pct": 74.4,
+    "control_mean_pct": -0.1301,
+    "p": 0.013
+   },
+   "W3": {
+    "n": 179,
+    "total_pct": -66.12,
+    "mean_pct": -0.3694,
+    "win_pct": 71.5,
+    "control_mean_pct": -0.1265,
+    "p": 0.957
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 479,
+    "total_pct": -45.582,
+    "mean_pct": -0.0952,
+    "win_pct": 69.1,
+    "control_mean_pct": -0.1266,
+    "p": 0.353
+   },
+   "blocks_positive": 1,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": -6.826,
+    "ETHUSDT": -23.622,
+    "SOLUSDT": -1.122,
+    "BNBUSDT": 0.771,
+    "XRPUSDT": -3.134,
+    "DOGEUSDT": -11.649
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "VWAP (UTC day) reversion 2.5 sd",
+   "W1": {
+    "n": 107,
+    "total_pct": -19.77,
+    "mean_pct": -0.1848,
+    "win_pct": 54.2,
+    "control_mean_pct": -0.1279,
+    "p": 0.63
+   },
+   "W2": {
+    "n": 115,
+    "total_pct": 30.521,
+    "mean_pct": 0.2654,
+    "win_pct": 71.3,
+    "control_mean_pct": -0.1229,
+    "p": 0.04
+   },
+   "W3": {
+    "n": 146,
+    "total_pct": -62.064,
+    "mean_pct": -0.4251,
+    "win_pct": 70.5,
+    "control_mean_pct": -0.1266,
+    "p": 0.967
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 368,
+    "total_pct": -51.313,
+    "mean_pct": -0.1394,
+    "win_pct": 66.0,
+    "control_mean_pct": -0.1274,
+    "p": 0.543
+   },
+   "blocks_positive": 1,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": -7.237,
+    "ETHUSDT": -15.94,
+    "SOLUSDT": -5.027,
+    "BNBUSDT": -1.531,
+    "XRPUSDT": -6.334,
+    "DOGEUSDT": -15.244
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "RSI(2) 5m, 5/95",
+   "W1": {
+    "n": 336,
+    "total_pct": -38.061,
+    "mean_pct": -0.1133,
+    "win_pct": 41.1,
+    "control_mean_pct": -0.1189,
+    "p": 0.393
+   },
+   "W2": {
+    "n": 336,
+    "total_pct": -40.331,
+    "mean_pct": -0.12,
+    "win_pct": 47.0,
+    "control_mean_pct": -0.1194,
+    "p": 0.533
+   },
+   "W3": {
+    "n": 336,
+    "total_pct": -31.813,
+    "mean_pct": -0.0947,
+    "win_pct": 39.9,
+    "control_mean_pct": -0.12,
+    "p": 0.213
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 1008,
+    "total_pct": -110.205,
+    "mean_pct": -0.1093,
+    "win_pct": 42.7,
+    "control_mean_pct": -0.1185,
+    "p": 0.287
+   },
+   "blocks_positive": 0,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": -18.368,
+    "ETHUSDT": -23.784,
+    "SOLUSDT": -13.471,
+    "BNBUSDT": -15.545,
+    "XRPUSDT": -15.05,
+    "DOGEUSDT": -23.987
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "RSI(2) 5m, 10/90",
+   "W1": {
+    "n": 336,
+    "total_pct": -24.921,
+    "mean_pct": -0.0742,
+    "win_pct": 47.3,
+    "control_mean_pct": -0.1207,
+    "p": 0.01
+   },
+   "W2": {
+    "n": 336,
+    "total_pct": -26.263,
+    "mean_pct": -0.0782,
+    "win_pct": 49.1,
+    "control_mean_pct": -0.1244,
+    "p": 0.05
+   },
+   "W3": {
+    "n": 336,
+    "total_pct": -34.953,
+    "mean_pct": -0.104,
+    "win_pct": 40.5,
+    "control_mean_pct": -0.1187,
+    "p": 0.323
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 1008,
+    "total_pct": -86.137,
+    "mean_pct": -0.0855,
+    "win_pct": 45.6,
+    "control_mean_pct": -0.1195,
+    "p": 0.02
+   },
+   "blocks_positive": 0,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": -10.293,
+    "ETHUSDT": -21.074,
+    "SOLUSDT": -12.383,
+    "BNBUSDT": -16.276,
+    "XRPUSDT": -12.6,
+    "DOGEUSDT": -13.512
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "RSI(2) 5m, 20/80",
+   "W1": {
+    "n": 336,
+    "total_pct": -26.717,
+    "mean_pct": -0.0795,
+    "win_pct": 43.2,
+    "control_mean_pct": -0.119,
+    "p": 0.017
+   },
+   "W2": {
+    "n": 336,
+    "total_pct": -28.533,
+    "mean_pct": -0.0849,
+    "win_pct": 50.0,
+    "control_mean_pct": -0.1197,
+    "p": 0.137
+   },
+   "W3": {
+    "n": 336,
+    "total_pct": -34.31,
+    "mean_pct": -0.1021,
+    "win_pct": 36.6,
+    "control_mean_pct": -0.1226,
+    "p": 0.283
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 1008,
+    "total_pct": -89.559,
+    "mean_pct": -0.0888,
+    "win_pct": 43.3,
+    "control_mean_pct": -0.1198,
+    "p": 0.023
+   },
+   "blocks_positive": 0,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": -13.092,
+    "ETHUSDT": -15.535,
+    "SOLUSDT": -18.929,
+    "BNBUSDT": -13.742,
+    "XRPUSDT": -15.521,
+    "DOGEUSDT": -12.74
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "RSI(2) 15m, 5/95",
+   "W1": {
+    "n": 249,
+    "total_pct": -50.783,
+    "mean_pct": -0.2039,
+    "win_pct": 45.0,
+    "control_mean_pct": -0.1204,
+    "p": 0.973
+   },
+   "W2": {
+    "n": 247,
+    "total_pct": -35.271,
+    "mean_pct": -0.1428,
+    "win_pct": 56.3,
+    "control_mean_pct": -0.1192,
+    "p": 0.647
+   },
+   "W3": {
+    "n": 280,
+    "total_pct": -57.977,
+    "mean_pct": -0.2071,
+    "win_pct": 49.3,
+    "control_mean_pct": -0.121,
+    "p": 0.92
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 776,
+    "total_pct": -144.031,
+    "mean_pct": -0.1856,
+    "win_pct": 50.1,
+    "control_mean_pct": -0.1218,
+    "p": 0.983
+   },
+   "blocks_positive": 0,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": -26.706,
+    "ETHUSDT": -41.254,
+    "SOLUSDT": -15.409,
+    "BNBUSDT": -18.35,
+    "XRPUSDT": -11.973,
+    "DOGEUSDT": -30.338
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "RSI(2) 15m, 10/90",
+   "W1": {
+    "n": 333,
+    "total_pct": -74.271,
+    "mean_pct": -0.223,
+    "win_pct": 45.9,
+    "control_mean_pct": -0.1172,
+    "p": 1.0
+   },
+   "W2": {
+    "n": 334,
+    "total_pct": -70.036,
+    "mean_pct": -0.2097,
+    "win_pct": 51.5,
+    "control_mean_pct": -0.1196,
+    "p": 0.95
+   },
+   "W3": {
+    "n": 335,
+    "total_pct": -57.603,
+    "mean_pct": -0.1719,
+    "win_pct": 45.4,
+    "control_mean_pct": -0.1247,
+    "p": 0.81
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 1002,
+    "total_pct": -201.91,
+    "mean_pct": -0.2015,
+    "win_pct": 47.6,
+    "control_mean_pct": -0.1219,
+    "p": 0.997
+   },
+   "blocks_positive": 0,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": -40.03,
+    "ETHUSDT": -50.925,
+    "SOLUSDT": -26.437,
+    "BNBUSDT": -27.229,
+    "XRPUSDT": -26.145,
+    "DOGEUSDT": -31.144
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "RSI(2) 15m, 20/80",
+   "W1": {
+    "n": 336,
+    "total_pct": -47.324,
+    "mean_pct": -0.1408,
+    "win_pct": 51.2,
+    "control_mean_pct": -0.1166,
+    "p": 0.77
+   },
+   "W2": {
+    "n": 336,
+    "total_pct": -35.073,
+    "mean_pct": -0.1044,
+    "win_pct": 59.8,
+    "control_mean_pct": -0.1197,
+    "p": 0.383
+   },
+   "W3": {
+    "n": 336,
+    "total_pct": -73.624,
+    "mean_pct": -0.2191,
+    "win_pct": 42.0,
+    "control_mean_pct": -0.1171,
+    "p": 0.963
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 1008,
+    "total_pct": -156.021,
+    "mean_pct": -0.1548,
+    "win_pct": 51.0,
+    "control_mean_pct": -0.1194,
+    "p": 0.893
+   },
+   "blocks_positive": 0,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": -31.198,
+    "ETHUSDT": -37.703,
+    "SOLUSDT": -17.829,
+    "BNBUSDT": -29.237,
+    "XRPUSDT": -14.658,
+    "DOGEUSDT": -25.396
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "Bollinger 20/2 reversion",
+   "W1": {
+    "n": 333,
+    "total_pct": -42.051,
+    "mean_pct": -0.1263,
+    "win_pct": 52.3,
+    "control_mean_pct": -0.1198,
+    "p": 0.61
+   },
+   "W2": {
+    "n": 336,
+    "total_pct": -53.754,
+    "mean_pct": -0.16,
+    "win_pct": 51.5,
+    "control_mean_pct": -0.1175,
+    "p": 0.8
+   },
+   "W3": {
+    "n": 336,
+    "total_pct": -31.508,
+    "mean_pct": -0.0938,
+    "win_pct": 54.8,
+    "control_mean_pct": -0.1184,
+    "p": 0.32
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 1005,
+    "total_pct": -127.313,
+    "mean_pct": -0.1267,
+    "win_pct": 52.8,
+    "control_mean_pct": -0.1183,
+    "p": 0.64
+   },
+   "blocks_positive": 0,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": -27.194,
+    "ETHUSDT": -28.538,
+    "SOLUSDT": -25.319,
+    "BNBUSDT": -21.88,
+    "XRPUSDT": -1.68,
+    "DOGEUSDT": -22.703
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "Bollinger 20/2.5 reversion",
+   "W1": {
+    "n": 278,
+    "total_pct": -45.09,
+    "mean_pct": -0.1622,
+    "win_pct": 44.6,
+    "control_mean_pct": -0.1224,
+    "p": 0.89
+   },
+   "W2": {
+    "n": 258,
+    "total_pct": -11.312,
+    "mean_pct": -0.0438,
+    "win_pct": 55.0,
+    "control_mean_pct": -0.1199,
+    "p": 0.067
+   },
+   "W3": {
+    "n": 291,
+    "total_pct": -25.385,
+    "mean_pct": -0.0872,
+    "win_pct": 54.3,
+    "control_mean_pct": -0.1178,
+    "p": 0.3
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 827,
+    "total_pct": -81.788,
+    "mean_pct": -0.0989,
+    "win_pct": 51.3,
+    "control_mean_pct": -0.1218,
+    "p": 0.217
+   },
+   "blocks_positive": 0,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": -21.089,
+    "ETHUSDT": -7.841,
+    "SOLUSDT": -8.2,
+    "BNBUSDT": -27.416,
+    "XRPUSDT": -9.45,
+    "DOGEUSDT": -7.791
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "Bollinger 20/2 reversion, ADX under 20",
+   "W1": {
+    "n": 200,
+    "total_pct": -35.654,
+    "mean_pct": -0.1783,
+    "win_pct": 48.0,
+    "control_mean_pct": -0.1244,
+    "p": 0.91
+   },
+   "W2": {
+    "n": 246,
+    "total_pct": -50.923,
+    "mean_pct": -0.207,
+    "win_pct": 48.8,
+    "control_mean_pct": -0.1186,
+    "p": 0.947
+   },
+   "W3": {
+    "n": 210,
+    "total_pct": -30.878,
+    "mean_pct": -0.147,
+    "win_pct": 48.6,
+    "control_mean_pct": -0.1169,
+    "p": 0.667
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 656,
+    "total_pct": -117.455,
+    "mean_pct": -0.179,
+    "win_pct": 48.5,
+    "control_mean_pct": -0.1199,
+    "p": 0.957
+   },
+   "blocks_positive": 0,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": -17.769,
+    "ETHUSDT": -27.902,
+    "SOLUSDT": -23.726,
+    "BNBUSDT": -11.432,
+    "XRPUSDT": -23.327,
+    "DOGEUSDT": -13.3
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "Asian range break in London, target 1R",
+   "W1": {
+    "n": 38,
+    "total_pct": -3.552,
+    "mean_pct": -0.0935,
+    "win_pct": 47.4,
+    "control_mean_pct": -0.0996,
+    "p": 0.48
+   },
+   "W2": {
+    "n": 42,
+    "total_pct": 0.965,
+    "mean_pct": 0.023,
+    "win_pct": 57.1,
+    "control_mean_pct": -0.1199,
+    "p": 0.297
+   },
+   "W3": {
+    "n": 41,
+    "total_pct": -0.199,
+    "mean_pct": -0.0049,
+    "win_pct": 43.9,
+    "control_mean_pct": -0.1498,
+    "p": 0.393
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 121,
+    "total_pct": -2.787,
+    "mean_pct": -0.023,
+    "win_pct": 49.6,
+    "control_mean_pct": -0.1078,
+    "p": 0.333
+   },
+   "blocks_positive": 2,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": 8.118,
+    "ETHUSDT": 2.8,
+    "SOLUSDT": -2.463,
+    "BNBUSDT": -6.197,
+    "XRPUSDT": 0.671,
+    "DOGEUSDT": -5.716
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "Asian range break in London, to 16:00",
+   "W1": {
+    "n": 38,
+    "total_pct": -5.659,
+    "mean_pct": -0.1489,
+    "win_pct": 47.4,
+    "control_mean_pct": -0.1157,
+    "p": 0.513
+   },
+   "W2": {
+    "n": 42,
+    "total_pct": 16.365,
+    "mean_pct": 0.3896,
+    "win_pct": 57.1,
+    "control_mean_pct": -0.1113,
+    "p": 0.063
+   },
+   "W3": {
+    "n": 41,
+    "total_pct": -23.912,
+    "mean_pct": -0.5832,
+    "win_pct": 29.3,
+    "control_mean_pct": -0.1331,
+    "p": 0.86
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 121,
+    "total_pct": -13.206,
+    "mean_pct": -0.1091,
+    "win_pct": 44.6,
+    "control_mean_pct": -0.1173,
+    "p": 0.497
+   },
+   "blocks_positive": 1,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": 3.655,
+    "ETHUSDT": 3.653,
+    "SOLUSDT": -2.973,
+    "BNBUSDT": -9.829,
+    "XRPUSDT": -3.31,
+    "DOGEUSDT": -4.403
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "Asian range sweep fade",
+   "W1": {
+    "n": 37,
+    "total_pct": -0.343,
+    "mean_pct": -0.0093,
+    "win_pct": 13.5,
+    "control_mean_pct": -0.1061,
+    "p": 0.207
+   },
+   "W2": {
+    "n": 38,
+    "total_pct": -11.198,
+    "mean_pct": -0.2947,
+    "win_pct": 7.9,
+    "control_mean_pct": -0.1178,
+    "p": 0.897
+   },
+   "W3": {
+    "n": 42,
+    "total_pct": -6.661,
+    "mean_pct": -0.1586,
+    "win_pct": 26.2,
+    "control_mean_pct": -0.1202,
+    "p": 0.62
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 117,
+    "total_pct": -18.202,
+    "mean_pct": -0.1556,
+    "win_pct": 16.2,
+    "control_mean_pct": -0.1242,
+    "p": 0.653
+   },
+   "blocks_positive": 1,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": -10.46,
+    "ETHUSDT": 1.179,
+    "SOLUSDT": 1.967,
+    "BNBUSDT": -5.974,
+    "XRPUSDT": -2.516,
+    "DOGEUSDT": -2.398
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "4h move over 2%, follow 4h",
+   "W1": {
+    "n": 85,
+    "total_pct": -23.883,
+    "mean_pct": -0.281,
+    "win_pct": 44.7,
+    "control_mean_pct": -0.1051,
+    "p": 0.867
+   },
+   "W2": {
+    "n": 117,
+    "total_pct": -26.796,
+    "mean_pct": -0.229,
+    "win_pct": 37.6,
+    "control_mean_pct": -0.1193,
+    "p": 0.717
+   },
+   "W3": {
+    "n": 91,
+    "total_pct": 38.943,
+    "mean_pct": 0.4279,
+    "win_pct": 48.4,
+    "control_mean_pct": -0.1156,
+    "p": 0.04
+   },
+   "rungs": 0,
+   "pooled_W1_W3": {
+    "n": 293,
+    "total_pct": -11.735,
+    "mean_pct": -0.0401,
+    "win_pct": 43.0,
+    "control_mean_pct": -0.1257,
+    "p": 0.25
+   },
+   "blocks_positive": 1,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": -3.454,
+    "ETHUSDT": 11.381,
+    "SOLUSDT": -3.896,
+    "BNBUSDT": 0.881,
+    "XRPUSDT": -16.392,
+    "DOGEUSDT": -0.257
+   }
+  },
+  {
+   "kind": "crypto",
+   "rule": "4h move over 2%, fade 4h",
+   "W1": {
+    "n": 85,
+    "total_pct": 3.483,
+    "mean_pct": 0.041,
+    "win_pct": 47.1,
+    "control_mean_pct": -0.1227,
+    "p": 0.17
+   },
+   "W2": {
+    "n": 117,
+    "total_pct": -1.284,
+    "mean_pct": -0.011,
+    "win_pct": 52.1,
+    "control_mean_pct": -0.1351,
+    "p": 0.243
+   },
+   "W3": {
+    "n": 91,
+    "total_pct": -60.783,
+    "mean_pct": -0.6679,
+    "win_pct": 42.9,
+    "control_mean_pct": -0.1233,
+    "p": 0.963
+   },
+   "rungs": 1,
+   "pooled_W1_W3": {
+    "n": 293,
+    "total_pct": -58.585,
+    "mean_pct": -0.1999,
+    "win_pct": 47.8,
+    "control_mean_pct": -0.127,
+    "p": 0.713
+   },
+   "blocks_positive": 2,
+   "blocks_with_trades": 4,
+   "by_sym_W1_W3": {
+    "BTCUSDT": -8.306,
+    "ETHUSDT": -23.861,
+    "SOLUSDT": -9.304,
+    "BNBUSDT": -10.001,
+    "XRPUSDT": 6.312,
+    "DOGEUSDT": -13.423
+   }
+  }
+ ]
+}
