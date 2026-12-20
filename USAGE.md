@@ -10,7 +10,7 @@ split at each prompt, so one transcript can be two rows. Wall time is active tim
 capped at 10 minutes. Times and weeks are UTC. No pounds figure yet: it waits until list
 prices are checked, not remembered.
 
-Rebuilt 2026-12-13 18:01.
+Rebuilt 2026-12-20 18:01.
 
 ## By month
 
@@ -21,8 +21,8 @@ Rebuilt 2026-12-13 18:01.
 | 2026-10 | scheduled runs | 4.16M | 950.29M | 23.51M | 49.4k |
 | 2026-10 | Luke's sessions | 3.15M | 665.58M | 18.85M | 20.9k |
 | 2026-11 | scheduled runs | 4.59M | 1179.97M | 24.40M | 17.5k |
-| 2026-11 | Luke's sessions | 487.7k | 111.55M | 3.77M | 3.9k |
-| 2026-12 | scheduled runs | 453.5k | 132.24M | 2.36M | 1.1k |
+| 2026-11 | Luke's sessions | 486.1k | 111.48M | 3.73M | 3.9k |
+| 2026-12 | scheduled runs | 673.3k | 185.22M | 4.02M | 1.6k |
 | 2026-12 | Luke's sessions | 151.1k | 33.90M | 789.5k | 440 |
 
 ## Scheduled output by ISO week
@@ -43,7 +43,8 @@ Field Notes with the step that caused it.
 | 2026-W47 | 40 | 1.30M | 1.24M | no |
 | 2026-W48 | 31 | 729.9k | 1.26M | no |
 | 2026-W49 | 3 | 170.7k | 1.11M | no |
-| 2026-W50 | 3 | 282.8k | 822.3k | no |
+| 2026-W50 | 3 | 299.2k | 822.3k | no |
+| 2026-W51 | 3 | 203.3k | 624.6k | no |
 
 ## By session
 
@@ -524,7 +525,6 @@ Field Notes with the step that caused it.
 | 2026-11-13 15:35 | interactive (Luke) | sonnet-5-5 | 21.3k | 2.91M | 264.1k | 52 | 23 min | 5d2f0a43 |
 | 2026-11-13 16:36 | workshop | fable-5-2 | 24.9k | 3.75M | 121.3k | 54 | 5 min | d732978f |
 | 2026-11-13 20:05 | smith | opus-5-5 | 7.1k | 2.05M | 69.2k | 40 | 1 min | 3638dabb |
-| 2026-11-13 20:46 | interactive (Luke) | opus-5-5 | 1.6k | 66.8k | 39.0k | 4 | 0 min | 76895989 |
 | 2026-11-13 20:49 | interactive (Luke) | opus-5-5 | 21.4k | 4.72M | 90.5k | 92 | 12 min | 74659555 |
 | 2026-11-13 23:24 | nightly | opus-5-5 | 68.3k | 27.98M | 242.8k | 282 | 36 min | f5c7bafa |
 | 2026-11-13 23:30 | nightly, child a1a7b0c8 | sonnet-5-5 | 10.7k | 168.5k | 104.1k | 6 | 1 min | f5c7bafa |
@@ -652,4 +652,14 @@ Field Notes with the step that caused it.
 | 2026-12-12 23:36 | nightly, child a87d8f5e | sonnet-5-5 | 8.8k | 175.2k | 107.8k | 6 | 1 min | 5772a710 |
 | 2026-12-12 23:36 | nightly, child a8708378 | sonnet-5-5 | 5.4k | 665.6k | 162.2k | 12 | 0 min | 5772a710 |
 | 2026-12-12 23:36 | nightly, child a1f9bbe5 | haiku-5-5 | 15.8k | 903.9k | 167.8k | 16 | 1 min | 5772a710 |
-| 2026-12-13 18:01 | weekly | opus-5-5 | 650 | 347.2k | 80.3k | 8 | 0 min | cff86619 |
+| 2026-12-13 18:01 | weekly | opus-5-5 | 17.1k | 4.13M | 136.2k | 58 | 3 min | cff86619 |
+| 2026-12-17 21:17 | nightly | opus-5-5 | 32.0k | 4.54M | 261.9k | 48 | 7 min | 108ca810 |
+| 2026-12-17 21:24 | nightly, child a17e69c1 | sonnet-5-5 | 8.7k | 266.4k | 99.0k | 10 | 1 min | 108ca810 |
+| 2026-12-17 21:24 | nightly, child ab214175 | haiku-5-5 | 10.8k | 505.6k | 223.7k | 8 | 1 min | 108ca810 |
+| 2026-12-17 21:24 | nightly, child a790fd82 | sonnet-5-5 | 4.1k | 721.6k | 148.9k | 14 | 0 min | 108ca810 |
+| 2026-12-19 23:23 | nightly | opus-5-5 | 114.8k | 41.71M | 335.8k | 336 | 26 min | 8254baa7 |
+| 2026-12-19 23:24 | nightly, child a05ba462 | sonnet-5-5 | 4.5k | 156.0k | 88.2k | 6 | 0 min | 8254baa7 |
+| 2026-12-19 23:24 | nightly, child a54303ae | sonnet-5-5 | 1.7k | 180.2k | 59.1k | 6 | 0 min | 8254baa7 |
+| 2026-12-19 23:33 | nightly, child a037ca47 | sonnet-5-5 | 10.7k | 170.6k | 107.6k | 6 | 1 min | 8254baa7 |
+| 2026-12-19 23:33 | nightly, child ad1020bc | haiku-5-5 | 15.3k | 616.1k | 200.0k | 10 | 1 min | 8254baa7 |
+| 2026-12-20 18:00 | weekly | opus-5-5 | 806 | 334.0k | 82.6k | 8 | 0 min | ce0a19c6 |
