@@ -17,7 +17,7 @@
   "P-0621",
   "P-0622"
  ],
- "stopped_at": null,
- "stop_reason": null,
+ "stopped_at": "2026-12-23T23:42:23+0000",
+ "stop_reason": "seven verdicts; about 10 calls left under the 150 cap, fewer than a refill plus build takes, so an eighth would stop mid-probe",
  "refills": 5
 }
