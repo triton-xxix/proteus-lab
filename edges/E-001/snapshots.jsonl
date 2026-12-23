@@ -118,3 +118,9 @@
 {"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "funding": "0.00005", "last": 0.04064, "ok": true, "ticker": "NODE", "venue": "gate"}
 {"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "NODE", "venue": "bitget"}
 {"at": "2026-12-18T09:32:57Z", "code": "a543ea55453b49dc814182362a390471", "err": "not in universe", "ok": false, "ticker": "NODE", "venue": "hyperliquid"}
+{"at": "2026-12-23T08:48:52Z", "code": "3cfd3dbd6ace44f9885947067f3a7c61", "err": "HTTP Error 404: Not Found", "ok": false, "ticker": "FLEX", "venue": "binance_usdtm"}
+{"ask": 84.78, "at": "2026-12-23T08:48:52Z", "bid": 84.5, "code": "3cfd3dbd6ace44f9885947067f3a7c61", "funding": "0.00030156", "oi_value": "121032.91", "ok": true, "ticker": "FLEX", "venue": "bybit"}
+{"ask": 84.772, "at": "2026-12-23T08:48:52Z", "bid": 84.584, "code": "3cfd3dbd6ace44f9885947067f3a7c61", "ok": true, "ticker": "FLEX", "venue": "okx"}
+{"at": "2026-12-23T08:48:52Z", "code": "3cfd3dbd6ace44f9885947067f3a7c61", "funding": "0", "last": 84.48, "ok": true, "ticker": "FLEX", "venue": "gate"}
+{"at": "2026-12-23T08:48:52Z", "code": "3cfd3dbd6ace44f9885947067f3a7c61", "err": "HTTP Error 400: Bad Request", "ok": false, "ticker": "FLEX", "venue": "bitget"}
+{"at": "2026-12-23T08:48:52Z", "code": "3cfd3dbd6ace44f9885947067f3a7c61", "err": "not in universe", "ok": false, "ticker": "FLEX", "venue": "hyperliquid"}
