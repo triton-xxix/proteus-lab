@@ -1,0 +1,40 @@
+{
+ "paper": {
+  "beat_5y": 0.2205,
+  "beat_1y": 0.357,
+  "median_wage_5y": -0.75,
+  "five_in_a_row": 63,
+  "free_beat_5y": 0.539,
+  "wait_beat_5y": 0.4912,
+  "ic05_beat_1y": 0.561,
+  "ic10_beat_1y": 0.781
+ },
+ "mine": {
+  "beat_5y": 0.2267,
+  "beat_1y": 0.3708,
+  "median_wage_5y": -0.719,
+  "five_in_a_row": 63,
+  "free_beat_5y": 0.5401,
+  "wait_beat_5y": 0.4941,
+  "ic05_beat_1y": 0.5628,
+  "ic10_beat_1y": 0.7846
+ },
+ "wage": 12.71,
+ "skill_for_the_wage_first_year": {
+  "1000": {
+   "needed_gain_on_account_pct": 610.1,
+   "ic": 1.0,
+   "days_called_right_pct": 100.0
+  },
+  "10000": {
+   "needed_gain_on_account_pct": 61.0,
+   "ic": 0.453,
+   "days_called_right_pct": 65.0
+  },
+  "100000": {
+   "needed_gain_on_account_pct": 6.1,
+   "ic": 0.097,
+   "days_called_right_pct": 53.1
+  }
+ }
+}

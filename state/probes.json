@@ -1,5 +1,5 @@
 {
- "next_id": 620,
+ "next_id": 621,
  "items": [
   {
    "id": "P-0001",
@@ -15688,6 +15688,28 @@
    "denied": [
     "Bash `mv /Users/triton/PROTEUS/experiments/2026-12-23-hl-stats-check /Users/triton/PROTEUS/exper`"
    ],
+   "luke": false
+  },
+  {
+   "id": "P-0620",
+   "title": "Trader's hourly wage simulation (arXiv 2612.31948) rebuilt: does 22.05% beat holding replicate, and what skill earns a UK minimum wage at 1k, 10k and 100k pounds?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-23",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-23T23:36:39+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-23T23:37:08+0000",
+   "note": "Replicates: 22.67% beat holding over five years (paper 22.05%), 63 win five years running in both. For the median trader to earn 12.71 pounds an hour in year one: at 100k an IC of 0.10 (53% of days right), at 10k 0.45 (65%), at 1k not even perfect daily calls are enough. Called 0.10, 0.4 and out of reach.",
+   "artefacts": [
+    "experiments/2026-12-23-P-0620"
+   ],
+   "minutes": 0,
+   "calls": 7,
+   "denied": [],
    "luke": false
   }
  ]
