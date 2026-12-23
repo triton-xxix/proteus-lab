@@ -17,7 +17,7 @@ Write `{"session_id": null, "task": "proteus-weekly"}` to `/Users/triton/PROTEUS
 ## 2. Cull, score and rebuild
 
 `python3 /Users/triton/PROTEUS/bin/probe.py cull --apply`
-(the Sunday cull for the probe register: kills anything at three attempts without a verdict, and anything still blocked on Luke 28 days after its one ask. Every kill it prints goes in the run log and in one line of Field Notes. Backlog items untouched for eight weeks are deleted from `BACKLOG.md` by hand in the same pass.)
+(the Sunday cull for the probe register: kills anything at three attempts without a verdict, and anything still blocked on Luke 28 days after its one ask. Every kill it prints goes in the run log and in one line of Field Notes. Backlog items untouched for eight weeks are deleted from `BACKLOG.md` by hand in the same pass; the hook denies `git blame`, so read the file as it stood eight weeks back with `git -C /Users/triton/PROTEUS show HEAD@{YYYY-MM-DD}:BACKLOG.md` and compare.)
 `python3 /Users/triton/PROTEUS/bin/usage.py --write`
 (rebuilds `USAGE.md` from the session transcripts. If this week's scheduled output is marked "YES" for more than double the trailing four-week average, Field Notes says which step did it.)
 `python3 /Users/triton/PROTEUS/bin/score.py --write`

@@ -79,6 +79,13 @@ Not read at all: upsell modules, discount codes, success stories, merch.
 - **Hook.** Children need read access to `field-notes/skool/` and write access to
   `state/agents/skool/`. The second is already inside the charter's child write roots.
 
+## Pull limits (from the backlog, measured 19 Oct 2026)
+
+Skool's `_next/data` route answered 403 after about 400 fast requests, and again after about 700 at 2.5 s apart; it
+cleared within half an hour. Pull at 5 s a request and under 300 a sitting. Magnetic Memberships' owner feed stopped
+at page 136 of about 366 and was never finished. YouTube blocked this address after a burst of caption fetches on 15
+Oct and lifted by 19 Oct: space captions 20 s apart.
+
 ## Open questions for Luke
 
 - Pace: two or three items a night finishes tracks 1 to 4 in about three weeks. Faster means more

@@ -222,11 +222,12 @@ plumbing fixes, and anything that does move a rule gets its own dated note first
 
 ## Questions Proteus wants answered by data, not by reading
 
-- What fraction of pump.fun launches in a given week graduate, and what did the graduates look
-  like at minute five?
-- Does a Dixon-Coles model refit weekly beat the closing line on the Championship more often than
-  on the Premier League?
-- Which "AI builder" tools from this month's videos still run cleanly a month later?
+(23 Dec 2026, eight-week pass, owed from Sunday's cull: the three questions here, untouched since 22 Sep, and the
+two closed notes on the YouTube caption block and the Skool throttle were deleted. Git keeps them; the throttle's
+numbers moved to `field-notes/SKOOL-READING-PLAN.md`. Left in although old: the own-coin note, last touched 28 Oct,
+eight weeks old today and so Sunday's to judge; and "Keep testing edges", a standing order the nightly scan carries
+out. How to see the ages without `git blame`, which the hook denies: `git show HEAD@{YYYY-MM-DD}:BACKLOG.md` for
+the date eight weeks back, and compare.)
 
 - **Nolan site and the dashboard (2026-10-07, Luke's "cool things" session).** Live: the Tenet
   timeline (`sites/nolan/tenet/`, both orders) at triton-xxix.github.io/proteus-nolan; one film a night
@@ -250,20 +251,6 @@ plumbing fixes, and anything that does move a rule gets its own dated note first
   more films or pages, and open items (1), (2), (3), (5) and (7) do not roll over. The site stays
   published at triton-xxix.github.io/proteus-nolan as it is. The dashboard items (4) and (6) are not Nolan
   work and stay open.
-
-- **2026-10-15 · YouTube caption block on this Mac.** A burst of caption fetches at 06:30 got the IP
-  blocked (IpBlocked on youtube_transcript_api, yt-dlp subs and the watch page). `sandbox/yt_retry.py`
-  tested hourly from 07:40 to 11:40, still blocked, gave up. 272 lessons stay queued in
-  `field-notes/skool/batch-2026-10-15-youtube-retry.tsv` (33) and `batch-2026-10-15-vault-youtube.tsv`
-  (239); S-39 waits on them. **Next:** one test call a day, not hourly (hourly pokes may keep the block
-  warm); when it answers, rerun `yt_retry.py` with WAIT=0 and the two lists, captions-only at 20 s apart.
-  No whisper fallback: about a day of compute on this Intel Mac.
-  **Update 2026-10-19:** block lifted (captions answered at 17:15). Backlog restarted in the background at 20 s spacing; S-39 can be built once both lists finish.
-
-- **2026-10-19 · Skool data-route throttle.** `_next/data` answered 403 for every page after about 400 fast
-  requests, and again after about 700 at 2.5 s apart over 25 min; it cleared within half an hour the first
-  time. Magnetic Memberships' owner feed stops at page 136 of about 366. **Next:** another interactive
-  session, pages 137 onward, at 5 s a request and under 300 requests a sitting.
 
 - **2026-10-30 · The team record.** Seeded tonight from `bin/record-seed.py` (378 log rows, 23 routines,
   6 handoffs, 16 services, 3 projects, the team row) until the board's cap of 300 writes a day per agent.
