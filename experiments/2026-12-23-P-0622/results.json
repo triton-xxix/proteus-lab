@@ -1,0 +1,485 @@
+{
+ "registry_pages": 39,
+ "registry_exhausted": false,
+ "hosts_seen": 2844,
+ "sampled": 120,
+ "answered_keyless": 44,
+ "why_not": [
+  [
+   "HTTP 401",
+   69
+  ],
+  [
+   "unreachable or slow",
+   3
+  ],
+  [
+   "HTTP 503",
+   2
+  ],
+  [
+   "JSONDecodeError",
+   1
+  ],
+  [
+   "HTTP 500",
+   1
+  ]
+ ],
+ "median_chars": 9148.5,
+ "p90_chars": 178887,
+ "worst": [
+  {
+   "tools": 471,
+   "chars": 659889,
+   "input": 288947,
+   "output": 19184,
+   "desc": 120841,
+   "more_pages": false,
+   "host": "busymate.ai"
+  },
+  {
+   "tools": 235,
+   "chars": 399181,
+   "input": 249824,
+   "output": 0,
+   "desc": 50715,
+   "more_pages": false,
+   "host": "api.gosummer.ai"
+  },
+  {
+   "tools": 70,
+   "chars": 294898,
+   "input": 78110,
+   "output": 161752,
+   "desc": 31134,
+   "more_pages": false,
+   "host": "agent.syntropi.ai"
+  },
+  {
+   "tools": 72,
+   "chars": 198441,
+   "input": 98193,
+   "output": 5536,
+   "desc": 75007,
+   "more_pages": false,
+   "host": "agents.flora.ai"
+  },
+  {
+   "tools": 55,
+   "chars": 178887,
+   "input": 66702,
+   "output": 85192,
+   "desc": 12946,
+   "more_pages": false,
+   "host": "hypewave.ai"
+  }
+ ],
+ "at_or_over_260k": 3,
+ "over_40k_chars": 10,
+ "median_tools": 8.0,
+ "chars_per_tool_median": 1242,
+ "share_input": 0.449,
+ "share_output": 0.14,
+ "share_desc": 0.192,
+ "servers_with_output_schema": 13,
+ "seconds": 58,
+ "rows": [
+  {
+   "tools": 471,
+   "chars": 659889,
+   "input": 288947,
+   "output": 19184,
+   "desc": 120841,
+   "more_pages": false,
+   "host": "busymate.ai"
+  },
+  {
+   "tools": 235,
+   "chars": 399181,
+   "input": 249824,
+   "output": 0,
+   "desc": 50715,
+   "more_pages": false,
+   "host": "api.gosummer.ai"
+  },
+  {
+   "tools": 70,
+   "chars": 294898,
+   "input": 78110,
+   "output": 161752,
+   "desc": 31134,
+   "more_pages": false,
+   "host": "agent.syntropi.ai"
+  },
+  {
+   "tools": 72,
+   "chars": 198441,
+   "input": 98193,
+   "output": 5536,
+   "desc": 75007,
+   "more_pages": false,
+   "host": "agents.flora.ai"
+  },
+  {
+   "tools": 55,
+   "chars": 178887,
+   "input": 66702,
+   "output": 85192,
+   "desc": 12946,
+   "more_pages": false,
+   "host": "hypewave.ai"
+  },
+  {
+   "tools": 92,
+   "chars": 173602,
+   "input": 80820,
+   "output": 4792,
+   "desc": 27522,
+   "more_pages": false,
+   "host": "mcp.robowrite.ai"
+  },
+  {
+   "tools": 26,
+   "chars": 79072,
+   "input": 14223,
+   "output": 33156,
+   "desc": 24723,
+   "more_pages": false,
+   "host": "mcp.opensouk.ai"
+  },
+  {
+   "tools": 20,
+   "chars": 67895,
+   "input": 42369,
+   "output": 0,
+   "desc": 18441,
+   "more_pages": false,
+   "host": "mcp.refora.ai"
+  },
+  {
+   "tools": 19,
+   "chars": 45184,
+   "input": 24798,
+   "output": 1495,
+   "desc": 14088,
+   "more_pages": false,
+   "host": "api.galon.ai"
+  },
+  {
+   "tools": 49,
+   "chars": 43096,
+   "input": 16969,
+   "output": 0,
+   "desc": 14469,
+   "more_pages": false,
+   "host": "botpolis.ai"
+  },
+  {
+   "tools": 24,
+   "chars": 28512,
+   "input": 9286,
+   "output": 9449,
+   "desc": 4917,
+   "more_pages": false,
+   "host": "lhub.ai"
+  },
+  {
+   "tools": 18,
+   "chars": 23464,
+   "input": 13907,
+   "output": 0,
+   "desc": 5343,
+   "more_pages": false,
+   "host": "plantguide.ae"
+  },
+  {
+   "tools": 8,
+   "chars": 22872,
+   "input": 8713,
+   "output": 5408,
+   "desc": 6809,
+   "more_pages": false,
+   "host": "makerportal.ai"
+  },
+  {
+   "tools": 23,
+   "chars": 19958,
+   "input": 6369,
+   "output": 414,
+   "desc": 7197,
+   "more_pages": false,
+   "host": "mcp.retailgroceryfetch.ai"
+  },
+  {
+   "tools": 18,
+   "chars": 19188,
+   "input": 9467,
+   "output": 0,
+   "desc": 4825,
+   "more_pages": false,
+   "host": "dropslop.ai"
+  },
+  {
+   "tools": 19,
+   "chars": 15980,
+   "input": 8851,
+   "output": 0,
+   "desc": 2506,
+   "more_pages": false,
+   "host": "x402.catalystdesk.ai"
+  },
+  {
+   "tools": 4,
+   "chars": 14046,
+   "input": 1570,
+   "output": 8991,
+   "desc": 1713,
+   "more_pages": false,
+   "host": "api.kaleto.ai"
+  },
+  {
+   "tools": 7,
+   "chars": 12846,
+   "input": 8278,
+   "output": 0,
+   "desc": 3194,
+   "more_pages": false,
+   "host": "mcp.taasky.ai"
+  },
+  {
+   "tools": 9,
+   "chars": 11526,
+   "input": 4092,
+   "output": 0,
+   "desc": 4850,
+   "more_pages": false,
+   "host": "olud.ai"
+  },
+  {
+   "tools": 8,
+   "chars": 10761,
+   "input": 6940,
+   "output": 0,
+   "desc": 2085,
+   "more_pages": false,
+   "host": "www.iolee.ai"
+  },
+  {
+   "tools": 9,
+   "chars": 9717,
+   "input": 3965,
+   "output": 0,
+   "desc": 3939,
+   "more_pages": false,
+   "host": "app.bezal.ai"
+  },
+  {
+   "tools": 8,
+   "chars": 9627,
+   "input": 3116,
+   "output": 0,
+   "desc": 4105,
+   "more_pages": false,
+   "host": "machinerelations.ai"
+  },
+  {
+   "tools": 9,
+   "chars": 8670,
+   "input": 4169,
+   "output": 0,
+   "desc": 2293,
+   "more_pages": false,
+   "host": "mapsdata.ai"
+  },
+  {
+   "tools": 6,
+   "chars": 7941,
+   "input": 3144,
+   "output": 0,
+   "desc": 3363,
+   "more_pages": false,
+   "host": "getgents.ai"
+  },
+  {
+   "tools": 10,
+   "chars": 6455,
+   "input": 3999,
+   "output": 0,
+   "desc": 1902,
+   "more_pages": false,
+   "host": "orodruin.ai"
+  },
+  {
+   "tools": 3,
+   "chars": 5937,
+   "input": 3686,
+   "output": 0,
+   "desc": 1612,
+   "more_pages": false,
+   "host": "bumit.ai"
+  },
+  {
+   "tools": 4,
+   "chars": 5702,
+   "input": 2865,
+   "output": 0,
+   "desc": 1860,
+   "more_pages": false,
+   "host": "api.escro.ai"
+  },
+  {
+   "tools": 5,
+   "chars": 5504,
+   "input": 3416,
+   "output": 0,
+   "desc": 1570,
+   "more_pages": false,
+   "host": "api.askmiles.ai"
+  },
+  {
+   "tools": 3,
+   "chars": 5042,
+   "input": 4260,
+   "output": 0,
+   "desc": 349,
+   "more_pages": false,
+   "host": "console.nace.ai"
+  },
+  {
+   "tools": 4,
+   "chars": 4760,
+   "input": 2452,
+   "output": 980,
+   "desc": 536,
+   "more_pages": false,
+   "host": "www.partnerwith.ai"
+  },
+  {
+   "tools": 2,
+   "chars": 4370,
+   "input": 1744,
+   "output": 766,
+   "desc": 868,
+   "more_pages": false,
+   "host": "ai-akari.ai"
+  },
+  {
+   "tools": 9,
+   "chars": 4081,
+   "input": 1348,
+   "output": 0,
+   "desc": 2151,
+   "more_pages": false,
+   "host": "blast-radius.ai"
+  },
+  {
+   "tools": 3,
+   "chars": 3214,
+   "input": 1082,
+   "output": 0,
+   "desc": 947,
+   "more_pages": false,
+   "host": "www.mycoloringpages.ai"
+  },
+  {
+   "tools": 2,
+   "chars": 3117,
+   "input": 2137,
+   "output": 0,
+   "desc": 565,
+   "more_pages": false,
+   "host": "freudly.ai"
+  },
+  {
+   "tools": 6,
+   "chars": 2585,
+   "input": 1351,
+   "output": 0,
+   "desc": 606,
+   "more_pages": false,
+   "host": "mcp.agenticterminal.ai"
+  },
+  {
+   "tools": 1,
+   "chars": 2287,
+   "input": 1445,
+   "output": 0,
+   "desc": 772,
+   "more_pages": false,
+   "host": "heatpump.sourcemill.ai"
+  },
+  {
+   "tools": 2,
+   "chars": 1110,
+   "input": 219,
+   "output": 0,
+   "desc": 781,
+   "more_pages": false,
+   "host": "rabbitmq-elasticsearch-mysql-stack-generator.getvda.ai"
+  },
+  {
+   "tools": 2,
+   "chars": 831,
+   "input": 219,
+   "output": 0,
+   "desc": 502,
+   "more_pages": false,
+   "host": "google-auth-oauthlib-langchain-la-c1a755.getvda.ai"
+  },
+  {
+   "tools": 2,
+   "chars": 817,
+   "input": 219,
+   "output": 0,
+   "desc": 488,
+   "more_pages": false,
+   "host": "llm-orchestration-agent-langchain-openai.getvda.ai"
+  },
+  {
+   "tools": 2,
+   "chars": 814,
+   "input": 219,
+   "output": 0,
+   "desc": 485,
+   "more_pages": false,
+   "host": "structured-output-mcp-traced-agent.getvda.ai"
+  },
+  {
+   "tools": 2,
+   "chars": 814,
+   "input": 219,
+   "output": 0,
+   "desc": 485,
+   "more_pages": false,
+   "host": "structured-output-mcp-agent-langchain-core.getvda.ai"
+  },
+  {
+   "tools": 2,
+   "chars": 814,
+   "input": 219,
+   "output": 0,
+   "desc": 485,
+   "more_pages": false,
+   "host": "structured-output-agent-c2ddcc.getvda.ai"
+  },
+  {
+   "tools": 2,
+   "chars": 771,
+   "input": 219,
+   "output": 0,
+   "desc": 442,
+   "more_pages": false,
+   "host": "auth-token-mcp-traced-service.getvda.ai"
+  },
+  {
+   "tools": 2,
+   "chars": 741,
+   "input": 408,
+   "output": 0,
+   "desc": 201,
+   "more_pages": false,
+   "host": "mcp.moceanapi.ai"
+  }
+ ]
+}

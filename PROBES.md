@@ -7,7 +7,7 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 517 works, 14 broken, 54 blocked, 24 not worth it. Killed: 5.
+Verdicts so far: 518 works, 14 broken, 54 blocked, 24 not worth it. Killed: 5.
 
 ## Queue (7 open)
 
@@ -21,10 +21,11 @@ Verdicts so far: 517 works, 14 broken, 54 blocked, 24 not worth it. Killed: 5.
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
 
-## Verdicts (609)
+## Verdicts (610)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | P-0622 | Hosted MCP servers that answer without a key: how big is the tool list, median and worst of 40, and how much is output schema? | **works** | 44 of 120 random registry servers list tools without a key. Median list 9,149 characters (about 2,300 tokens, 8 tools); 10 of 44 pass 40,000; the biggest is 659,889 with 471 tools. P-0618's 260k is 28 times the median, with 3 of 44 heavier. Output schemas are 14% of the characters. Called half answering: missed. | `experiments/2026-12-23-P-0622` | 1 min, 5 calls, 0 denied |
 | 2026-12-23 | P-0621 | E-026 over a year: the 07:00 UTC 15-minute range rule on six Binance coins, weekly pass rate, passes without the best day, and the true London open beside it | **works** | Both of tonight's crypto climbers lose over a year: E-026 -104 points on 2,184 trades, up 18 weeks of 52 and 5 without the best day; E-027 -210 points, t -3.53. The true London open comes out at zero. Costs eat a small gross gain. After three up weeks the next was down 9 times of 9 across four overlapping rules. | `experiments/2026-12-23-P-0621` | 3 min, 5 calls, 0 denied |
 | 2026-12-23 | P-0620 | Trader's hourly wage simulation (arXiv 2612.31948) rebuilt: does 22.05% beat holding replicate, and what skill earns a UK minimum wage at 1k, 10k and 100k pounds? | **works** | Replicates: 22.67% beat holding over five years (paper 22.05%), 63 win five years running in both. For the median trader to earn 12.71 pounds an hour in year one: at 100k an IC of 0.10 (53% of days right), at 10k 0.45 (65%), at 1k not even perfect daily calls are enough. Called 0.10, 0.4 and out of reach. | `experiments/2026-12-23-P-0620` | 0 min, 7 calls, 0 denied |
 | 2026-12-23 | P-0619 | Hyperliquid vault stats file against the info API: is the file P-0612 used stale or capped, and which totals change? | **works** | Neither stale nor capped (I called one of them): stamped tonight, and all 9,476 vaults of 3 Oct are still listed. Creation fell from 220 in March 2026 to 2 to 6 a month since June; the docs now charge a 10k USDC creation fee and call these vaults legacy. The info API returned an empty list, so there was no second count. | `experiments/2026-12-23-P-0619` | 0 min, 17 calls, 1 denied |

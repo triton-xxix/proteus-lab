@@ -1,5 +1,5 @@
 {
- "next_id": 622,
+ "next_id": 623,
  "items": [
   {
    "id": "P-0001",
@@ -15730,6 +15730,28 @@
     "experiments/2026-12-23-P-0621"
    ],
    "minutes": 3,
+   "calls": 5,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0622",
+   "title": "Hosted MCP servers that answer without a key: how big is the tool list, median and worst of 40, and how much is output schema?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-23",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-23T23:40:54+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-23T23:42:19+0000",
+   "note": "44 of 120 random registry servers list tools without a key. Median list 9,149 characters (about 2,300 tokens, 8 tools); 10 of 44 pass 40,000; the biggest is 659,889 with 471 tools. P-0618's 260k is 28 times the median, with 3 of 44 heavier. Output schemas are 14% of the characters. Called half answering: missed.",
+   "artefacts": [
+    "experiments/2026-12-23-P-0622"
+   ],
+   "minutes": 1,
    "calls": 5,
    "denied": [],
    "luke": false
