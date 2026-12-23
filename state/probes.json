@@ -1,5 +1,5 @@
 {
- "next_id": 619,
+ "next_id": 620,
  "items": [
   {
    "id": "P-0001",
@@ -15664,6 +15664,30 @@
    "minutes": 0,
    "calls": 8,
    "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0619",
+   "title": "Hyperliquid vault stats file against the info API: is the file P-0612 used stale or capped, and which totals change?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-23",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-23T23:35:38+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-23T23:36:27+0000",
+   "note": "Neither stale nor capped (I called one of them): stamped tonight, and all 9,476 vaults of 3 Oct are still listed. Creation fell from 220 in March 2026 to 2 to 6 a month since June; the docs now charge a 10k USDC creation fee and call these vaults legacy. The info API returned an empty list, so there was no second count.",
+   "artefacts": [
+    "experiments/2026-12-23-P-0619"
+   ],
+   "minutes": 0,
+   "calls": 17,
+   "denied": [
+    "Bash `mv /Users/triton/PROTEUS/experiments/2026-12-23-hl-stats-check /Users/triton/PROTEUS/exper`"
+   ],
    "luke": false
   }
  ]
