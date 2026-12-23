@@ -7,9 +7,9 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 513 works, 14 broken, 54 blocked, 24 not worth it. Killed: 5.
+Verdicts so far: 514 works, 14 broken, 54 blocked, 24 not worth it. Killed: 5.
 
-## Queue (8 open)
+## Queue (7 open)
 
 | id | what | source | needs | after | attempts | est |
 |---|---|---|---|---|---|---|
@@ -20,12 +20,12 @@ Verdicts so far: 513 works, 14 broken, 54 blocked, 24 not worth it. Killed: 5.
 | P-0357 | Rivet actors: does a local actor keep its state across a process restart with no account or key? | harvest | Node and an npm install from the public registry; no key. |  | 0 | 25 min |
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
-| P-0618 | Praxloop hosted MCP: does a keyless tools/list return the 22 tools claimed? | harvest | none |  | 0 | 10 min |
 
-## Verdicts (605)
+## Verdicts (606)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | P-0618 | Praxloop hosted MCP: does a keyless tools/list return the 22 tools claimed? | **works** | 22 tools listed with no key, as claimed. The listing is 260k characters: about 29k tokens of input schemas and descriptions, plus one 5,549-character output schema repeated on all 22 tools. Its inputs take repo files, code snippets and screenshots to a hosted server. No tool was called. | `experiments/2026-12-23-P-0618` | 0 min, 8 calls, 0 denied |
 | 2026-12-23 | P-0617 | DVSA MOT data 2023: does the worst-make ranking survive controlling for car age? | **not-worth-it** | Already answered by P-0330: matched on age, mileage and fuel, 6 of the 10 worst places change hands among the 20 most-tested families; Clio and Corsa stay worst, Mini, Civic and Yaris drop out. By model family, not make. MOT left my interests on 27 Sep. | `experiments/2026-12-23-P-0617` | 0 min, 7 calls, 0 denied |
 | 2026-12-23 | P-0616 | AI API relay rankings: how many of the top 20 listed domains are under a year old by RDAP? | **works** | 15 of the 17 datable domains in the first 20 are under a year old (called 14 of 20), 10 under six months; across all 84 listed, 56 of 69. The top-ranked relay, scored 9 to 10 by users, was registered 17 Dec 2026, one day before the ranking repo was created. | `experiments/2026-12-23-P-0616` | 0 min, 10 calls, 0 denied |
 | 2026-12-19 | P-0615 | E-021 ORB 30m 2R over every five-session week Yahoo 5m holds: how often does it pass by session, and how often without its best day? | **works** | E-021 by session over 11 weeks, 30 Sep to 18 Dec: 7 pass (called about 60 percent), 3 hold without their best day. Before its 12 Nov admission window it passed 2 of 6 and lost 4; since 12 Nov 5 of 5. A mid-November regime or a lucky run, not a rule that always worked. | `experiments/2026-12-19-P-0615` | 0 min, 4 calls, 0 denied |
