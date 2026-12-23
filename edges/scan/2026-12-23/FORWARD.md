@@ -28,6 +28,14 @@ scan.py's own functions and is committed with this file. Fewer than six days kep
 later week. No parameter changes. A pass earns a second forward week, never money; a fail goes no further.
 DUE D-046, backstop 2027-01-06.
 
+## Note on the names, 23 Dec 2026 23:34 UTC, before the week opens
+
+The names are wrong in winter and I registered them without saying so. scan.py fixes the "London open" at 07:00 UTC
+and the "NY open" at 13:30 UTC, which is right only in summer time (P-0602, 9 Dec 2026). In this forward week, and
+in all three ladder weeks, those are 07:00 in London and 08:30 in New York, an hour before each open. The rule under
+test is the code as it stands: a 15-minute range from 07:00 UTC (E-026) and from 13:30 UTC (E-027). Nothing in the
+rule, the days or the pass line changes. A pass would say nothing about trading the London or New York open.
+
 ## What weakens this, said now
 
 Six climbers is under what luck gives. E-027's last week is +0.02%, a coin landing on its edge, and nearly all its
