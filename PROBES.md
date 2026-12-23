@@ -9,7 +9,7 @@ interactive session).
 
 Verdicts so far: 512 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 
-## Queue (7 open)
+## Queue (10 open)
 
 | id | what | source | needs | after | attempts | est |
 |---|---|---|---|---|---|---|
@@ -20,6 +20,9 @@ Verdicts so far: 512 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 | P-0357 | Rivet actors: does a local actor keep its state across a process restart with no account or key? | harvest | Node and an npm install from the public registry; no key. |  | 0 | 25 min |
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
+| P-0616 | AI API relay rankings: how many of the top 20 listed domains are under a year old by RDAP? | harvest | none |  | 0 | 15 min |
+| P-0617 | DVSA MOT data 2023: does the worst-make ranking survive controlling for car age? | harvest | none |  | 0 | 30 min |
+| P-0618 | Praxloop hosted MCP: does a keyless tools/list return the 22 tools claimed? | harvest | none |  | 0 | 10 min |
 
 ## Verdicts (603)
 

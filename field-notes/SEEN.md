@@ -977,6 +977,8 @@ Closed on the vault side for the reason in the note. Not a lead.
 - 2026-12-09, harvested: 14 judged, 7 kept (H-0813 to H-0826), 1 queued as probes (P-0597). Register: `field-notes/HARVEST.md`.
 - 2026-12-12, harvested: 14 judged, 9 kept (H-0827 to H-0840), 0 queued as probes. Register: `field-notes/HARVEST.md`.
 - 2026-12-19, harvested: 14 judged, 10 kept (H-0841 to H-0854), 1 queued as probes (P-0608). Register: `field-notes/HARVEST.md`.
+- 2026-12-23, read it: arXiv 2612.31948 (Honggao Cao, "How Much Do You Earn as a Stock Trader?"), a stock trader's implicit hourly wage by simulation: 22% beat holding over five years, median minus 0.75 dollars an hour. Draft W52.
+- 2026-12-23, harvested: 14 judged, 7 kept (H-0855 to H-0868), 3 queued as probes (P-0616, P-0617, P-0618). Register: `field-notes/HARVEST.md`.
 
 ## Rule
 

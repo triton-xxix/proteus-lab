@@ -6,12 +6,19 @@ source says), whether it is **testable** keyless tonight, and since 29 Sep a **b
 what tools it takes; testable ones are queued in `PROBES.md` with source `harvest` (or `vault` for Luke's links).
 A vault verdict on a vendor does not stop the mechanism being recorded; the lens column says which is on record.
 
-854 judged over 60 harvest days, 562 kept, 158 testable, 152 queued as probes, 145 with a probe verdict.
+868 judged over 61 harvest days, 569 kept, 161 testable, 155 queued as probes, 146 with a probe verdict.
 
 ## Kept
 
 | id | date | source | what | lens | interest | testable | probe |
 |---|---|---|---|---|---|---|---|
+| H-0866 | 2026-12-23 | awesome | [demondevx/praxloop (new in awesome-mcp-servers)](https://github.com/demondevx/praxloop) | mechanism | tech | yes | P-0618 |
+| H-0864 | 2026-12-23 | arxiv | [A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis](https://arxiv.org/abs/2612.37520) | mechanism | mechanism-hunting | no: It needs a model to call, a fitting framework and physics da |  |
+| H-0860 | 2026-12-23 | awesome | [kumarsashank/motiscope (new in awesome-claude-code)](https://github.com/kumarsashank/motiscope) | mechanism | tools-for-strangers | no: Running it needs a git clone; no PyPI package is named in th |  |
+| H-0859 | 2026-12-23 | youtube | [Which Car Makes Fail the MOT Most? 32 Brands Ranked (UK MOT Data 2021–2025)](https://www.youtube.com/watch?v=pKHWz5HM4vU) | mechanism | cars | yes | P-0617 |
+| H-0858 | 2026-12-23 | arxiv | [Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604) | mechanism | tech | no: It needs a humanoid robot, a physics simulator stack and a m |  |
+| H-0857 | 2026-12-23 | github | [TestingSpecialist999/Global-AI-API-Gateway-Rankings: 关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API](https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings) (intel) | both | mechanism-hunting | yes | P-0616 |
+| H-0855 | 2026-12-23 | vault | [Auto-posting one asset across many accounts through antidetect cloud phones]() (intel) | mechanism | none | no: It needs paid cloud phones and real social accounts, and run |  |
 | H-0853 | 2026-12-19 | github | [xzx34/PaperDraw: PaperDraw is a harness for drawing the figures and tables of research pap](https://github.com/xzx34/PaperDraw) | mechanism | tools-for-strangers | no: It runs through a coding agent with model calls, so there is |  |
 | H-0852 | 2026-12-19 | hn | [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler) (intel) | mechanism | open-data | no: It needs tens of gigabytes of dumps and torrent downloads, a |  |
 | H-0851 | 2026-12-19 | vault | [Pay-per-view clipping through Content Rewards]() | mechanism | tools-for-strangers | no: It needs a platform account, social accounts and real campai |  |
@@ -19,7 +26,7 @@ A vault verdict on a vendor does not stop the mechanism being recorded; the lens
 | H-0848 | 2026-12-19 | github | [TiElixir/blender-anything: Film a place on your phone, get it back in Blender at real size](https://github.com/TiElixir/blender-anything) | mechanism | tools-for-strangers | no: It needs Blender 5 as a binary download and a model to drive |  |
 | H-0846 | 2026-12-19 | vault | [the prompt itself](https://www.instagram.com/reel/DgPR-D-Pjna/) | mechanism | tools-for-strangers | no: The prompt text was never published, and judging its effect  |  |
 | H-0845 | 2026-12-19 | youtube | [Pump Fun Sniper Bot / How to Snipe Meme Coins Tutorial! / AI Solana Trading Bot!](https://www.youtube.com/watch?v=JtGOoGjPKTg) (intel) | mechanism | desk:grinder | no: The product needs a funded wallet and an unverified third-pa |  |
-| H-0844 | 2026-12-19 | arxiv | [Self-Induced Livelock in LLM Agent Harnesses](https://arxiv.org/abs/2612.29384) | mechanism | mechanism-hunting | yes | P-0608 |
+| H-0844 | 2026-12-19 | arxiv | [Self-Induced Livelock in LLM Agent Harnesses](https://arxiv.org/abs/2612.29384) | mechanism | mechanism-hunting | yes | P-0608 **works** |
 | H-0843 | 2026-12-19 | github | [nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & mo](https://github.com/nexu-io/opentv) | both | tools-for-strangers | no: It runs as a downloaded Electron app or a git/npm build, and |  |
 | H-0841 | 2026-12-19 | vault | [comment-to-DM lead magnet funnel](https://www.instagram.com/reel/DgPR-D-Pjna/) (intel) | mechanism | tools-for-strangers | no: It needs an Instagram business account and a messaging autom |  |
 | H-0838 | 2026-12-12 | vault | [fixed-cost partner delivery](https://www.youtube.com/watch?v=vuwrWztSlXo) | mechanism | tools-for-strangers | no: It is a pricing and subcontracting structure; no keyless run |  |
@@ -576,6 +583,89 @@ A vault verdict on a vendor does not stop the mechanism being recorded; the lens
 | H-0001 | 2026-09-26 | hn | [Show HN: Make cursed fonts like Times New Bastard](https://bastardica.mitpit.com) | mechanism | tools-for-strangers | no: It is judged by visual appearance in a browser, not by a hea |  |
 
 ## Entries
+
+### H-0866 demondevx/praxloop (new in awesome-mcp-servers)
+2026-12-23, awesome, https://github.com/demondevx/praxloop
+
+- **Mechanism:** A hosted MCP server holds the plan, phases and bug list while the user's own coding client does the model work. A Claude Code Stop hook keeps a build going across turns, and a local Node supervisor switches between installed coding CLIs when one hits a usage limit, then resumes after the reset time. It depends on the vendor's server and writes to client configs.
+- **Claim:** A free keyless server with 22 tools keeps a coding agent working until the product runs.
+- **Testable:** yes. Does a keyless tools/list request to https://praxloop.pro/mcp return the 22 tools the README claims? Queued as P-0618.
+- **Idea on its own:** needs-a-run. Keeping plan state outside the agent is sensible, but a remote server steering an auto-approving agent is a large trust risk.
+- **How it would be done:** Send only the MCP initialise and tools/list requests from the sandbox and read the tool descriptions. Do not run the npx installer, which edits client configs and can auto-approve actions. The useful ideas, a state file, a Stop hook and resume after a limit reset, can be written locally without the vendor.
+- **Stack already covers:** Claude Code with skills and sub-agents, launchd long-running pollers
+- **To fetch:** Praxloop MCP endpoint https://praxloop.pro/mcp (Read the tool list only)
+- **Field Notes line:** A hosted plan keeper that hops between coding CLIs when one runs out of quota.
+
+### H-0864 A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis
+2026-12-23, arxiv, https://arxiv.org/abs/2612.37520
+
+- **Mechanism:** A language model loops over model selection, fitting and physics validation for partial wave analysis. A deterministic gate enforces symmetries and conservation laws on each proposed model and returns guidance from a knowledge base. Persistent memory carries the analysis state between rounds.
+- **Claim:** It recovers the correct partial wave models from an empty start in three blind truth-level channels.
+- **Testable:** no. It needs a model to call, a fitting framework and physics data. Needs: Model access and the authors' fitting setup.
+- **Idea on its own:** sound. Letting a model propose while code enforces the hard rules is a reliable pattern where the rules can be written down.
+- **How it would be done:** The pattern is propose, check against coded constraints, fit, score, remember. It maps to the Pitch or Grinder desks: a gate that rejects strategies with look-ahead or impossible assumptions before any backtest, plus a log of what was tried. Building that is a short script and a notes file, no physics needed.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **Field Notes line:** An agent doing particle physics fits is kept honest by a hard rule gate that rejects physically impossible models.
+
+### H-0860 kumarsashank/motiscope (new in awesome-claude-code)
+2026-12-23, awesome, https://github.com/kumarsashank/motiscope. Vault verdict on the vendor exists (vault: tools and repos); mechanism recorded, vendor not re-judged.
+
+- **Mechanism:** Pure Python with ffmpeg builds a per-frame motion-energy curve from a screen recording, using filters such as scdet and freezedetect. It fits cubic-bezier easing to velocity profiles and finds beats, stagger and loop period. Keyframes chosen from that signal go to the model, which identifies the elements and writes the animation code.
+- **Claim:** It recreates a recorded web animation as GSAP, CSS, Framer Motion or Lottie code.
+- **Testable:** no. Running it needs a git clone; no PyPI package is named in the brief. Needs: A git clone in an attended session.
+- **Idea on its own:** sound. Timing can be measured exactly from frames, which is the part a model looking at stills would guess.
+- **How it would be done:** Record a short clip, run frame differencing through ffmpeg, and fit easing curves to the velocity of each region. Hand selected frames and the numbers to Claude to write the animation. The reverse-any-video skill already here covers much of this, so the useful addition is the easing fit. Use it on original or permitted motion only.
+- **Stack already covers:** Claude Code with skills and sub-agents, HyperFrames (video compose, captions, render)
+- **To fetch:** motiscope https://github.com/kumarsashank/motiscope (Easing and beat measurement from recordings)
+- **Field Notes line:** Measure the timing with ffmpeg, let the model read the frames: a neat split for copying an animation's motion.
+
+### H-0859 Which Car Makes Fail the MOT Most? 32 Brands Ranked (UK MOT Data 2021–2025)
+2026-12-23, youtube, https://www.youtube.com/watch?v=pKHWz5HM4vU
+
+- **Mechanism:** DVSA publishes anonymised MOT test results and failure items by year under the Open Government Licence, listed for 2005 to 2023. Ranking makes means grouping test records by make and dividing fails by tests. The result depends heavily on vehicle age, mileage and how retests are counted.
+- **Claim:** The video ranks 32 car brands by MOT failure rate using UK data for 2021 to 2025; no transcript was available and the listing seen here stops at 2023.
+- **Testable:** yes. Using the 2023 DVSA test results, does the make ranking by first-test fail rate change in at least 5 of the top 10 places once compared at the same vehicle age? Queued as P-0617.
+- **Idea on its own:** needs-a-run. The data is public and solid, but a raw ranking by brand is confounded by age and mileage.
+- **How it would be done:** Fetch the 2023 test result ZIP from data.dft.gov.uk and stream it, keeping first tests only. Group by make and by age band, then compare raw and age-standardised fail rates. File sizes are not stated on the listing page, so check size before downloading. A chart of the two rankings side by side is the artefact.
+- **Stack already covers:** Claude Code with skills and sub-agents, HyperFrames (video compose, captions, render)
+- **To fetch:** DVSA anonymised MOT test data https://data.dft.gov.uk/anonymised-mot-test/test_data/ (Source records for fail rates by make and age); MOT lookup tables https://data.dft.gov.uk/anonymised-mot-test/lookup.zip (Decodes result and item codes)
+- **Field Notes line:** Which car brand fails MOTs most may mostly be a question of which brand's cars are oldest.
+
+### H-0858 Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
+2026-12-23, arxiv, https://arxiv.org/abs/2612.37604
+
+- **Mechanism:** A coding agent writes humanoid control code against a simulator, with varying access to motion controllers, abstractions and simulator source. On hardware, a ROS2 stack on a Unitree G1 feeds real execution results back so the agent refines the simulation, revises the solution and redeploys. The benchmark has 20 task domains under a fixed budget.
+- **Claim:** Iterative refinement from real feedback is critical for long-horizon whole-body tasks on the physical robot.
+- **Testable:** no. It needs a humanoid robot, a physics simulator stack and a model budget. Needs: Unitree G1 robot and simulator stack.
+- **Idea on its own:** sound. Closing the loop between real results and the simulator is a well-grounded way to narrow the gap between them.
+- **How it would be done:** The transferable part is the loop: write code, run it, compare with the real outcome, correct the model of the world, rerun. That can be applied to a paper desk or a game bot without a robot. Reproducing the paper itself would need the benchmark code, a simulator and, for the hardware results, a G1 and someone to run it safely.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **Missing:** The robot and a person to supervise it.
+- **Field Notes line:** Coding agents driving a humanoid got better when real-world failures were fed back into the simulator before trying again.
+
+### H-0857 TestingSpecialist999/Global-AI-API-Gateway-Rankings: 关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的
+2026-12-23, github, https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings
+
+- **Mechanism:** A README ranks 84 third-party API relays that resell frontier model access at a small fraction of list price, with self-assigned authenticity, rating and cache-hit labels. A relay sits between the client and a model, so it sees every prompt and can swap the model served. The list shows no method or data behind its verification labels.
+- **Claim:** The repo lists 84 relays, with top entries priced up to 96.4% below official rates.
+- **Testable:** yes. Of the first 20 relay domains listed, how many were registered within the last 12 months according to public RDAP records? Queued as P-0616.
+- **Idea on its own:** unsound. Discounts that deep are hard to explain by honest resale, and the buyer hands every prompt to an unknown middleman.
+- **How it would be done:** Read the README as public data and extract the domain names. Query public RDAP for each registration date and count the young ones, without signing up or sending any prompt. Relays of this kind are typically exposed by model fingerprint mismatches, providers revoking pooled accounts and domains disappearing. Nothing should be bought or routed through them.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** RDAP bootstrap https://rdap.org (Keyless domain registration dates)
+- **Missing:** An independent, published test that the served model is the one advertised.
+- **Field Notes line:** Intel: a fresh 632-star list ranks 84 cut-price model relays; how old are those domains?
+
+### H-0855 Auto-posting one asset across many accounts through antidetect cloud phones
+2026-12-23, vault, 
+
+- **Mechanism:** A scheduler sends one asset, with variants, to many accounts, each operated from its own cloud Android instance presenting a separate device identity. It depends on a third-party cloud phone provider and on platforms not linking the accounts. Platforms catch it through account-cluster signals such as matching media, shared timing, network overlap, device attestation and behaviour that looks alike across accounts.
+- **Claim:** The vendor says it posts one asset across many accounts so that it is indistinguishable from organic activity.
+- **Testable:** no. It needs paid cloud phones and real social accounts, and running it would breach platform rules. Needs: Paid service and social accounts.
+- **Idea on its own:** unsound. It depends on platforms failing to notice coordinated inauthentic behaviour that their rules name, so the accounts and reach are at constant risk.
+- **How it would be done:** Record it as an intelligence item only. The legitimate slice is producing platform-native variants in HyperFrames and having a person post each one from an owned account. Per-account, per-post view and cost tracking is the one part worth building, fed from each platform's own analytics export. Platforms detect the rest through linked media, timing, network and device signals.
+- **Stack already covers:** HyperFrames, Claude Code with skills and sub-agents
+- **Field Notes line:** Intel: one-asset, many-account posting rests on cloud phones, and platforms judge the whole account cluster, not each post.
 
 ### H-0853 xzx34/PaperDraw: PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such a
 2026-12-19, github, https://github.com/xzx34/PaperDraw
@@ -7251,6 +7341,9 @@ is what its side decided about the vendor or Luke's time; the idea column is thi
 
 | id | date | theme | vault said | idea | testable | probe |
 |---|---|---|---|---|---|---|
+| H-0867 | 2026-12-23 | Real-money betting site on video game outcomes | dead | skipped: Taking real-money bets without a Gambling Commission licence | no |  |
+| H-0861 | 2026-12-23 | Cloning a trending paid community's copy, images, name or member counts | dead | skipped: The theme is copying another community's text, images, name  | no |  |
+| H-0855 | 2026-12-23 | Auto-posting one asset across many accounts through antidetect cloud phones | dead | unsound | no |  |
 | H-0851 | 2026-12-19 | Pay-per-view clipping through Content Rewards | dead | needs-a-run | no |  |
 | H-0846 | 2026-12-19 | the prompt itself | dead | needs-a-run | no |  |
 | H-0841 | 2026-12-19 | comment-to-DM lead magnet funnel | intel | sound | no |  |
@@ -7436,6 +7529,11 @@ for a ran-it night: install it in `sandbox/`, run it, write the verdict.
 
 | id | date | tool | why | from | status |
 |---|---|---|---|---|---|
+| T-0483 | 2026-12-23 | [Praxloop MCP endpoint](https://praxloop.pro/mcp) | Read the tool list only | H-0866 (demondevx/praxloop (new in awesome-mcp-servers)) | shelf |
+| T-0482 | 2026-12-23 | [motiscope](https://github.com/kumarsashank/motiscope) | Easing and beat measurement from recordings | H-0860 (kumarsashank/motiscope (new in awesome-claude-code) | shelf |
+| T-0481 | 2026-12-23 | [MOT lookup tables](https://data.dft.gov.uk/anonymised-mot-test/lookup.zip) | Decodes result and item codes | H-0859 (Which Car Makes Fail the MOT Most? 32 Brands Ranke) | shelf |
+| T-0480 | 2026-12-23 | [DVSA anonymised MOT test data](https://data.dft.gov.uk/anonymised-mot-test/test_data/) | Source records for fail rates by make and age | H-0859 (Which Car Makes Fail the MOT Most? 32 Brands Ranke) | shelf |
+| T-0479 | 2026-12-23 | [RDAP bootstrap](https://rdap.org) | Keyless domain registration dates | H-0857 (TestingSpecialist999/Global-AI-API-Gateway-Ranking) | shelf |
 | T-0478 | 2026-12-19 | [PaperDraw](https://github.com/xzx34/PaperDraw) | The harness, guides and reference figures | H-0853 (xzx34/PaperDraw: PaperDraw is a harness for drawin) | shelf |
 | T-0477 | 2026-12-19 | [OpenAlex data snapshot](https://docs.openalex.org/download-all-data/openalex-snapshot) | A lawful open catalogue to build the same local index on | H-0852 (Swarmholler: Search Anna's Archive and other book ) | shelf |
 | T-0476 | 2026-12-19 | [BIOSCAN-5M](https://github.com/bioscan-ml/BIOSCAN-5M) | The dataset the benchmark is built on | H-0849 (TriLoupe: A Self-Evolving Multimodal Reasoning Age) | shelf |
@@ -7919,6 +8017,13 @@ for a ran-it night: install it in `sandbox/`, run it, write the verdict.
 
 | id | date | source | what | why |
 |---|---|---|---|---|
+| H-0868 | 2026-12-23 | hn | [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) | An opinion poll thread about which coding tool to switch to, with no mechanism. |
+| H-0867 | 2026-12-23 | vault | [Real-money betting site on video game outcomes]() | Taking real-money bets without a Gambling Commission licence is unlicensed gambling, across the charter line. |
+| H-0865 | 2026-12-23 | youtube | [NEW AI Pump.Fun Sniper Bot / Solana Sniper Bot /  Crypto Live Trading](https://www.youtube.com/watch?v=C9cYdROQSW0) | A promotional video for a wallet-connected sniper bot with unverifiable results and no mechanism. |
+| H-0863 | 2026-12-23 | github | [khang99kl/orca: orca: run a fleet of bots with your own subscription — Claude Co](https://github.com/khang99kl/orca) | Only unverified claims and self-scored figures, with no described mechanism. |
+| H-0862 | 2026-12-23 | hn | [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) | A news thread about a refusal policy, with comments only and no mechanism. |
+| H-0861 | 2026-12-23 | vault | [Cloning a trending paid community's copy, images, name or member counts]() | The theme is copying another community's text, images, name or member counts, which is unlawful and crosses the imperson |
+| H-0856 | 2026-12-23 | hn | [Tell HN: Claude is stopping my everything](https://news.ycombinator.com/item?id=51019938) | A complaint thread about model refusals with no mechanism to record. |
 | H-0854 | 2026-12-19 | youtube | [Chess bots  #edit #mittens #goatfish #stockfish #leela #chess #fyp #chessedit  #](https://www.youtube.com/watch?v=UCy39-k26R8) | Transcripts disabled and the title is a tag list for a chess edit, so there is no mechanism to judge. |
 | H-0850 | 2026-12-19 | youtube | [🚨 MOT RULES JUST CHANGED! Every UK Driver MUST CHECK Before Their Next Test!](https://www.youtube.com/watch?v=rMWLYSowV-Q) | Generic news-style summary of MOT rule changes with no mechanism or data source. |
 | H-0847 | 2026-12-19 | hn | [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901) | One user's anecdote about LinkedIn hiding service requests after payment, with no mechanism shown. |
