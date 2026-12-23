@@ -48,3 +48,11 @@ changes in how calls are made until it is read.
 - Pass: 14 to 18 of 20 inside (70 to 90%). Below 14 is a fail (still too narrow); above 18 is a fail too
   (wider than it needs to be).
 - Reported beside it, not scored: raw ICON-EPS and shifted ICON on the same days.
+
+## D-035 read at its backstop, 23 Dec 2026: INCONCLUSIVE, leaning fail
+
+Only 9 of the 20 days exist: the bands are captured on nightly runs, and those went from every night to two a week
+on 27 Nov, two days after this was registered. On those 9 (`pool.py --forward`): the shifted union 4 inside, shifted
+ICON 2, raw ICON 5. The registered pass was 14 to 18 of 20, and 9 days cannot give that verdict either way. What it
+does say is unkind: 79% in-sample came down to 4 of 9, and doing nothing (raw ICON) did no worse than the correction.
+The only use for this band was the exchange book, which read KILL on 17 Dec, so it is not re-registered.

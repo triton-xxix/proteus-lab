@@ -14,3 +14,16 @@ First rows, for 27 Nov:
 | ECMWF IFS (P-0249) | 0.10 | | 0.80 | 50 |
 
 Both new bands sit colder than ICON-EPS and IFS, which are already cold: the high landed above the ICON-EPS band on 11 of 25 scored days. That is one day and proves nothing. It is the diversity the 25 Nov blending paper asks for, but in the wrong direction unless the shift is large.
+
+## D-036 read at its backstop, 23 Dec 2026: reported on 8 days, not 20
+
+Captures fell to two nights a week on 27 Nov, so 8 scored days exist. Inside the 10 to 90 band, raw then +0.5C:
+
+| model | raw | +0.5C | mean width |
+|---|---|---|---|
+| AIFS | 4 of 8 | 5 of 8 | 1.99°C |
+| GEFS | 0 of 8 | 1 of 8 | 0.96°C |
+| ICON-EPS, same days | 5 of 8 | 2 of 8 | not computed here |
+
+Nearest 80%: raw ICON-EPS and shifted AIFS tie at 5 of 8 (63%). AIFS is about twice as wide as GEFS and still
+misses half. GEFS never held the high. Eight days is thin; no pass line was registered and none is claimed.

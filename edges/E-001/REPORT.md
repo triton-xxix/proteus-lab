@@ -133,6 +133,15 @@ events. RULES.md says a flipped edge's window starts the day the flip is written
 candidate scored from the same detections and admitted only on events after today. If the
 August regime persists it will show by itself; if June's returns, E-001 will.
 
+## D-015 closed at its backstop, 23 Dec 2026: too few events
+
+The re-admission read needed 8 tradable delist tickers after 19 Oct 2026. By the 19 Dec backstop the watcher had
+caught two delist notices and three tradable tickers: HEI (short -7.0% net), MOVR (short +19.2%), PNUT (short
++49.0%); GLMR and GNS had no tradable perp. The short's shadow mean is +20.4% on 3, the long's -21.0%. Three rows
+decide nothing, so neither edge is admitted and neither is killed: both stay candidates with no forward trades, as
+DUE.md said a short count would close ("too few events"). The watcher keeps running and `edges.py score` still
+writes the shadow rows. No new date is registered; the read is taken if the count ever reaches 8.
+
 ## What happens next
 
 The watcher runs. The nightly scores and reads. At 8 tradable tickers after today both sides get
