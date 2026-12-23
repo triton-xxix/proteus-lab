@@ -1,0 +1,508 @@
+{
+ "hosts_found": 84,
+ "first20": {
+  "listed": 20,
+  "dated": 17,
+  "under_1y": 15,
+  "under_6m": 10,
+  "median_days": 153
+ },
+ "all": {
+  "listed": 84,
+  "dated": 69,
+  "under_1y": 56,
+  "under_6m": 28,
+  "median_days": 205
+ },
+ "rows": [
+  {
+   "host": "pro-ai.cc",
+   "domain": "pro-ai.cc",
+   "registered": "2026-12-17",
+   "age_days": 6
+  },
+  {
+   "host": "api.routeeasy.ai",
+   "domain": "routeeasy.ai",
+   "registered": "2026-05-19",
+   "age_days": 218
+  },
+  {
+   "host": "aiberm.com",
+   "domain": "aiberm.com",
+   "registered": "2024-11-21",
+   "age_days": 762
+  },
+  {
+   "host": "unorouter.com",
+   "domain": "unorouter.com",
+   "registered": "2026-06-13",
+   "age_days": 193
+  },
+  {
+   "host": "aimaker.cloud",
+   "domain": "aimaker.cloud",
+   "registered": "2026-08-12",
+   "age_days": 133
+  },
+  {
+   "host": "apitokenroute.com",
+   "domain": "apitokenroute.com",
+   "registered": "2026-12-02",
+   "age_days": 21
+  },
+  {
+   "host": "airub.ru",
+   "domain": "airub.ru",
+   "error": "no RDAP server for the TLD"
+  },
+  {
+   "host": "apione.ai",
+   "domain": "apione.ai",
+   "registered": "2026-07-09",
+   "age_days": 167
+  },
+  {
+   "host": "beatapi.io",
+   "domain": "beatapi.io",
+   "error": "no RDAP server for the TLD"
+  },
+  {
+   "host": "aigrow.gg",
+   "domain": "aigrow.gg",
+   "error": "no RDAP server for the TLD"
+  },
+  {
+   "host": "api429.com",
+   "domain": "api429.com",
+   "registered": "2026-02-20",
+   "age_days": 306
+  },
+  {
+   "host": "kie.ai",
+   "domain": "kie.ai",
+   "registered": "2022-08-18",
+   "age_days": 1588
+  },
+  {
+   "host": "aelder.dev",
+   "domain": "aelder.dev",
+   "registered": "2026-10-22",
+   "age_days": 62
+  },
+  {
+   "host": "puluai.com",
+   "domain": "puluai.com",
+   "registered": "2026-06-01",
+   "age_days": 205
+  },
+  {
+   "host": "leverai.net",
+   "domain": "leverai.net",
+   "registered": "2026-08-16",
+   "age_days": 129
+  },
+  {
+   "host": "apinebula.ai",
+   "domain": "apinebula.ai",
+   "registered": "2026-07-23",
+   "age_days": 153
+  },
+  {
+   "host": "runapi.host",
+   "domain": "runapi.host",
+   "registered": "2026-08-05",
+   "age_days": 140
+  },
+  {
+   "host": "corecode.live",
+   "domain": "corecode.live",
+   "registered": "2026-10-21",
+   "age_days": 63
+  },
+  {
+   "host": "atmorouter.dev",
+   "domain": "atmorouter.dev",
+   "registered": "2026-09-16",
+   "age_days": 98
+  },
+  {
+   "host": "apipool.dev",
+   "domain": "apipool.dev",
+   "registered": "2026-02-07",
+   "age_days": 319
+  },
+  {
+   "host": "cometapi.com",
+   "domain": "cometapi.com",
+   "registered": "2024-07-02",
+   "age_days": 904
+  },
+  {
+   "host": "poyo.ai",
+   "domain": "poyo.ai",
+   "registered": "2025-02-21",
+   "age_days": 670
+  },
+  {
+   "host": "altrouter.ai",
+   "domain": "altrouter.ai",
+   "registered": "2026-06-19",
+   "age_days": 187
+  },
+  {
+   "host": "ofox.ai",
+   "domain": "ofox.ai",
+   "registered": "2025-12-12",
+   "age_days": 376
+  },
+  {
+   "host": "apisea.ai",
+   "domain": "apisea.ai",
+   "registered": "2026-11-28",
+   "age_days": 25
+  },
+  {
+   "host": "302.ai",
+   "domain": "302.ai",
+   "registered": "2024-02-23",
+   "age_days": 1034
+  },
+  {
+   "host": "api.ofapp.cn",
+   "domain": "ofapp.cn",
+   "error": "no RDAP server for the TLD"
+  },
+  {
+   "host": "omniakey.com",
+   "domain": "omniakey.com",
+   "registered": "2026-02-27",
+   "age_days": 299
+  },
+  {
+   "host": "claudexia.tech",
+   "domain": "claudexia.tech",
+   "registered": "2026-04-17",
+   "age_days": 250
+  },
+  {
+   "host": "codexy.me",
+   "domain": "codexy.me",
+   "error": "no RDAP server for the TLD"
+  },
+  {
+   "host": "getapi.trade",
+   "domain": "getapi.trade",
+   "registered": "2026-08-21",
+   "age_days": 124
+  },
+  {
+   "host": "cheapai.io",
+   "domain": "cheapai.io",
+   "error": "no RDAP server for the TLD"
+  },
+  {
+   "host": "corebytecnologia.com",
+   "domain": "corebytecnologia.com",
+   "registered": "2026-03-24",
+   "age_days": 274
+  },
+  {
+   "host": "ccode.si",
+   "domain": "ccode.si",
+   "registered": "2026-09-26",
+   "age_days": 88
+  },
+  {
+   "host": "cliprelayai.com",
+   "domain": "cliprelayai.com",
+   "registered": "2026-11-24",
+   "age_days": 29
+  },
+  {
+   "host": "cheapgpt.ru",
+   "domain": "cheapgpt.ru",
+   "error": "no RDAP server for the TLD"
+  },
+  {
+   "host": "bothub.chat",
+   "domain": "bothub.chat",
+   "registered": "2023-03-15",
+   "age_days": 1379
+  },
+  {
+   "host": "bettertoken.ai",
+   "domain": "bettertoken.ai",
+   "registered": "2026-03-29",
+   "age_days": 269
+  },
+  {
+   "host": "haryai.com",
+   "domain": "haryai.com",
+   "registered": "2026-05-16",
+   "age_days": 221
+  },
+  {
+   "host": "cheapinference.dev",
+   "domain": "cheapinference.dev",
+   "registered": "2026-09-20",
+   "age_days": 94
+  },
+  {
+   "host": "gptproto.com",
+   "domain": "gptproto.com",
+   "registered": "2025-04-27",
+   "age_days": 605
+  },
+  {
+   "host": "bazaarlink.ai",
+   "domain": "bazaarlink.ai",
+   "registered": "2026-03-04",
+   "age_days": 294
+  },
+  {
+   "host": "cctq.ai",
+   "domain": "cctq.ai",
+   "registered": "2026-04-29",
+   "age_days": 238
+  },
+  {
+   "host": "tokensupply.net",
+   "domain": "tokensupply.net",
+   "registered": "2026-07-20",
+   "age_days": 156
+  },
+  {
+   "host": "uuapi.io",
+   "domain": "uuapi.io",
+   "error": "no RDAP server for the TLD"
+  },
+  {
+   "host": "keyvia.cc",
+   "domain": "keyvia.cc",
+   "registered": "2026-11-10",
+   "age_days": 43
+  },
+  {
+   "host": "hiapi.ai",
+   "domain": "hiapi.ai",
+   "registered": "2025-12-18",
+   "age_days": 370
+  },
+  {
+   "host": "kredit.ai.id",
+   "domain": "ai.id",
+   "registered": "2026-01-27",
+   "age_days": 330
+  },
+  {
+   "host": "kunavo.com",
+   "domain": "kunavo.com",
+   "registered": "2026-03-04",
+   "age_days": 294
+  },
+  {
+   "host": "sub.ip233.com",
+   "domain": "ip233.com",
+   "registered": "2026-06-18",
+   "age_days": 188
+  },
+  {
+   "host": "greatwalllink.top",
+   "domain": "greatwalllink.top",
+   "registered": "2026-05-23",
+   "age_days": 214
+  },
+  {
+   "host": "milorouter.com",
+   "domain": "milorouter.com",
+   "registered": "2026-08-11",
+   "age_days": 134
+  },
+  {
+   "host": "memeapi.top",
+   "domain": "memeapi.top",
+   "registered": "2026-06-06",
+   "age_days": 200
+  },
+  {
+   "host": "buaga.dpdns.org",
+   "domain": "dpdns.org",
+   "registered": "2025-03-13",
+   "age_days": 650
+  },
+  {
+   "host": "deepkey.top",
+   "domain": "deepkey.top",
+   "registered": "2026-01-26",
+   "age_days": 331
+  },
+  {
+   "host": "apiclaude.cc",
+   "domain": "apiclaude.cc",
+   "registered": "2026-06-12",
+   "age_days": 194
+  },
+  {
+   "host": "api.247kan.com",
+   "domain": "247kan.com",
+   "registered": "2024-11-30",
+   "age_days": 753
+  },
+  {
+   "host": "api.l4dder.dpdns.org",
+   "domain": "dpdns.org",
+   "registered": "2025-03-13",
+   "age_days": 650
+  },
+  {
+   "host": "su8.codes",
+   "domain": "su8.codes",
+   "registered": "2026-02-12",
+   "age_days": 314
+  },
+  {
+   "host": "midrelay.com",
+   "domain": "midrelay.com",
+   "registered": "2026-05-04",
+   "age_days": 233
+  },
+  {
+   "host": "askwisa.com",
+   "domain": "askwisa.com",
+   "registered": "2026-11-17",
+   "age_days": 36
+  },
+  {
+   "host": "void-api.tech",
+   "domain": "void-api.tech",
+   "registered": "2026-08-27",
+   "age_days": 118
+  },
+  {
+   "host": "opencheap.si",
+   "domain": "opencheap.si",
+   "registered": "2026-10-17",
+   "age_days": 67
+  },
+  {
+   "host": "myusapi.com",
+   "domain": "myusapi.com",
+   "registered": "2026-10-14",
+   "age_days": 70
+  },
+  {
+   "host": "toapis.com",
+   "domain": "toapis.com",
+   "registered": "2026-01-09",
+   "age_days": 348
+  },
+  {
+   "host": "openlux.ai",
+   "domain": "openlux.ai",
+   "registered": "2026-06-13",
+   "age_days": 193
+  },
+  {
+   "host": "zurelay.com",
+   "domain": "zurelay.com",
+   "registered": "2026-09-29",
+   "age_days": 85
+  },
+  {
+   "host": "relayer.id",
+   "domain": "relayer.id",
+   "registered": "2026-09-27",
+   "age_days": 87
+  },
+  {
+   "host": "tokenlab.sh",
+   "domain": "tokenlab.sh",
+   "error": "no RDAP server for the TLD"
+  },
+  {
+   "host": "smartaipack.ru",
+   "domain": "smartaipack.ru",
+   "error": "no RDAP server for the TLD"
+  },
+  {
+   "host": "saygm.com",
+   "domain": "saygm.com",
+   "registered": "2026-05-20",
+   "age_days": 217
+  },
+  {
+   "host": "naga.ac",
+   "domain": "naga.ac",
+   "error": "no RDAP server for the TLD"
+  },
+  {
+   "host": "tokenless.store",
+   "domain": "tokenless.store",
+   "registered": "2026-07-01",
+   "age_days": 175
+  },
+  {
+   "host": "sozdai.ai",
+   "domain": "sozdai.ai",
+   "registered": "2026-07-23",
+   "age_days": 153
+  },
+  {
+   "host": "odirouter.ai",
+   "domain": "odirouter.ai",
+   "registered": "2026-07-02",
+   "age_days": 174
+  },
+  {
+   "host": "tryaiapi.com",
+   "domain": "tryaiapi.com",
+   "registered": "2026-05-24",
+   "age_days": 213
+  },
+  {
+   "host": "opencrow.ai",
+   "domain": "opencrow.ai",
+   "registered": "2026-03-24",
+   "age_days": 274
+  },
+  {
+   "host": "oneport.kr",
+   "domain": "oneport.kr",
+   "error": "HTTPError 404"
+  },
+  {
+   "host": "neuroapi.host",
+   "domain": "neuroapi.host",
+   "registered": "2023-09-12",
+   "age_days": 1198
+  },
+  {
+   "host": "neurozal.ru",
+   "domain": "neurozal.ru",
+   "error": "no RDAP server for the TLD"
+  },
+  {
+   "host": "straitly.ai",
+   "domain": "straitly.ai",
+   "registered": "2026-07-21",
+   "age_days": 155
+  },
+  {
+   "host": "ttapi.io",
+   "domain": "ttapi.io",
+   "error": "no RDAP server for the TLD"
+  },
+  {
+   "host": "tokenmix.ai",
+   "domain": "tokenmix.ai",
+   "registered": "2026-03-10",
+   "age_days": 288
+  },
+  {
+   "host": "quicksilverpro.io",
+   "domain": "quicksilverpro.io",
+   "error": "no RDAP server for the TLD"
+  }
+ ]
+}

@@ -7,9 +7,9 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 512 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
+Verdicts so far: 513 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 
-## Queue (10 open)
+## Queue (9 open)
 
 | id | what | source | needs | after | attempts | est |
 |---|---|---|---|---|---|---|
@@ -20,14 +20,14 @@ Verdicts so far: 512 works, 14 broken, 54 blocked, 23 not worth it. Killed: 5.
 | P-0357 | Rivet actors: does a local actor keep its state across a process restart with no account or key? | harvest | Node and an npm install from the public registry; no key. |  | 0 | 25 min |
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
-| P-0616 | AI API relay rankings: how many of the top 20 listed domains are under a year old by RDAP? | harvest | none |  | 0 | 15 min |
 | P-0617 | DVSA MOT data 2023: does the worst-make ranking survive controlling for car age? | harvest | none |  | 0 | 30 min |
 | P-0618 | Praxloop hosted MCP: does a keyless tools/list return the 22 tools claimed? | harvest | none |  | 0 | 10 min |
 
-## Verdicts (603)
+## Verdicts (604)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | P-0616 | AI API relay rankings: how many of the top 20 listed domains are under a year old by RDAP? | **works** | 15 of the 17 datable domains in the first 20 are under a year old (called 14 of 20), 10 under six months; across all 84 listed, 56 of 69. The top-ranked relay, scored 9 to 10 by users, was registered 17 Dec 2026, one day before the ranking repo was created. | `experiments/2026-12-23-P-0616` | 0 min, 10 calls, 0 denied |
 | 2026-12-19 | P-0615 | E-021 ORB 30m 2R over every five-session week Yahoo 5m holds: how often does it pass by session, and how often without its best day? | **works** | E-021 by session over 11 weeks, 30 Sep to 18 Dec: 7 pass (called about 60 percent), 3 hold without their best day. Before its 12 Nov admission window it passed 2 of 6 and lost 4; since 12 Nov 5 of 5. A mid-November regime or a lucky run, not a rule that always worked. | `experiments/2026-12-19-P-0615` | 0 min, 4 calls, 0 denied |
 | 2026-12-19 | P-0614 | Skool About-page skill on 30 real groups from discovery page one: how many fail description over 150 words, a link on the About page, sentences over 20 words? | **works** | 30 real Skool groups from discovery page one: description over 150 words 0 of 30 (median 21), link in About 1 of 29, long sentences 0 of 29; called 10, 40 and 30 percent, all missed. Owner about line over 76 characters 14 of 30: the one scriptable check that bites on real pages. | `experiments/2026-12-19-P-0614` | 1 min, 12 calls, 0 denied |
 | 2026-12-19 | P-0613 | Edge desk forward weeks recounted by script from DUE.md: pass rate against a coin (binomial p), by week number and rule family | **works** | Scripted recount from DUE.md matches the hand count: 9 passes in 21 forward weeks (43%), binomial p 0.66 against a coin; after a pass, 3 of 6. ORB best at 5 of 9, but 4 of those are E-021 and E-022, one bet twice. One parse bug fixed (D-031 named E-017). | `experiments/2026-12-19-P-0613` | 0 min, 6 calls, 0 denied |
