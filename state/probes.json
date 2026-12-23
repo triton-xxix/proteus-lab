@@ -1,5 +1,5 @@
 {
- "next_id": 621,
+ "next_id": 622,
  "items": [
   {
    "id": "P-0001",
@@ -15709,6 +15709,28 @@
    ],
    "minutes": 0,
    "calls": 7,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0621",
+   "title": "E-026 over a year: the 07:00 UTC 15-minute range rule on six Binance coins, weekly pass rate, passes without the best day, and the true London open beside it",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 25,
+   "added": "2026-12-23",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-23T23:37:20+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-23T23:40:30+0000",
+   "note": "Both of tonight's crypto climbers lose over a year: E-026 -104 points on 2,184 trades, up 18 weeks of 52 and 5 without the best day; E-027 -210 points, t -3.53. The true London open comes out at zero. Costs eat a small gross gain. After three up weeks the next was down 9 times of 9 across four overlapping rules.",
+   "artefacts": [
+    "experiments/2026-12-23-P-0621"
+   ],
+   "minutes": 3,
+   "calls": 5,
    "denied": [],
    "luke": false
   }

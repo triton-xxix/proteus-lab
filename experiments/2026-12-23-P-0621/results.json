@@ -1,0 +1,80 @@
+{
+ "days": {
+  "BTCUSDT": 364,
+  "ETHUSDT": 364,
+  "SOLUSDT": 364,
+  "BNBUSDT": 364,
+  "XRPUSDT": 364,
+  "DOGEUSDT": 364
+ },
+ "first": "2025-12-24",
+ "last": "2026-12-22",
+ "E-026 as coded, 07:00 UTC, day end": {
+  "trades": 2184,
+  "mean_a_trade_pct": -0.0479,
+  "win_pct": 16.6,
+  "year_total_pct_points": -104.5,
+  "gross_before_costs": 157.5,
+  "weeks_passed_of_52": 18,
+  "passed_without_best_day": 5,
+  "after_three_up_weeks_next_up": "0 of 1",
+  "total_without_best_5_days": -283.9,
+  "t_by_day": -0.83,
+  "last3_weeks": [
+   16.42,
+   14.34,
+   14.31
+  ]
+ },
+ "true London open 08:00 local, day end": {
+  "trades": 2183,
+  "mean_a_trade_pct": 0.0006,
+  "win_pct": 18.8,
+  "year_total_pct_points": 1.3,
+  "gross_before_costs": 263.3,
+  "weeks_passed_of_52": 23,
+  "passed_without_best_day": 6,
+  "after_three_up_weeks_next_up": "0 of 3",
+  "total_without_best_5_days": -167.4,
+  "t_by_day": 0.01,
+  "last3_weeks": [
+   -22.52,
+   8.55,
+   27.72
+  ]
+ },
+ "E-027 as coded, 13:30 UTC, 1R": {
+  "trades": 2177,
+  "mean_a_trade_pct": -0.0966,
+  "win_pct": 52.0,
+  "year_total_pct_points": -210.2,
+  "gross_before_costs": 51.0,
+  "weeks_passed_of_52": 18,
+  "passed_without_best_day": 8,
+  "after_three_up_weeks_next_up": "0 of 2",
+  "total_without_best_5_days": -254.3,
+  "t_by_day": -3.53,
+  "last3_weeks": [
+   25.06,
+   4.26,
+   0.02
+  ]
+ },
+ "true New York open 09:30 local, 1R": {
+  "trades": 2179,
+  "mean_a_trade_pct": -0.0512,
+  "win_pct": 54.3,
+  "year_total_pct_points": -111.7,
+  "gross_before_costs": 149.8,
+  "weeks_passed_of_52": 24,
+  "passed_without_best_day": 12,
+  "after_three_up_weeks_next_up": "0 of 3",
+  "total_without_best_5_days": -166.5,
+  "t_by_day": -1.49,
+  "last3_weeks": [
+   -7.23,
+   -29.83,
+   4.68
+  ]
+ }
+}
