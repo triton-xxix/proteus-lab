@@ -1,0 +1,32 @@
+{
+ "14 days": {
+  "calls": 867,
+  "denied": 11,
+  "always": [
+   [
+    "mcp__board__list_tasks",
+    4,
+    4
+   ]
+  ],
+  "mixed": []
+ },
+ "since the diet, 28 Nov": {
+  "calls": 2229,
+  "denied": 23,
+  "always": [
+   [
+    "mcp__board__list_tasks",
+    9,
+    9
+   ]
+  ],
+  "mixed": [
+   [
+    "Bash git -C /Users/triton/PROTEUS",
+    3,
+    17
+   ]
+  ]
+ }
+}
