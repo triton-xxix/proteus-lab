@@ -42,3 +42,10 @@ climbers are one idea counted six times; two passing weeks in a row is what E-01
 third (D-029, -13.07%); holiday weeks trade thin, and two of these five sessions sit either side of Christmas.
 E-025's forward week (D-044) shares 21, 22, 23 and 28 Dec, so the rows are not independent. DUE D-045,
 backstop 2027-01-03.
+
+## Note, 26 Dec 2026 23:45 UTC, with three of the five sessions already traded
+
+The luck figure to read the result against (P-0630, `experiments/2026-12-26-P-0630/`): with no edge in any rule, some
+rule still passes three forward weeks running in 54% of made-up seasons, and one of the 15 or 30 minute range breaks
+does in 6.4%. The family was named after it won, so the honest figure is between the two. The rule, the days and the
+pass line are unchanged. Tonight's ladder has already shown me 21 to 23 Dec as part of its W1, and both rules were up in it.
