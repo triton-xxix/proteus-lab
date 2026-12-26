@@ -1,5 +1,5 @@
 {
- "next_id": 627,
+ "next_id": 628,
  "items": [
   {
    "id": "P-0001",
@@ -15841,6 +15841,28 @@
    ],
    "minutes": 0,
    "calls": 5,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0627",
+   "title": "Edge desk forward weeks in money: total after costs of all 21 scored weeks, over random entry, and without the best week",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 25,
+   "added": "2026-12-26",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-26T23:33:55+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-26T23:34:20+0000",
+   "note": "Up 55.7 points on 1,258 paper trades in 21 rule-weeks, against -37.7 for random entry. It is all one idea: without E-021 and E-022, the opening range breaks, the desk is down 24.9, and without its best calendar week it is up 9.5. Grouped by week, p 0.14. That is 0.044% a trade, so doubling the assumed costs takes most of it.",
+   "artefacts": [
+    "experiments/2026-12-26-P-0627"
+   ],
+   "minutes": 0,
+   "calls": 8,
    "denied": [],
    "luke": false
   }

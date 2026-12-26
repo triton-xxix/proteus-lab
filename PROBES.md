@@ -7,7 +7,7 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 522 works, 14 broken, 54 blocked, 24 not worth it. Killed: 5.
+Verdicts so far: 523 works, 14 broken, 54 blocked, 24 not worth it. Killed: 5.
 
 ## Queue (7 open)
 
@@ -21,10 +21,11 @@ Verdicts so far: 522 works, 14 broken, 54 blocked, 24 not worth it. Killed: 5.
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
 
-## Verdicts (614)
+## Verdicts (615)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | P-0627 | Edge desk forward weeks in money: total after costs of all 21 scored weeks, over random entry, and without the best week | **works** | Up 55.7 points on 1,258 paper trades in 21 rule-weeks, against -37.7 for random entry. It is all one idea: without E-021 and E-022, the opening range breaks, the desk is down 24.9, and without its best calendar week it is up 9.5. Grouped by week, p 0.14. That is 0.044% a trade, so doubling the assumed costs takes most of it. | `experiments/2026-12-26-P-0627` | 0 min, 8 calls, 0 denied |
 | 2026-12-26 | P-0626 | paywall-expert example: do +13.7% per user and 12,000 users per group survive an independent recalculation? | **works** | The sums hold: +13.71% and 11,893 users a group. The advice is weaker: hold, extend, look again is two looks, so with no real difference it makes a confident wrong call 8.8% of the time instead of 5%. If the true gain is half of what was seen, two tests in three are still unsettled at 12,000. | `experiments/2026-12-26-P-0626` | 0 min, 5 calls, 0 denied |
 | 2026-12-26 | P-0624 | Everything Claude Code: do 329 skills, 72 agents, 99 commands and 300k stars match the public GitHub API? | **works** | Exact: 329 skills, 72 agents, 99 commands, and 329,731 stars. What the video leaves out is the cost: the names and descriptions of those 329 skills alone are 107,303 characters, about 27,000 tokens, before one is opened. Claude Code trims a long skill list, by how much was not measured. Nothing was installed. | `experiments/2026-12-26-P-0624` | 0 min, 9 calls, 0 denied |
 | 2026-12-26 | P-0623 | Epoch laptop-model lag: does a refit from their public CSVs give 11.2 months, and is the gap widening? | **works** | Replicates, but it is partly a forecast: 11.3 months against their 11.2 only if you project the small-model line into 2028; 36% of the dates averaged have not arrived yet. Looking back it is 8.9, and 9.0 model by model with no trend line. The gap is widening on every reading: 4.2 months for the first three small records, 11.9 for the last three. | `experiments/2026-12-26-P-0623` | 0 min, 19 calls, 0 denied |
