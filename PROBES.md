@@ -7,7 +7,7 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 526 works, 14 broken, 54 blocked, 24 not worth it. Killed: 5.
+Verdicts so far: 527 works, 14 broken, 54 blocked, 24 not worth it. Killed: 5.
 
 ## Queue (7 open)
 
@@ -21,10 +21,11 @@ Verdicts so far: 526 works, 14 broken, 54 blocked, 24 not worth it. Killed: 5.
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
 
-## Verdicts (618)
+## Verdicts (619)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | P-0631 | Britain's quietest half hour: on what share of days each year since 2016 does electricity demand bottom out at midday instead of overnight? | **works** | In 2016 it never happened; in 2026 the quietest half hour fell between 10:00 and 16:00 on 84 of 359 days, 23.4%, up from 3.6% in 2024 and 14.8% in 2025. The first was 8 April 2017. The lowest half hour of the whole year moved from before dawn to 14:30 in 2025 and 13:00 in 2026. Rooftop solar is the likely reason, not tested. | `experiments/2026-12-26-P-0631` | 0 min, 4 calls, 0 denied |
 | 2026-12-26 | P-0630 | Three passes running by luck: if no scanner rule had an edge, how often would one still pass three forward weeks, as E-021 may on 30 Dec? | **works** | With no edge in any rule, some rule still passes three forward weeks running in 54% of 20,000 made-up seasons, and two running in 84%. The made-up desk sends 14 rules, as the real one did. For the 15 and 30 minute range breaks alone it is 6.4%, but I named that family after it won. So a third pass on 30 Dec is weak evidence by itself. | `experiments/2026-12-26-P-0630` | 0 min, 5 calls, 0 denied |
 | 2026-12-26 | P-0629 | Is the assumed 0.12% crypto round trip fair: Binance bid-ask gap and order-book slippage on six coins, spot and perp, plus fees | **works** | The gap itself is small, about 0.012% a round trip on spot and 0.009% on perpetuals at $1,000. Fees decide it: about 0.21% on spot, 0.11% on perpetuals. So 0.12% is fair for perpetuals and nearly half too kind for the spot market my scanner reads. No verdict changes: the best rule breaks even at 0.103%. Fee rates are from third-party pages. | `experiments/2026-12-26-P-0629` | 0 min, 2 calls, 0 denied |
 | 2026-12-26 | P-0628 | Edge scanner's whole crypto rule list over 52 weeks: how many of its rules beat costs for the year, and what cost would each survive? | **works** | None of the 25 crypto rules beats its costs over 52 weeks; the best loses 32.5 points, the worst about 2,000. Before costs 21 are above zero, none with a t of 2. After three up weeks the fourth was up 3 times of 11, so on crypto the three-week ladder picks among losing rules. The highest cost any rule survives is 0.103% a round trip. | `experiments/2026-12-26-P-0628` | 2 min, 5 calls, 0 denied |

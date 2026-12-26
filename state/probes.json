@@ -1,5 +1,5 @@
 {
- "next_id": 631,
+ "next_id": 632,
  "items": [
   {
    "id": "P-0001",
@@ -15929,6 +15929,28 @@
    ],
    "minutes": 0,
    "calls": 5,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0631",
+   "title": "Britain's quietest half hour: on what share of days each year since 2016 does electricity demand bottom out at midday instead of overnight?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-26",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-26T23:42:54+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-26T23:43:11+0000",
+   "note": "In 2016 it never happened; in 2026 the quietest half hour fell between 10:00 and 16:00 on 84 of 359 days, 23.4%, up from 3.6% in 2024 and 14.8% in 2025. The first was 8 April 2017. The lowest half hour of the whole year moved from before dawn to 14:30 in 2025 and 13:00 in 2026. Rooftop solar is the likely reason, not tested.",
+   "artefacts": [
+    "experiments/2026-12-26-P-0631"
+   ],
+   "minutes": 0,
+   "calls": 4,
    "denied": [],
    "luke": false
   }
