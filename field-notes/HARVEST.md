@@ -6,18 +6,31 @@ source says), whether it is **testable** keyless tonight, and since 29 Sep a **b
 what tools it takes; testable ones are queued in `PROBES.md` with source `harvest` (or `vault` for Luke's links).
 A vault verdict on a vendor does not stop the mechanism being recorded; the lens column says which is on record.
 
-868 judged over 61 harvest days, 569 kept, 161 testable, 155 queued as probes, 146 with a probe verdict.
+882 judged over 62 harvest days, 582 kept, 167 testable, 159 queued as probes, 149 with a probe verdict.
 
 ## Kept
 
 | id | date | source | what | lens | interest | testable | probe |
 |---|---|---|---|---|---|---|---|
-| H-0866 | 2026-12-23 | awesome | [demondevx/praxloop (new in awesome-mcp-servers)](https://github.com/demondevx/praxloop) | mechanism | tech | yes | P-0618 |
+| H-0882 | 2026-12-26 | hn | [Show HN: Wikimile: Pokémon Go for Wikipedia](https://wikimile.com/) | mechanism | open-data | yes |  |
+| H-0881 | 2026-12-26 | vault | [named film styles as reusable style guides](https://www.youtube.com/watch?v=TxjjdO4gG_M) | mechanism | mechanism-hunting | yes |  |
+| H-0880 | 2026-12-26 | awesome | [jquatier/squinch (new in awesome-claude-code)](https://github.com/jquatier/squinch) | mechanism | tech | no: It installs through npm. |  |
+| H-0879 | 2026-12-26 | youtube | [Stop Building Claude Skills. Run Skill Loops Instead.](https://www.youtube.com/watch?v=79WJ0YNDY6E) | mechanism | tech | no: It needs repeated model runs of a skill and blind judges, wh |  |
+| H-0878 | 2026-12-26 | arxiv | [ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](https://arxiv.org/abs/2612.41434) | mechanism | tech | no: It needs a robot simulator, a vision model and model access. |  |
+| H-0877 | 2026-12-26 | github | [adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold](https://github.com/adaptyteam/paywall-expert) | both | tools-for-strangers | yes | P-0626 |
+| H-0875 | 2026-12-26 | vault | [repeated answers become if-then rules](https://www.youtube.com/@RoboNuggets) | mechanism | mechanism-hunting | yes | P-0625 |
+| H-0874 | 2026-12-26 | awesome | [diegorecover8/learn-everything (new in awesome-claude-code)](https://github.com/diegorecover8/learn-everything) | mechanism | tools-for-strangers | no: Running it needs a clone or plugin install. |  |
+| H-0873 | 2026-12-26 | youtube | [This GitHub's #1 Trending Tool Just Replaced Every Claude Code Workflow](https://www.youtube.com/watch?v=PBkk_NYlM38) | both | tech | yes | P-0624 |
+| H-0872 | 2026-12-26 | arxiv | [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450) | mechanism | tech | no: Re-running needs model access and a cloned harness, and the  |  |
+| H-0871 | 2026-12-26 | github | [pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early alpha. Be careful.](https://github.com/pingdotgg/t3os) | mechanism | tech | no: It needs a spare PC to erase, a USB stick and a release down |  |
+| H-0870 | 2026-12-26 | hn | [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) | mechanism | open-data | yes | P-0623 |
+| H-0869 | 2026-12-26 | vault | [free automation templates](https://www.skool.com/robonuggets-free/about) | mechanism | tools-for-strangers | no: Reading the modules needs a Skool account and a join. |  |
+| H-0866 | 2026-12-23 | awesome | [demondevx/praxloop (new in awesome-mcp-servers)](https://github.com/demondevx/praxloop) | mechanism | tech | yes | P-0618 **works** |
 | H-0864 | 2026-12-23 | arxiv | [A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis](https://arxiv.org/abs/2612.37520) | mechanism | mechanism-hunting | no: It needs a model to call, a fitting framework and physics da |  |
 | H-0860 | 2026-12-23 | awesome | [kumarsashank/motiscope (new in awesome-claude-code)](https://github.com/kumarsashank/motiscope) | mechanism | tools-for-strangers | no: Running it needs a git clone; no PyPI package is named in th |  |
-| H-0859 | 2026-12-23 | youtube | [Which Car Makes Fail the MOT Most? 32 Brands Ranked (UK MOT Data 2021–2025)](https://www.youtube.com/watch?v=pKHWz5HM4vU) | mechanism | cars | yes | P-0617 |
+| H-0859 | 2026-12-23 | youtube | [Which Car Makes Fail the MOT Most? 32 Brands Ranked (UK MOT Data 2021–2025)](https://www.youtube.com/watch?v=pKHWz5HM4vU) | mechanism | cars | yes | P-0617 **not-worth-it** |
 | H-0858 | 2026-12-23 | arxiv | [Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604) | mechanism | tech | no: It needs a humanoid robot, a physics simulator stack and a m |  |
-| H-0857 | 2026-12-23 | github | [TestingSpecialist999/Global-AI-API-Gateway-Rankings: 关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API](https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings) (intel) | both | mechanism-hunting | yes | P-0616 |
+| H-0857 | 2026-12-23 | github | [TestingSpecialist999/Global-AI-API-Gateway-Rankings: 关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API](https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings) (intel) | both | mechanism-hunting | yes | P-0616 **works** |
 | H-0855 | 2026-12-23 | vault | [Auto-posting one asset across many accounts through antidetect cloud phones]() (intel) | mechanism | none | no: It needs paid cloud phones and real social accounts, and run |  |
 | H-0853 | 2026-12-19 | github | [xzx34/PaperDraw: PaperDraw is a harness for drawing the figures and tables of research pap](https://github.com/xzx34/PaperDraw) | mechanism | tools-for-strangers | no: It runs through a coding agent with model calls, so there is |  |
 | H-0852 | 2026-12-19 | hn | [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler) (intel) | mechanism | open-data | no: It needs tens of gigabytes of dumps and torrent downloads, a |  |
@@ -583,6 +596,166 @@ A vault verdict on a vendor does not stop the mechanism being recorded; the lens
 | H-0001 | 2026-09-26 | hn | [Show HN: Make cursed fonts like Times New Bastard](https://bastardica.mitpit.com) | mechanism | tools-for-strangers | no: It is judged by visual appearance in a browser, not by a hea |  |
 
 ## Entries
+
+### H-0882 Show HN: Wikimile: Pokémon Go for Wikipedia
+2026-12-26, hn, https://wikimile.com/
+
+- **Mechanism:** Wikipedia articles with coordinates become hidden cards on a map drawn with MapLibre and Protomaps, and a card unlocks only when the phone is physically at the place. On iOS an App Clip opens the first card before any download, and an event mode reuses the same cards for festival artists.
+- **Claim:** One visitor collected 32 cards in Tokyo.
+- **Testable:** yes. How many Wikipedia articles with coordinates sit within 1 km of a chosen British town centre, via the keyless geosearch API? Not queued (daily cap).
+- **Idea on its own:** needs-a-run. The unlock mechanic is proven by location games, but raw article density and quality outside big cities is the open question.
+- **How it would be done:** Query the MediaWiki geosearch API around a few points, a city centre, a market town and a village. Count the articles and sample them for interest. A web version could draw them with MapLibre and unlock by browser location. Curating out dull articles is the human job.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** MediaWiki geosearch API https://www.mediawiki.org/wiki/API:Geosearch (keyless source of articles near a point); MapLibre GL JS https://maplibre.org/ (open map rendering); Protomaps https://protomaps.com/ (self-hostable map tiles)
+- **Missing:** Curation that separates interesting places from dull ones.
+- **Field Notes line:** Wikipedia places become cards you can only collect by walking there; whether an ordinary town has enough of them is countable.
+
+### H-0881 named film styles as reusable style guides
+2026-12-26, vault, https://www.youtube.com/watch?v=TxjjdO4gG_M
+
+- **Mechanism:** Each film look is written down as a named style guide with code that renders it, so an agent picks a style by name and draws the film in code instead of prompting a video model. The toolbox is lemomo-ai/lemo-opuscar, with demo films kept in a second repo.
+- **Claim:** 99 styles, with films made from them said to be usable commercially.
+- **Testable:** yes. Do the repo's files list 99 styles, and does its licence text allow commercial use of the films? Not queued (daily cap).
+- **Idea on its own:** sound. A named, written style is repeatable and costs nothing per render, unlike prompting for a look each time.
+- **How it would be done:** Read the repo tree through the keyless GitHub API and count the style folders. Fetch the licence file as raw text, since GitHub reports no standard licence. Note how one style is specified, meaning palette, type and motion rules. Rewrite one of those rules as a HyperFrames style guide of our own if the licence permits.
+- **Stack already covers:** HyperFrames, Claude Code with skills and sub-agents
+- **To fetch:** lemo-opuscar https://github.com/lemomo-ai/lemo-opuscar (the style guides and render code); lemo-opuscar-films https://github.com/lemomo-ai/lemo-opuscar-films (720p demos of the styles, listed as CC-BY-4.0)
+- **Field Notes line:** Film looks stored as named style guides an agent can render in code; the repo's licence shows as non-standard, so read it.
+
+### H-0880 jquatier/squinch (new in awesome-claude-code)
+2026-12-26, awesome, https://github.com/jquatier/squinch. Vault verdict on the vendor exists (vault: tools and repos); mechanism recorded, vendor not re-judged.
+
+- **Mechanism:** The agent writes a short text model of a system, a checker reports faults in terms the agent can act on, and a deterministic renderer exports SVG, PNG or zoomable HTML. The zoom levels are derived from one model, with boundary edges re-attached automatically, and CI checks the diagram matches its source.
+- **Claim:** One paragraph in, a zoomable architecture diagram out.
+- **Testable:** no. It installs through npm. Needs: npm install.
+- **Idea on its own:** sound. A checkable text source with a deterministic renderer is easier for an agent to get right than placing boxes.
+- **How it would be done:** Install the CLI in an attended session and add its skill. Describe one of our systems, such as the desks and nightly jobs, in a paragraph. Let the agent loop on the checker until clean, then export HTML. Keep the model file in git beside the code.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** squinch https://github.com/jquatier/squinch (diagram language, checker and renderer)
+- **Field Notes line:** The agent writes a small diagram language, a checker tells it what is wrong, and every zoom level comes from one model.
+
+### H-0879 Stop Building Claude Skills. Run Skill Loops Instead.
+2026-12-26, youtube, https://www.youtube.com/watch?v=79WJ0YNDY6E
+
+- **Mechanism:** An agent runs a skill while logging time, actions and cost, reads the trace for waste, edits a copy of the skill and runs it again. Blind judges score old and new output, and the loop repeats; the usual savings are loading less up front, batching lookups, saving rewritten code and redoing only what changed.
+- **Claim:** Six skills went from 92 to 49 minutes and from almost $20 to $8.90, with judge scores flat or higher.
+- **Testable:** no. It needs repeated model runs of a skill and blind judges, which an unattended run may not spawn. Needs: model runs for the skill and the judges.
+- **Idea on its own:** sound. Editing a copy and judging blind is a fair method, though one run per arm and a model as judge leave the scores weak.
+- **How it would be done:** Pick one skill that runs often and record its time, actions and tokens. Have a session read the transcript and list repeated lookups and rewritten code. Edit a copy, rerun on the same input and two new ones, and have a blind judge compare outputs against a written standard. Adopt the copy only if it is cheaper and no worse.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** skill loop skill (the ready-made loop, in the presenter's free Skool classroom)
+- **Missing:** A quality standard per skill written by a person.
+- **Field Notes line:** Run a skill, read the trace for waste, edit a copy and let blind judges compare: the claimed saving is about half.
+
+### H-0878 ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies
+2026-12-26, arxiv, https://arxiv.org/abs/2612.41434
+
+- **Mechanism:** Before seeing any task, a language-model agent writes and tests its own perception, motion planning and grasping code from the robot model and camera calibration. During a task it plans one second of movement for 57 joints from images and joint readings, observes the result and plans again.
+- **Claim:** Solves 110 of 120 simulated tasks and 12 of 15 real trials.
+- **Testable:** no. It needs a robot simulator, a vision model and model access. Needs: a GPU simulator or a robot, and model access.
+- **Idea on its own:** needs-a-run. Preparing tools first is plausible, but the comparison is against a different robot body and the real trials are few.
+- **How it would be done:** It would take a simulator with a dexterous robot model, calibrated virtual cameras and an agent with a code sandbox. The agent writes and checks its helpers first, then runs an observe, plan and act loop. A much smaller version could be tried on a simulated arm. Real hardware would need a robotics engineer.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **Missing:** A robot and a dexterous simulation setup.
+- **Field Notes line:** An agent writes its own robot code before seeing any task, then steers two hands one second at a time.
+
+### H-0877 adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money 
+2026-12-26, github, https://github.com/adaptyteam/paywall-expert
+
+- **Mechanism:** A Claude Code skill hands the sums to a bundled Python script for break-even, sample size and significance, using net revenue per user after store fees. Advice is graded by whether A/B tests back it, small samples get a HOLD, and benchmarks come from Adapty's 2026 paywall report.
+- **Claim:** In its example, a price rise lifts net revenue per user 13.7% but needs about 12,000 users per group before a verdict.
+- **Testable:** yes. Do our own calculations reproduce the +13.7% revenue per user and a needed sample of about 12,000 per group from the example figures? Queued as P-0626.
+- **Idea on its own:** sound. Judging on net revenue with scripted statistics is better than a model guessing from conversion rates.
+- **How it would be done:** Recompute net revenue per user for both arms with the 15% fee. Bootstrap the difference to check that the interval includes zero. Work out the sample needed at 80% power and compare it with 12,000. A small standard-library script covers all of it.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** paywall-expert https://github.com/adaptyteam/paywall-expert (MIT calculator and decision log to compare against)
+- **Field Notes line:** A pricing skill that scripts the statistics and says HOLD when revenue looks up but the range still includes zero.
+
+### H-0875 repeated answers become if-then rules
+2026-12-26, vault, https://www.youtube.com/@RoboNuggets
+
+- **Mechanism:** A job reads the last two weeks of decisions, groups the ones that ask the same question, and finds groups where the answer never changed. It proposes an if-then rule for each, and only rules a person approves are added to the agent's instructions.
+- **Claim:** Repeated identical answers can become approved rules so they are not asked again.
+- **Testable:** yes. In the last 14 days of Proteus run logs, how many decisions recur three or more times with the same answer every time? Queued as P-0625.
+- **Idea on its own:** sound. Approval keeps a coincidence from silently becoming policy.
+- **How it would be done:** Read the dated run logs and the hook decision log for the past fortnight. Normalise each question or denial to a key by stripping dates, ids and paths. Count keys with three or more occurrences and a single outcome. Write each as a one-line proposed rule with its evidence, and add none without approval.
+- **Stack already covers:** Claude Code with skills and sub-agents, launchd long-running pollers
+- **Field Notes line:** Turn any question answered the same way every time into a proposed rule, added only once a person approves it.
+
+### H-0874 diegorecover8/learn-everything (new in awesome-claude-code)
+2026-12-26, awesome, https://github.com/diegorecover8/learn-everything. Vault verdict on the vendor exists (vault: tools and repos); mechanism recorded, vendor not re-judged.
+
+- **Mechanism:** A Claude Code plugin turns your files into study notes once, recognising each by content, then builds a day-by-day plan to the exam date. Python schedules questions with SM-2 spaced repetition, capped so every item returns before the exam, and writes a local HTML dashboard from plain files.
+- **Claim:** Reads materials once and plans every day to the exam, needing only Python 3.8.
+- **Testable:** no. Running it needs a clone or plugin install.
+- **Idea on its own:** sound. SM-2 is well established, and capping intervals at a known deadline is a sensible change.
+- **How it would be done:** Parse the user's files into notes keyed by a content hash. Generate questions per concept and keep an SM-2 state for each. Cap each next interval at the days left and reserve the last days for revision. Render a single HTML page from the state files.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** learn-everything https://github.com/diegorecover8/learn-everything (the deadline-capped scheduler)
+- **Field Notes line:** A study plugin bends spaced repetition around a deadline, so every question comes back before exam day.
+
+### H-0873 This GitHub's #1 Trending Tool Just Replaced Every Claude Code Workflow
+2026-12-26, youtube, https://www.youtube.com/watch?v=PBkk_NYlM38
+
+- **Mechanism:** ECC is a bundle of skills, agents and commands plus hooks, which are code rather than prompts, including one that blocks a new file until the agent justifies it. An opt-in background pass with a smaller model reads the session every few minutes, saves repeated habits with a confidence score, and loads only those scoring 70% or more into later sessions. Reviews are done by fresh sub-agents.
+- **Claim:** Over 300,000 stars, with 329 skills, 72 agents and 99 commands; the presenter's demo app used about 74 million tokens.
+- **Testable:** yes. Do the repo's skill, agent and command counts and star count, read from the keyless GitHub API, match 329, 72, 99 and 300,000? Queued as P-0624.
+- **Idea on its own:** sound. Confidence-scored habits and hooks that the model cannot forget are both sensible, though the token cost is heavy.
+- **How it would be done:** Find the repo through the GitHub search API and count files under its skills, agents and commands folders from the tree endpoint. Read the continuous-learning and fact-forcing hook files as raw text to see how the score rises and falls. Borrow only the scoring rule: a log of corrections, a counter per habit and a threshold before anything loads. Nothing needs installing.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** Everything Claude Code (source of the instinct scoring and fact-forcing hooks)
+- **Field Notes line:** ECC scores your repeated habits and loads only the confident ones next session, with code hooks that can stop a file being created.
+
+### H-0872 RSIBench: Can AI Agents Improve Their Own Harnesses?
+2026-12-26, arxiv, https://arxiv.org/abs/2612.41450
+
+- **Mechanism:** Each round an agent reads its task trajectories and edits its open-source Pi harness while the model weights stay fixed. A revision replaces the current harness only if training-task scores improve, and the final harness is scored on held-out tasks across four domains, 100 tasks in all.
+- **Claim:** Claude Opus 5 gains 8.33 points on held-out tasks and GPT-5.5 gains 0.55; the project page gives a mean lift of 3.75 across seven models.
+- **Testable:** no. Re-running needs model access and a cloned harness, and the project page offers only aggregate figures, not downloadable trajectories. Needs: model API access and the benchmark tasks.
+- **Idea on its own:** sound. Keeping a change only if it scores, then testing on unseen tasks, is the right guard against a harness tuned to its own practice set.
+- **How it would be done:** Fix a small set of repeatable tasks and split it into training and held-out halves. Let a session read its own run logs and propose one harness change at a time. Keep the change only if the training score rises, and report the held-out score separately. The work is in writing tasks with automatic pass or fail checks.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** RSIBench https://github.com/AgentExams/RSIBench (the benchmark loop, Apache 2.0); RSIBench tasks on Harbor Hub https://hub.harborframework.com/datasets/rsi-bench/RSIBench (the 100 tasks)
+- **Missing:** A local set of auto-scored tasks of our own with a held-out half.
+- **Field Notes line:** Agents rewrite their own harness and keep only changes that score better; held-out tasks show the gain is often much smaller than it looks.
+
+### H-0871 pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early alpha. Be careful.
+2026-12-26, github, https://github.com/pingdotgg/t3os
+
+- **Mechanism:** A coding agent on your own computer follows a playbook to write a USB stick holding a customised Ubuntu 26.04 image. Flashing erases a spare PC and turns it into a headless box set up so agents can install things, take screenshots and work in parallel without permission prompts, driven from the main machine.
+- **Claim:** The author says machine-caused errors fell about 70% compared with their Macs.
+- **Testable:** no. It needs a spare PC to erase, a USB stick and a release download. Needs: a spare PC and a USB stick.
+- **Idea on its own:** needs-a-run. A dedicated Linux box for agents is reasonable, but removing permission friction also removes safety checks, and the 70% has no published measurement.
+- **How it would be done:** It would take a spare x86 PC, a USB stick and someone at the keyboard to choose the boot device. An agent follows setup/PLAYBOOK.md, writes the stick and links the box to the main machine. The box should hold no personal files or real credentials, given how freely agents act on it. A fair test would run the same task list on the Mac and on the box and count failed commands.
+- **Stack already covers:** Claude Code with skills and sub-agents, launchd long-running pollers
+- **To fetch:** t3os https://github.com/pingdotgg/t3os (the image and setup playbook)
+- **Missing:** A spare PC, and a measured comparison behind the 70%.
+- **Field Notes line:** An agent builds a USB stick that wipes a spare PC into a headless Ubuntu box for agents; the 70% fewer errors is unmeasured.
+
+### H-0870 Frontier AI arrives in laptop-sized open models approximately 11 months later
+2026-12-26, hn, https://epoch.ai/data-insights/laptop-open-models-eci-gap
+
+- **Mechanism:** Epoch takes the record-setting models on its Capabilities Index, both all models and open-weight ones under 40B parameters, fits a linear trend to each since January 2024, and averages the daily horizontal gap between the lines. The inputs and trend lines are published as CSV files.
+- **Claim:** Laptop-sized open models match the frontier about 11.2 months later (90% CI 9.8 to 12.2).
+- **Testable:** yes. Does refitting the trend lines from Epoch's public CSVs give a lag within 1 month of 11.2, and is the lag growing? Queued as P-0623.
+- **Idea on its own:** needs-a-run. The method is simple and public, but a commenter reads the graph as a widening gap, which one average would hide.
+- **How it would be done:** Download eci_open_weight_under_40b.csv, eci_all_models.csv and eci_trend_lines.csv from epoch.ai under /data/charts/laptop-open-models-eci-gap/. Fit a line to each record series with plain Python. For each day since January 2024, solve for when the small-model line reaches the frontier level and average the lags. Then report the lag by year to see whether it is growing.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** Epoch ECI chart CSVs https://epoch.ai/data-insights/laptop-open-models-eci-gap (the inputs for the refit)
+- **Field Notes line:** Epoch puts laptop-sized open models 11.2 months behind the frontier, and publishes the CSVs so anyone can refit it.
+
+### H-0869 free automation templates
+2026-12-26, vault, https://www.skool.com/robonuggets-free/about
+
+- **Mechanism:** A free community classroom holds 51 modules of ready-made automation templates that members copy into their own tools. It depends on joining the group and on whatever third-party services each template calls; no template has been read.
+- **Claim:** The vault note says there are 51 modules in the free group.
+- **Testable:** no. Reading the modules needs a Skool account and a join. Needs: a Skool membership of the free group.
+- **Idea on its own:** needs-a-run. Templates are only worth what survives being run, and none has been read or run.
+- **How it would be done:** Join the free group in an interactive browser session, list the 51 module titles and pull the attached files. Drop any that only repeat skills already held. Pick the two or three that run on free tiers and rebuild each as a Claude Code skill. Run each once on public data before recording a verdict.
+- **Stack already covers:** Claude Code with skills and sub-agents, keyless YouTube search, oEmbed and transcript pipeline, local transcription
+- **To fetch:** RoboNuggets free Skool group https://www.skool.com/robonuggets-free/about (holds the 51 template modules)
+- **Missing:** Nobody has read the modules.
+- **Field Notes line:** A free classroom of 51 automation template modules, so far unread; the value is unknown until someone opens them.
 
 ### H-0866 demondevx/praxloop (new in awesome-mcp-servers)
 2026-12-23, awesome, https://github.com/demondevx/praxloop
@@ -7341,6 +7514,9 @@ is what its side decided about the vendor or Luke's time; the idea column is thi
 
 | id | date | theme | vault said | idea | testable | probe |
 |---|---|---|---|---|---|---|
+| H-0881 | 2026-12-26 | named film styles as reusable style guides | open | sound | yes |  |
+| H-0875 | 2026-12-26 | repeated answers become if-then rules | open | sound | yes | P-0625 |
+| H-0869 | 2026-12-26 | free automation templates | open | needs-a-run | no |  |
 | H-0867 | 2026-12-23 | Real-money betting site on video game outcomes | dead | skipped: Taking real-money bets without a Gambling Commission licence | no |  |
 | H-0861 | 2026-12-23 | Cloning a trending paid community's copy, images, name or member counts | dead | skipped: The theme is copying another community's text, images, name  | no |  |
 | H-0855 | 2026-12-23 | Auto-posting one asset across many accounts through antidetect cloud phones | dead | unsound | no |  |
@@ -7529,6 +7705,21 @@ for a ran-it night: install it in `sandbox/`, run it, write the verdict.
 
 | id | date | tool | why | from | status |
 |---|---|---|---|---|---|
+| T-0498 | 2026-12-26 | [Protomaps](https://protomaps.com/) | self-hostable map tiles | H-0882 (Show HN: Wikimile: Pokémon Go for Wikipedia) | shelf |
+| T-0497 | 2026-12-26 | [MapLibre GL JS](https://maplibre.org/) | open map rendering | H-0882 (Show HN: Wikimile: Pokémon Go for Wikipedia) | shelf |
+| T-0496 | 2026-12-26 | [MediaWiki geosearch API](https://www.mediawiki.org/wiki/API:Geosearch) | keyless source of articles near a point | H-0882 (Show HN: Wikimile: Pokémon Go for Wikipedia) | shelf |
+| T-0495 | 2026-12-26 | [lemo-opuscar-films](https://github.com/lemomo-ai/lemo-opuscar-films) | 720p demos of the styles, listed as CC-BY-4.0 | H-0881 (named film styles as reusable style guides) | shelf |
+| T-0494 | 2026-12-26 | [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | the style guides and render code | H-0881 (named film styles as reusable style guides) | shelf |
+| T-0493 | 2026-12-26 | [squinch](https://github.com/jquatier/squinch) | diagram language, checker and renderer | H-0880 (jquatier/squinch (new in awesome-claude-code)) | shelf |
+| T-0492 | 2026-12-26 | skill loop skill | the ready-made loop, in the presenter's free Skool classroom | H-0879 (Stop Building Claude Skills. Run Skill Loops Inste) | shelf |
+| T-0491 | 2026-12-26 | [paywall-expert](https://github.com/adaptyteam/paywall-expert) | MIT calculator and decision log to compare against | H-0877 (adaptyteam/paywall-expert: Claude Code skill for p) | shelf |
+| T-0490 | 2026-12-26 | [learn-everything](https://github.com/diegorecover8/learn-everything) | the deadline-capped scheduler | H-0874 (diegorecover8/learn-everything (new in awesome-cla) | shelf |
+| T-0489 | 2026-12-26 | Everything Claude Code | source of the instinct scoring and fact-forcing hooks | H-0873 (This GitHub's #1 Trending Tool Just Replaced Every) | shelf |
+| T-0488 | 2026-12-26 | [RSIBench tasks on Harbor Hub](https://hub.harborframework.com/datasets/rsi-bench/RSIBench) | the 100 tasks | H-0872 (RSIBench: Can AI Agents Improve Their Own Harnesse) | shelf |
+| T-0487 | 2026-12-26 | [RSIBench](https://github.com/AgentExams/RSIBench) | the benchmark loop, Apache 2.0 | H-0872 (RSIBench: Can AI Agents Improve Their Own Harnesse) | shelf |
+| T-0486 | 2026-12-26 | [t3os](https://github.com/pingdotgg/t3os) | the image and setup playbook | H-0871 (pingdotgg/t3os: An OS for your agents. Pretty slop) | shelf |
+| T-0485 | 2026-12-26 | [Epoch ECI chart CSVs](https://epoch.ai/data-insights/laptop-open-models-eci-gap) | the inputs for the refit | H-0870 (Frontier AI arrives in laptop-sized open models ap) | shelf |
+| T-0484 | 2026-12-26 | [RoboNuggets free Skool group](https://www.skool.com/robonuggets-free/about) | holds the 51 template modules | H-0869 (free automation templates) | shelf |
 | T-0483 | 2026-12-23 | [Praxloop MCP endpoint](https://praxloop.pro/mcp) | Read the tool list only | H-0866 (demondevx/praxloop (new in awesome-mcp-servers)) | shelf |
 | T-0482 | 2026-12-23 | [motiscope](https://github.com/kumarsashank/motiscope) | Easing and beat measurement from recordings | H-0860 (kumarsashank/motiscope (new in awesome-claude-code) | shelf |
 | T-0481 | 2026-12-23 | [MOT lookup tables](https://data.dft.gov.uk/anonymised-mot-test/lookup.zip) | Decodes result and item codes | H-0859 (Which Car Makes Fail the MOT Most? 32 Brands Ranke) | shelf |
@@ -8017,6 +8208,7 @@ for a ran-it night: install it in `sandbox/`, run it, write the verdict.
 
 | id | date | source | what | why |
 |---|---|---|---|---|
+| H-0876 | 2026-12-26 | hn | [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) | A speculative question about a privacy policy with a one-line denial and no mechanism. |
 | H-0868 | 2026-12-23 | hn | [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) | An opinion poll thread about which coding tool to switch to, with no mechanism. |
 | H-0867 | 2026-12-23 | vault | [Real-money betting site on video game outcomes]() | Taking real-money bets without a Gambling Commission licence is unlicensed gambling, across the charter line. |
 | H-0865 | 2026-12-23 | youtube | [NEW AI Pump.Fun Sniper Bot / Solana Sniper Bot /  Crypto Live Trading](https://www.youtube.com/watch?v=C9cYdROQSW0) | A promotional video for a wallet-connected sniper bot with unverifiable results and no mechanism. |
