@@ -1,5 +1,5 @@
 {
- "next_id": 628,
+ "next_id": 629,
  "items": [
   {
    "id": "P-0001",
@@ -15863,6 +15863,28 @@
    ],
    "minutes": 0,
    "calls": 8,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0628",
+   "title": "Edge scanner's whole crypto rule list over 52 weeks: how many of its rules beat costs for the year, and what cost would each survive?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 25,
+   "added": "2026-12-26",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-26T23:37:31+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-26T23:40:03+0000",
+   "note": "None of the 25 crypto rules beats its costs over 52 weeks; the best loses 32.5 points, the worst about 2,000. Before costs 21 are above zero, none with a t of 2. After three up weeks the fourth was up 3 times of 11, so on crypto the three-week ladder picks among losing rules. The highest cost any rule survives is 0.103% a round trip.",
+   "artefacts": [
+    "experiments/2026-12-26-P-0628"
+   ],
+   "minutes": 2,
+   "calls": 5,
    "denied": [],
    "luke": false
   }

@@ -1,0 +1,421 @@
+{
+ "days_kept": {
+  "BTCUSDT": 364,
+  "ETHUSDT": 364,
+  "SOLUSDT": 364,
+  "BNBUSDT": 364,
+  "XRPUSDT": 364,
+  "DOGEUSDT": 364
+ },
+ "summary": {
+  "rules": 25,
+  "net_above_zero": 0,
+  "gross_above_zero": 21.0,
+  "three_up_then_up": [
+   3,
+   11
+  ]
+ },
+ "rules": [
+  {
+   "rule": "Asian range break in London, to 16:00",
+   "trades": 1947,
+   "net": -32.5,
+   "gross": 201.2,
+   "break_even_cost_pct": 0.1033,
+   "weeks_up": 20,
+   "t_net": -0.22,
+   "t_gross": 1.33,
+   "half1_net": -57.4,
+   "half2_net": 25.0,
+   "three_up_then_up": [
+    0,
+    1
+   ]
+  },
+  {
+   "rule": "ORB London open 30m, target day end",
+   "trades": 2184,
+   "net": -80.7,
+   "gross": 181.4,
+   "break_even_cost_pct": 0.0831,
+   "weeks_up": 19,
+   "t_net": -0.58,
+   "t_gross": 1.3,
+   "half1_net": -99.0,
+   "half2_net": 18.4,
+   "three_up_then_up": [
+    0,
+    1
+   ]
+  },
+  {
+   "rule": "ORB London open 15m, target day end",
+   "trades": 2184,
+   "net": -103.6,
+   "gross": 158.5,
+   "break_even_cost_pct": 0.0726,
+   "weeks_up": 14,
+   "t_net": -0.82,
+   "t_gross": 1.26,
+   "half1_net": -158.8,
+   "half2_net": 55.2,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "ORB NY open 30m, target day end",
+   "trades": 2157,
+   "net": -124.2,
+   "gross": 134.6,
+   "break_even_cost_pct": 0.0624,
+   "weeks_up": 21,
+   "t_net": -0.81,
+   "t_gross": 0.87,
+   "half1_net": -70.2,
+   "half2_net": -54.0,
+   "three_up_then_up": [
+    0,
+    1
+   ]
+  },
+  {
+   "rule": "Asian range break in London, target 1R",
+   "trades": 1947,
+   "net": -149.5,
+   "gross": 84.1,
+   "break_even_cost_pct": 0.0432,
+   "weeks_up": 18,
+   "t_net": -1.31,
+   "t_gross": 0.73,
+   "half1_net": -100.6,
+   "half2_net": -48.9,
+   "three_up_then_up": [
+    0,
+    1
+   ]
+  },
+  {
+   "rule": "ORB NY open 30m, target 1R",
+   "trades": 2157,
+   "net": -184.1,
+   "gross": 74.8,
+   "break_even_cost_pct": 0.0347,
+   "weeks_up": 19,
+   "t_net": -2.32,
+   "t_gross": 0.94,
+   "half1_net": -105.0,
+   "half2_net": -79.0,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "ORB NY open 15m, target day end",
+   "trades": 2177,
+   "net": -184.8,
+   "gross": 76.5,
+   "break_even_cost_pct": 0.0351,
+   "weeks_up": 19,
+   "t_net": -1.31,
+   "t_gross": 0.54,
+   "half1_net": -115.8,
+   "half2_net": -68.9,
+   "three_up_then_up": [
+    0,
+    1
+   ]
+  },
+  {
+   "rule": "Asian range sweep fade",
+   "trades": 1877,
+   "net": -208.6,
+   "gross": 16.6,
+   "break_even_cost_pct": 0.0088,
+   "weeks_up": 9,
+   "t_net": -6.29,
+   "t_gross": 0.5,
+   "half1_net": -117.3,
+   "half2_net": -91.3,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "ORB NY open 15m, target 1R",
+   "trades": 2177,
+   "net": -209.8,
+   "gross": 51.4,
+   "break_even_cost_pct": 0.0236,
+   "weeks_up": 17,
+   "t_net": -3.53,
+   "t_gross": 0.86,
+   "half1_net": -146.9,
+   "half2_net": -63.0,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "4h move over 2%, follow 4h",
+   "trades": 2728,
+   "net": -253.1,
+   "gross": 74.3,
+   "break_even_cost_pct": 0.0272,
+   "weeks_up": 17,
+   "t_net": -1.51,
+   "t_gross": 0.44,
+   "half1_net": -111.2,
+   "half2_net": -141.8,
+   "three_up_then_up": [
+    0,
+    1
+   ]
+  },
+  {
+   "rule": "ORB London open 15m, target 1R",
+   "trades": 2184,
+   "net": -258.7,
+   "gross": 3.3,
+   "break_even_cost_pct": 0.0015,
+   "weeks_up": 5,
+   "t_net": -6.97,
+   "t_gross": 0.09,
+   "half1_net": -157.8,
+   "half2_net": -100.9,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "ORB London open 30m, target 1R",
+   "trades": 2184,
+   "net": -295.7,
+   "gross": -33.6,
+   "break_even_cost_pct": -0.0154,
+   "weeks_up": 8,
+   "t_net": -5.88,
+   "t_gross": -0.67,
+   "half1_net": -171.1,
+   "half2_net": -124.6,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "4h move over 2%, fade 4h",
+   "trades": 2728,
+   "net": -401.7,
+   "gross": -74.3,
+   "break_even_cost_pct": -0.0272,
+   "weeks_up": 20,
+   "t_net": -2.32,
+   "t_gross": -0.44,
+   "half1_net": -235.8,
+   "half2_net": -165.9,
+   "three_up_then_up": [
+    3,
+    5
+   ]
+  },
+  {
+   "rule": "VWAP (UTC day) reversion 2.5 sd",
+   "trades": 6231,
+   "net": -751.1,
+   "gross": -3.4,
+   "break_even_cost_pct": -0.0005,
+   "weeks_up": 14,
+   "t_net": -3.36,
+   "t_gross": -0.02,
+   "half1_net": -306.5,
+   "half2_net": -444.7,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "VWAP (UTC day) reversion 2 sd",
+   "trades": 8203,
+   "net": -954.2,
+   "gross": 30.2,
+   "break_even_cost_pct": 0.0037,
+   "weeks_up": 11,
+   "t_net": -4.09,
+   "t_gross": 0.13,
+   "half1_net": -407.5,
+   "half2_net": -546.7,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "VWAP (UTC day) reversion 1.5 sd",
+   "trades": 9964,
+   "net": -1176.2,
+   "gross": 19.5,
+   "break_even_cost_pct": 0.002,
+   "weeks_up": 6,
+   "t_net": -5.0,
+   "t_gross": 0.08,
+   "half1_net": -560.5,
+   "half2_net": -615.7,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "RSI(2) 15m, 5/95",
+   "trades": 12573,
+   "net": -1347.0,
+   "gross": 161.7,
+   "break_even_cost_pct": 0.0129,
+   "weeks_up": 5,
+   "t_net": -10.01,
+   "t_gross": 1.22,
+   "half1_net": -595.4,
+   "half2_net": -751.6,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "Bollinger 20/2 reversion, ADX under 20",
+   "trades": 12089,
+   "net": -1358.6,
+   "gross": 92.1,
+   "break_even_cost_pct": 0.0076,
+   "weeks_up": 0,
+   "t_net": -14.96,
+   "t_gross": 0.95,
+   "half1_net": -626.2,
+   "half2_net": -732.3,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "Bollinger 20/2.5 reversion",
+   "trades": 13782,
+   "net": -1664.9,
+   "gross": -11.1,
+   "break_even_cost_pct": -0.0008,
+   "weeks_up": 2,
+   "t_net": -10.84,
+   "t_gross": -0.07,
+   "half1_net": -824.2,
+   "half2_net": -840.8,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "RSI(2) 15m, 10/90",
+   "trades": 17301,
+   "net": -1939.1,
+   "gross": 137.0,
+   "break_even_cost_pct": 0.0079,
+   "weeks_up": 2,
+   "t_net": -13.57,
+   "t_gross": 0.96,
+   "half1_net": -964.3,
+   "half2_net": -974.9,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "RSI(2) 5m, 10/90",
+   "trades": 17472,
+   "net": -1945.2,
+   "gross": 151.5,
+   "break_even_cost_pct": 0.0087,
+   "weeks_up": 0,
+   "t_net": -25.12,
+   "t_gross": 1.96,
+   "half1_net": -1002.2,
+   "half2_net": -942.9,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "RSI(2) 5m, 20/80",
+   "trades": 17472,
+   "net": -1965.0,
+   "gross": 131.7,
+   "break_even_cost_pct": 0.0075,
+   "weeks_up": 0,
+   "t_net": -25.09,
+   "t_gross": 1.68,
+   "half1_net": -1006.4,
+   "half2_net": -958.5,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "RSI(2) 5m, 5/95",
+   "trades": 17472,
+   "net": -2004.5,
+   "gross": 92.1,
+   "break_even_cost_pct": 0.0053,
+   "weeks_up": 0,
+   "t_net": -26.25,
+   "t_gross": 1.21,
+   "half1_net": -1029.2,
+   "half2_net": -975.3,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "RSI(2) 15m, 20/80",
+   "trades": 17472,
+   "net": -2010.4,
+   "gross": 86.2,
+   "break_even_cost_pct": 0.0049,
+   "weeks_up": 0,
+   "t_net": -16.21,
+   "t_gross": 0.69,
+   "half1_net": -1042.1,
+   "half2_net": -968.3,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  },
+  {
+   "rule": "Bollinger 20/2 reversion",
+   "trades": 17460,
+   "net": -2011.2,
+   "gross": 84.0,
+   "break_even_cost_pct": 0.0048,
+   "weeks_up": 1,
+   "t_net": -14.37,
+   "t_gross": 0.6,
+   "half1_net": -1080.2,
+   "half2_net": -931.1,
+   "three_up_then_up": [
+    0,
+    0
+   ]
+  }
+ ]
+}
