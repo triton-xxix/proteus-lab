@@ -1,0 +1,28 @@
+{
+ "repo": "affaan-m/ECC",
+ "stars": null,
+ "files": 5268,
+ "tar_mb": 37.6,
+ "counts": {
+  "SKILL.md under skills": 329,
+  "SKILL.md under docs/ja-JP/skills": 228,
+  "SKILL.md under docs/zh-CN/skills": 183,
+  "SKILL.md under pi/core/skills": 139,
+  "commands": 99,
+  "agents": 72,
+  "SKILL.md under .agents/skills": 49,
+  "SKILL.md under plugins/devin/skills": 49,
+  "SKILL.md under .kiro/skills": 43,
+  "SKILL.md under docs/es/skills": 38,
+  "SKILL.md under docs/tr/skills": 38,
+  "SKILL.md under docs/ko-KR/skills": 18,
+  "SKILL.md under docs/zh-TW/skills": 16,
+  "SKILL.md under .cursor/skills": 13
+ },
+ "skills_in_skills_dir": 329,
+ "skills_without_description": 0,
+ "name_plus_description_chars": 107303,
+ "about_tokens": 26825,
+ "median_description": 291,
+ "body_chars_total": 3235353
+}

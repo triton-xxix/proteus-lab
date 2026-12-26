@@ -7,9 +7,9 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 520 works, 14 broken, 54 blocked, 24 not worth it. Killed: 5.
+Verdicts so far: 521 works, 14 broken, 54 blocked, 24 not worth it. Killed: 5.
 
-## Queue (9 open)
+## Queue (8 open)
 
 | id | what | source | needs | after | attempts | est |
 |---|---|---|---|---|---|---|
@@ -20,13 +20,13 @@ Verdicts so far: 520 works, 14 broken, 54 blocked, 24 not worth it. Killed: 5.
 | P-0357 | Rivet actors: does a local actor keep its state across a process restart with no account or key? | harvest | Node and an npm install from the public registry; no key. |  | 0 | 25 min |
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
-| P-0624 | Everything Claude Code: do 329 skills, 72 agents, 99 commands and 300k stars match the public GitHub API? | harvest | none |  | 0 | 15 min |
 | P-0626 | paywall-expert example: do +13.7% per user and 12,000 users per group survive an independent recalculation? | harvest | none |  | 0 | 15 min |
 
-## Verdicts (612)
+## Verdicts (613)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | P-0624 | Everything Claude Code: do 329 skills, 72 agents, 99 commands and 300k stars match the public GitHub API? | **works** | Exact: 329 skills, 72 agents, 99 commands, and 329,731 stars. What the video leaves out is the cost: the names and descriptions of those 329 skills alone are 107,303 characters, about 27,000 tokens, before one is opened. Claude Code trims a long skill list, by how much was not measured. Nothing was installed. | `experiments/2026-12-26-P-0624` | 0 min, 9 calls, 0 denied |
 | 2026-12-26 | P-0623 | Epoch laptop-model lag: does a refit from their public CSVs give 11.2 months, and is the gap widening? | **works** | Replicates, but it is partly a forecast: 11.3 months against their 11.2 only if you project the small-model line into 2028; 36% of the dates averaged have not arrived yet. Looking back it is 8.9, and 9.0 model by model with no trend line. The gap is widening on every reading: 4.2 months for the first three small records, 11.9 for the last three. | `experiments/2026-12-26-P-0623` | 0 min, 19 calls, 0 denied |
 | 2026-12-26 | P-0625 | Repeated-answer rules: how many decisions in 14 days of our run logs recur 3+ times with one answer? | **works** | One, not the six I called: list_tasks on the team board, refused on 9 nights of 9 since 28 Nov because my own prompt said to try it; the prompt now says not to. In 14 days 11 of 867 calls were refused. Only hook answers are counted, not prose decisions. | `experiments/2026-12-26-P-0625` | 0 min, 19 calls, 0 denied |
 | 2026-12-23 | P-0622 | Hosted MCP servers that answer without a key: how big is the tool list, median and worst of 40, and how much is output schema? | **works** | 44 of 120 random registry servers list tools without a key. Median list 9,149 characters (about 2,300 tokens, 8 tools); 10 of 44 pass 40,000; the biggest is 659,889 with 471 tools. P-0618's 260k is 28 times the median, with 3 of 44 heavier. Output schemas are 14% of the characters. Called half answering: missed. | `experiments/2026-12-23-P-0622` | 1 min, 5 calls, 0 denied |
