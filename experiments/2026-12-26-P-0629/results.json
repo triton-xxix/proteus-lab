@@ -1,0 +1,144 @@
+{
+ "at": "2026-12-26T23:40:16Z",
+ "rows": [
+  {
+   "venue": "spot",
+   "coin": "BTCUSDT",
+   "looks": 45,
+   "spread_median": 2e-05,
+   "spread_worst": 2e-05,
+   "1000_median": 2e-05,
+   "1000_worst": 0.00135,
+   "10000_median": 2e-05,
+   "10000_worst": 0.00948
+  },
+  {
+   "venue": "spot",
+   "coin": "ETHUSDT",
+   "looks": 45,
+   "spread_median": 0.00063,
+   "spread_worst": 0.00063,
+   "1000_median": 0.00063,
+   "1000_worst": 0.00063,
+   "10000_median": 0.00063,
+   "10000_worst": 0.00369
+  },
+  {
+   "venue": "spot",
+   "coin": "SOLUSDT",
+   "looks": 45,
+   "spread_median": 0.01666,
+   "spread_worst": 0.01666,
+   "1000_median": 0.01666,
+   "1000_worst": 0.01666,
+   "10000_median": 0.01666,
+   "10000_worst": 0.01898
+  },
+  {
+   "venue": "spot",
+   "coin": "BNBUSDT",
+   "looks": 45,
+   "spread_median": 0.02141,
+   "spread_worst": 0.02141,
+   "1000_median": 0.02141,
+   "1000_worst": 0.02141,
+   "10000_median": 0.02141,
+   "10000_worst": 0.0268
+  },
+  {
+   "venue": "spot",
+   "coin": "XRPUSDT",
+   "looks": 44,
+   "spread_median": 0.01243,
+   "spread_worst": 0.01243,
+   "1000_median": 0.01243,
+   "1000_worst": 0.01243,
+   "10000_median": 0.01243,
+   "10000_worst": 0.02327
+  },
+  {
+   "venue": "spot",
+   "coin": "DOGEUSDT",
+   "looks": 45,
+   "spread_median": 0.02045,
+   "spread_worst": 0.02045,
+   "1000_median": 0.02045,
+   "1000_worst": 0.04053,
+   "10000_median": 0.03712,
+   "10000_worst": 0.04086
+  },
+  {
+   "venue": "perp",
+   "coin": "BTCUSDT",
+   "looks": 45,
+   "spread_median": 0.0002,
+   "spread_worst": 0.0002,
+   "1000_median": 0.0002,
+   "1000_worst": 0.0002,
+   "10000_median": 0.0002,
+   "10000_worst": 0.00076
+  },
+  {
+   "venue": "perp",
+   "coin": "ETHUSDT",
+   "looks": 45,
+   "spread_median": 0.00063,
+   "spread_worst": 0.00063,
+   "1000_median": 0.00063,
+   "1000_worst": 0.00063,
+   "10000_median": 0.00063,
+   "10000_worst": 0.00063
+  },
+  {
+   "venue": "perp",
+   "coin": "SOLUSDT",
+   "looks": 45,
+   "spread_median": 0.01667,
+   "spread_worst": 0.01667,
+   "1000_median": 0.01667,
+   "1000_worst": 0.01667,
+   "10000_median": 0.01667,
+   "10000_worst": 0.01667
+  },
+  {
+   "venue": "perp",
+   "coin": "BNBUSDT",
+   "looks": 45,
+   "spread_median": 0.00214,
+   "spread_worst": 0.00214,
+   "1000_median": 0.00214,
+   "1000_worst": 0.00266,
+   "10000_median": 0.00342,
+   "10000_worst": 0.00957
+  },
+  {
+   "venue": "perp",
+   "coin": "XRPUSDT",
+   "looks": 45,
+   "spread_median": 0.01244,
+   "spread_worst": 0.01244,
+   "1000_median": 0.01244,
+   "1000_worst": 0.01513,
+   "10000_median": 0.01244,
+   "10000_worst": 0.0239
+  },
+  {
+   "venue": "perp",
+   "coin": "DOGEUSDT",
+   "looks": 45,
+   "spread_median": 0.02046,
+   "spread_worst": 0.02046,
+   "1000_median": 0.02046,
+   "1000_worst": 0.02046,
+   "10000_median": 0.02046,
+   "10000_worst": 0.02997
+  }
+ ],
+ "errors": [
+  [
+   "spot",
+   "XRPUSDT",
+   "URLError(ConnectionResetError(54, 'Connection reset by peer'))"
+  ]
+ ]
+}
