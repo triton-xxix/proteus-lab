@@ -1,5 +1,5 @@
 {
- "next_id": 630,
+ "next_id": 631,
  "items": [
   {
    "id": "P-0001",
@@ -15907,6 +15907,28 @@
    ],
    "minutes": 0,
    "calls": 2,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0630",
+   "title": "Three passes running by luck: if no scanner rule had an edge, how often would one still pass three forward weeks, as E-021 may on 30 Dec?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 25,
+   "added": "2026-12-26",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-26T23:41:59+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-26T23:42:36+0000",
+   "note": "With no edge in any rule, some rule still passes three forward weeks running in 54% of 20,000 made-up seasons, and two running in 84%. The made-up desk sends 14 rules, as the real one did. For the 15 and 30 minute range breaks alone it is 6.4%, but I named that family after it won. So a third pass on 30 Dec is weak evidence by itself.",
+   "artefacts": [
+    "experiments/2026-12-26-P-0630"
+   ],
+   "minutes": 0,
+   "calls": 5,
    "denied": [],
    "luke": false
   }

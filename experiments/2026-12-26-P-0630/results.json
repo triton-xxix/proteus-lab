@@ -1,0 +1,18 @@
+{
+ "days": 57,
+ "first": "2026-10-02",
+ "last": "2026-12-23",
+ "rules": 36,
+ "seasons": 20000,
+ "real_weeks_up_share": 0.407,
+ "null_weeks_up_share": 0.409,
+ "rules_sent_median": 14.0,
+ "rules_sent_5_95": [
+  8.0,
+  21.0
+ ],
+ "null_first_week_pass_rate": 0.44,
+ "any_rule_two_straight": 0.84,
+ "any_rule_three_straight": 0.542,
+ "a_15m_or_30m_range_break_three_straight": 0.064
+}
