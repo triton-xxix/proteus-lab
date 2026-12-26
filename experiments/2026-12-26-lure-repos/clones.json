@@ -1,0 +1,80 @@
+{
+ "overlap 0.34, 1+ other owners": {
+  "flagged": 43,
+  "gone": 31,
+  "live": [
+   "claudememory/claude-memory",
+   "samrasmail681-sys/solana-pump-fun-sniper-bot",
+   "altunelektronik91/capscript-youtube-subtitle-search-tool",
+   "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
+   "blsssdsavip/ai-trading-desk",
+   "zeeekh35k/ai-trading-agent",
+   "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+   "binkljinokef/rea",
+   "ndragun92/gamedev-craft",
+   "forgwe958/claude-code-cli",
+   "Ilhamyildiz62/make-mcp",
+   "crngo/mcp-cli"
+  ]
+ },
+ "overlap 0.34, 2+ other owners": {
+  "flagged": 30,
+  "gone": 25,
+  "live": [
+   "samrasmail681-sys/solana-pump-fun-sniper-bot",
+   "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
+   "binkljinokef/rea",
+   "forgwe958/claude-code-cli",
+   "crngo/mcp-cli"
+  ]
+ },
+ "overlap 0.5, 1+ other owners": {
+  "flagged": 42,
+  "gone": 30,
+  "live": [
+   "claudememory/claude-memory",
+   "samrasmail681-sys/solana-pump-fun-sniper-bot",
+   "altunelektronik91/capscript-youtube-subtitle-search-tool",
+   "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
+   "blsssdsavip/ai-trading-desk",
+   "zeeekh35k/ai-trading-agent",
+   "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+   "binkljinokef/rea",
+   "ndragun92/gamedev-craft",
+   "forgwe958/claude-code-cli",
+   "Ilhamyildiz62/make-mcp",
+   "crngo/mcp-cli"
+  ]
+ },
+ "overlap 0.5, 2+ other owners": {
+  "flagged": 27,
+  "gone": 22,
+  "live": [
+   "samrasmail681-sys/solana-pump-fun-sniper-bot",
+   "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
+   "binkljinokef/rea",
+   "forgwe958/claude-code-cli",
+   "crngo/mcp-cli"
+  ]
+ },
+ "overlap 0.67, 1+ other owners": {
+  "flagged": 22,
+  "gone": 16,
+  "live": [
+   "samrasmail681-sys/solana-pump-fun-sniper-bot",
+   "altunelektronik91/capscript-youtube-subtitle-search-tool",
+   "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
+   "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+   "forgwe958/claude-code-cli",
+   "crngo/mcp-cli"
+  ]
+ },
+ "overlap 0.67, 2+ other owners": {
+  "flagged": 12,
+  "gone": 10,
+  "live": [
+   "forgwe958/claude-code-cli",
+   "crngo/mcp-cli"
+  ]
+ }
+}

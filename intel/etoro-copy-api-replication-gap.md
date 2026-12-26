@@ -53,4 +53,4 @@ changelog's entries carry version ranges, not dates I could pin to each change.
 ## Sources
 
 - eToro Public API, Core API changelog, https://api-portal.etoro.com/changelog, read 2026-12-19.
-- `field-notes/SEEN.md`, 2026-10-04 entry for the demo copy endpoints.
+- `field-notes/SEEN.md`, 2026-10-04 entry, "eToro public API demo copy-trading endpoints".

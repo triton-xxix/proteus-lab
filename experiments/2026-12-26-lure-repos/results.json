@@ -1,0 +1,2667 @@
+{
+ "min_stars": 100,
+ "max_age_days": 14,
+ "count": {
+  "live": 242,
+  "gone": 46
+ },
+ "rows": [
+  {
+   "repo": "JohnHeibel/PDoomVideo",
+   "night": "2026-09-26",
+   "age": 4,
+   "stars": 1039,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "yetone/magpie",
+   "night": "2026-09-26",
+   "age": 3,
+   "stars": 992,
+   "language": "Go",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "mikehasa/golive-skill",
+   "night": "2026-09-26",
+   "age": 3,
+   "stars": 978,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Haleclipse/CometixCode",
+   "night": "2026-09-26",
+   "age": 6,
+   "stars": 564,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "alexgreensh/anidoodle",
+   "night": "2026-09-26",
+   "age": 4,
+   "stars": 469,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "samyost1/3dicon",
+   "night": "2026-09-26",
+   "age": 3,
+   "stars": 462,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "minorun365/minorun-marp-skill",
+   "night": "2026-09-26",
+   "age": 6,
+   "stars": 385,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "leter/zh-tech-writing",
+   "night": "2026-09-26",
+   "age": 2,
+   "stars": 277,
+   "language": null,
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "XiaoPuOuO/openchatx-mcp",
+   "night": "2026-09-26",
+   "age": 3,
+   "stars": 129,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "dzhng/jevgrep",
+   "night": "2026-09-27",
+   "age": 1,
+   "stars": 709,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "lemomo-ai/lemo-opuscar",
+   "night": "2026-09-27",
+   "age": 1,
+   "stars": 340,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "admte/orc-claude-plugin",
+   "night": "2026-09-27",
+   "age": 1,
+   "stars": 132,
+   "language": null,
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "springvoiceswell/semrush-ai-tool",
+   "night": "2026-09-27",
+   "age": 2,
+   "stars": 111,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "breakstageaxe61/genspark-claw",
+   "night": "2026-09-27",
+   "age": 1,
+   "stars": 106,
+   "language": "JavaScript",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/breakstageaxe61/genspark-claw"
+  },
+  {
+   "repo": "graygnatconsole/mcp-audit-tool",
+   "night": "2026-09-27",
+   "age": 1,
+   "stars": 105,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/graygnatconsole/mcp-audit-tool"
+  },
+  {
+   "repo": "AgentSystemLabs/agent-office",
+   "night": "2026-09-29",
+   "age": 3,
+   "stars": 381,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": [
+    "archive_password"
+   ]
+  },
+  {
+   "repo": "Barty-Bart/motion-graphics",
+   "night": "2026-09-29",
+   "age": 4,
+   "stars": 329,
+   "language": "HTML",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "CaptureGrubEnchant/SolidWorks",
+   "night": "2026-09-29",
+   "age": 4,
+   "stars": 372,
+   "language": "TypeScript",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/CaptureGrubEnchant/SolidWorks"
+  },
+  {
+   "repo": "Louis-CFM/coucou",
+   "night": "2026-09-30",
+   "age": 3,
+   "stars": 1099,
+   "language": "Swift",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "rehan-remade/universal-modder",
+   "night": "2026-09-30",
+   "age": 0,
+   "stars": 763,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "echris6/motion-video-kit",
+   "night": "2026-09-30",
+   "age": 3,
+   "stars": 545,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "zhuyansen/awesome-claude-video-skills",
+   "night": "2026-09-30",
+   "age": 3,
+   "stars": 326,
+   "language": null,
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "nanaism/yomiyasu",
+   "night": "2026-10-01",
+   "age": 1,
+   "stars": 918,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "edenfunf/reelmimic",
+   "night": "2026-10-01",
+   "age": 3,
+   "stars": 685,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Edwardxlai/easyread",
+   "night": "2026-10-02",
+   "age": 2,
+   "stars": 601,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "nykooi1/vibe-wise",
+   "night": "2026-10-03",
+   "age": 4,
+   "stars": 665,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "QingYunA/answer-me-with-html",
+   "night": "2026-10-04",
+   "age": 2,
+   "stars": 1014,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "ythx-101/live-panel-skill",
+   "night": "2026-10-04",
+   "age": 1,
+   "stars": 413,
+   "language": "HTML",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Jakeschincariol/replica-skill",
+   "night": "2026-10-04",
+   "age": 1,
+   "stars": 376,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "shinshin86/mesh-avatar-studio",
+   "night": "2026-10-05",
+   "age": 1,
+   "stars": 241,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Vincentwei1021/mg-styles-15",
+   "night": "2026-10-06",
+   "age": 4,
+   "stars": 333,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "arielshad/3d-asset-server",
+   "night": "2026-10-06",
+   "age": 2,
+   "stars": 234,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "VoltAgent/official-mcp-servers",
+   "night": "2026-10-06",
+   "age": 5,
+   "stars": 174,
+   "language": null,
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "GTKottman/mortiflix-oss",
+   "night": "2026-10-07",
+   "age": 2,
+   "stars": 371,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "openqodex/openqodex",
+   "night": "2026-10-07",
+   "age": 5,
+   "stars": 218,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "cth9191/animate",
+   "night": "2026-10-08",
+   "age": 4,
+   "stars": 219,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "franzenzenhofer/big-arrow-on-the-screen",
+   "night": "2026-10-09",
+   "age": 1,
+   "stars": 428,
+   "language": "Swift",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Jakeschincariol/founder-skill",
+   "night": "2026-10-09",
+   "age": 2,
+   "stars": 187,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Autumn1337/better-statusline",
+   "night": "2026-10-09",
+   "age": 4,
+   "stars": 170,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "wheresryan22/anatomy",
+   "night": "2026-10-10",
+   "age": 2,
+   "stars": 226,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "transkatgirl/vibeclaude",
+   "night": "2026-10-10",
+   "age": 3,
+   "stars": 154,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "aindeev/agent-chrome-relay",
+   "night": "2026-10-11",
+   "age": 1,
+   "stars": 251,
+   "language": "Go",
+   "status": "live",
+   "cues": [
+    "archive_password",
+    "inject"
+   ]
+  },
+  {
+   "repo": "liyupi/ai-promo-video-maker",
+   "night": "2026-10-11",
+   "age": 2,
+   "stars": 139,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "LingCore/WinShun",
+   "night": "2026-10-11",
+   "age": 3,
+   "stars": 185,
+   "language": "C++",
+   "status": "live",
+   "cues": [
+    "exe_step",
+    "archive_password"
+   ]
+  },
+  {
+   "repo": "zhuyansen/new-term-radar",
+   "night": "2026-10-13",
+   "age": 1,
+   "stars": 856,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Arekejoker/qwen21-nsfw-pose-skill",
+   "night": "2026-10-13",
+   "age": 0,
+   "stars": 773,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "YeonwooSung/my-claude-code-mods",
+   "night": "2026-10-13",
+   "age": 4,
+   "stars": 510,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "nateherkai/roast-room",
+   "night": "2026-10-13",
+   "age": 3,
+   "stars": 342,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "juliobsz/skills",
+   "night": "2026-10-13",
+   "age": 1,
+   "stars": 302,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "hujjun/mcd-saver-strategist",
+   "night": "2026-10-13",
+   "age": 4,
+   "stars": 151,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "i12bp8/decomp.wtf",
+   "night": "2026-10-15",
+   "age": 2,
+   "stars": 352,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "pro-vi/cc-stretch",
+   "night": "2026-10-15",
+   "age": 1,
+   "stars": 295,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "sepehr071/awesome-iran-mcp",
+   "night": "2026-10-15",
+   "age": 4,
+   "stars": 102,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Leonxlnx/earshot",
+   "night": "2026-10-16",
+   "age": 1,
+   "stars": 302,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "anujasid/mcp-for-blender-pro",
+   "night": "2026-10-16",
+   "age": 1,
+   "stars": 209,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/anujasid/mcp-for-blender-pro"
+  },
+  {
+   "repo": "Noniv/web-ocean",
+   "night": "2026-10-17",
+   "age": 1,
+   "stars": 456,
+   "language": "HTML",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "assafkip/claudemy",
+   "night": "2026-10-17",
+   "age": 3,
+   "stars": 298,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "anujasid/blender-ai-mcp-addon",
+   "night": "2026-10-17",
+   "age": 2,
+   "stars": 597,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/anujasid/blender-ai-mcp-addon"
+  },
+  {
+   "repo": "cranebeaker/coop-anything",
+   "night": "2026-10-17",
+   "age": 1,
+   "stars": 155,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "h100envy/crawl-hive",
+   "night": "2026-10-17",
+   "age": 7,
+   "stars": 105,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Gathin23/cleanyourtv",
+   "night": "2026-10-19",
+   "age": 2,
+   "stars": 4975,
+   "language": "Java",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "alchaincyf/huashu-motion",
+   "night": "2026-10-19",
+   "age": 1,
+   "stars": 901,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "MaryCache/imozuru",
+   "night": "2026-10-19",
+   "age": 6,
+   "stars": 759,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Ansub/tv-detox",
+   "night": "2026-10-19",
+   "age": 1,
+   "stars": 504,
+   "language": "Java",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "LiCinCan/blender-ai-mcp-addon",
+   "night": "2026-10-19",
+   "age": 4,
+   "stars": 966,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/LiCinCan/blender-ai-mcp-addon"
+  },
+  {
+   "repo": "finereli/whatsapp-mcp",
+   "night": "2026-10-19",
+   "age": 1,
+   "stars": 285,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "fzn0x/idx",
+   "night": "2026-10-19",
+   "age": 3,
+   "stars": 148,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "simbasjungles/free-my-tv",
+   "night": "2026-10-20",
+   "age": 1,
+   "stars": 1700,
+   "language": "Java",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "kitlangton/scrawl",
+   "night": "2026-10-20",
+   "age": 6,
+   "stars": 573,
+   "language": "Rust",
+   "status": "live",
+   "cues": [
+    "exe_step"
+   ]
+  },
+  {
+   "repo": "ctoldigital/axuse",
+   "night": "2026-10-20",
+   "age": 6,
+   "stars": 104,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "dominikmartn/harp",
+   "night": "2026-10-22",
+   "age": 2,
+   "stars": 581,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "kanaworksai-hue/audio-studio-mcp",
+   "night": "2026-10-22",
+   "age": 4,
+   "stars": 443,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "mihirgupta0900/tv-home",
+   "night": "2026-10-22",
+   "age": 4,
+   "stars": 406,
+   "language": "Java",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "rossark0/rossark-motion-skill",
+   "night": "2026-10-23",
+   "age": 1,
+   "stars": 381,
+   "language": "Swift",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "appariciojunior/video-editor-skills",
+   "night": "2026-10-23",
+   "age": 0,
+   "stars": 160,
+   "language": null,
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "actionow-ai/vvv",
+   "night": "2026-10-24",
+   "age": 2,
+   "stars": 324,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "morganlinton/BeautifulRust",
+   "night": "2026-10-25",
+   "age": 2,
+   "stars": 686,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "DenisSergeevitch/ex-ussr-kinship-research",
+   "night": "2026-10-25",
+   "age": 0,
+   "stars": 531,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "routerhubSI/uncensored-ai-api",
+   "night": "2026-10-25",
+   "age": 1,
+   "stars": 365,
+   "language": null,
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/routerhubSI/uncensored-ai-api"
+  },
+  {
+   "repo": "helloianneo/ian-xhs-carousel",
+   "night": "2026-10-25",
+   "age": 4,
+   "stars": 264,
+   "language": "HTML",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "CRFXN5C/mcd-mcp-kit",
+   "night": "2026-10-25",
+   "age": 2,
+   "stars": 122,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "ChinaOpenClaw/mcd-nutrition-expert",
+   "night": "2026-10-25",
+   "age": 1,
+   "stars": 104,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "t3dotgg/tstack",
+   "night": "2026-10-26",
+   "age": 2,
+   "stars": 1527,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "andyhuo520/digital-human-koubo",
+   "night": "2026-10-26",
+   "age": 0,
+   "stars": 660,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "boyuchengz/canvas-mcp",
+   "night": "2026-10-26",
+   "age": 1,
+   "stars": 115,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": [
+    "archive_password"
+   ]
+  },
+  {
+   "repo": "wcoxptzhhdbo/solana-sniper-bot",
+   "night": "2026-10-26",
+   "age": 3,
+   "stars": 210,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/wcoxptzhhdbo/solana-sniper-bot"
+  },
+  {
+   "repo": "ZiChuanLan/agent-purge",
+   "night": "2026-10-27",
+   "age": 2,
+   "stars": 581,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "huaxialucaicaizi/ai-startup-skills",
+   "night": "2026-10-27",
+   "age": 5,
+   "stars": 435,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "daveebbelaar/bama",
+   "night": "2026-10-28",
+   "age": 4,
+   "stars": 578,
+   "language": "Swift",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "qybaihe/bla",
+   "night": "2026-10-29",
+   "age": 4,
+   "stars": 727,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "mochiiwuff/capri-desktop",
+   "night": "2026-10-29",
+   "age": 4,
+   "stars": 410,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "haydenschmitty/floorplan",
+   "night": "2026-10-30",
+   "age": 3,
+   "stars": 481,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "tapoooooty/hypergrad",
+   "night": "2026-10-30",
+   "age": 1,
+   "stars": 132,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/tapoooooty/hypergrad"
+  },
+  {
+   "repo": "patch-gg/pixelfx",
+   "night": "2026-10-31",
+   "age": 1,
+   "stars": 1382,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "boardshogunfluctuate/Capri-AI",
+   "night": "2026-10-31",
+   "age": 1,
+   "stars": 516,
+   "language": null,
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/boardshogunfluctuate/Capri-AI"
+  },
+  {
+   "repo": "muaaz9329/cheap-ag",
+   "night": "2026-10-31",
+   "age": 3,
+   "stars": 131,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "chutingyean/Agent-Cockpit",
+   "night": "2026-10-31",
+   "age": 5,
+   "stars": 120,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "elvarofficial/teardown",
+   "night": "2026-11-01",
+   "age": 2,
+   "stars": 908,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "NiazMorshed2007/reanimate",
+   "night": "2026-11-01",
+   "age": 3,
+   "stars": 731,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "alchaincyf/huashu-bird-sticker",
+   "night": "2026-11-01",
+   "age": 2,
+   "stars": 496,
+   "language": null,
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "N1nEmAn/sapper-v2",
+   "night": "2026-11-01",
+   "age": 2,
+   "stars": 433,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Pluviobyte/douyin-comments",
+   "night": "2026-11-01",
+   "age": 2,
+   "stars": 366,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "caru-ini/stack-diagram",
+   "night": "2026-11-02",
+   "age": 1,
+   "stars": 1158,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "zhanghao123vip/ai-manju-skills",
+   "night": "2026-11-02",
+   "age": 2,
+   "stars": 460,
+   "language": null,
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "andyhuo520/vibe-knowledge",
+   "night": "2026-11-03",
+   "age": 6,
+   "stars": 412,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "KKKKhazix/agent-autoloop",
+   "night": "2026-11-05",
+   "age": 2,
+   "stars": 3168,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "mhfed/vn-law-check",
+   "night": "2026-11-05",
+   "age": 3,
+   "stars": 437,
+   "language": "Shell",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "ElysiumForge-Labs/elysium-chain-mcp",
+   "night": "2026-11-05",
+   "age": 6,
+   "stars": 111,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "glincker/awesome-selfhosted-ai",
+   "night": "2026-11-05",
+   "age": 5,
+   "stars": 110,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "artemnovitckii/claude-animation-skills",
+   "night": "2026-11-06",
+   "age": 5,
+   "stars": 444,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "imraywang/ray-sticker-shop",
+   "night": "2026-11-06",
+   "age": 1,
+   "stars": 295,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Moh4696/open-3d-skills",
+   "night": "2026-11-06",
+   "age": 6,
+   "stars": 274,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "duyunzhoudyz/dyz-med-paper-skills",
+   "night": "2026-11-06",
+   "age": 5,
+   "stars": 257,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "HerdBuilderEstimate/roblox-studio-mcp",
+   "night": "2026-11-06",
+   "age": 0,
+   "stars": 427,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/HerdBuilderEstimate/roblox-studio-mcp"
+  },
+  {
+   "repo": "JosssphZhou/poki",
+   "night": "2026-11-06",
+   "age": 1,
+   "stars": 408,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Glen-Web-App/best-agent-memory-mcp",
+   "night": "2026-11-06",
+   "age": 1,
+   "stars": 157,
+   "language": null,
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "fujc683/gpt-image-2-6-mcp-server",
+   "night": "2026-11-06",
+   "age": 1,
+   "stars": 102,
+   "language": null,
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "AkaraChen/cc-remote",
+   "night": "2026-11-07",
+   "age": 6,
+   "stars": 285,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "yucezerey/turkish-anti-ai-skill",
+   "night": "2026-11-07",
+   "age": 2,
+   "stars": 258,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "shanselman/sandbox-mcp",
+   "night": "2026-11-07",
+   "age": 1,
+   "stars": 253,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": [
+    "exe_step"
+   ]
+  },
+  {
+   "repo": "phuryn/mini-harness",
+   "night": "2026-11-07",
+   "age": 5,
+   "stars": 130,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "gogoymh/auto-ontology-mcp",
+   "night": "2026-11-07",
+   "age": 1,
+   "stars": 114,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "kubai087/kubai-icons",
+   "night": "2026-11-08",
+   "age": 5,
+   "stars": 280,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "drost-ai/tinker-ai-skill",
+   "night": "2026-11-08",
+   "age": 1,
+   "stars": 259,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "sksarvesh007/antiglaude",
+   "night": "2026-11-08",
+   "age": 5,
+   "stars": 153,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "danyuchn/claude-work-mode",
+   "night": "2026-11-09",
+   "age": 1,
+   "stars": 173,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "nengong/download-anything",
+   "night": "2026-11-09",
+   "age": 5,
+   "stars": 171,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Nanoutrolley/roblox-studio-mcp",
+   "night": "2026-11-09",
+   "age": 0,
+   "stars": 281,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/Nanoutrolley/roblox-studio-mcp"
+  },
+  {
+   "repo": "Junhan2/ztd-charts",
+   "night": "2026-11-09",
+   "age": 4,
+   "stars": 142,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Dodaios/ste80-humanizer",
+   "night": "2026-11-10",
+   "age": 1,
+   "stars": 302,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "nishant-Tiwari24/cracked",
+   "night": "2026-11-10",
+   "age": 4,
+   "stars": 189,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "DevCrabs-Inc/yandex-metrika-mcp",
+   "night": "2026-11-10",
+   "age": 4,
+   "stars": 127,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "alexeyw/lot-map",
+   "night": "2026-11-11",
+   "age": 2,
+   "stars": 389,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "vzroslieigry/maxagent",
+   "night": "2026-11-11",
+   "age": 3,
+   "stars": 265,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "claudememory/claude-memory",
+   "night": "2026-11-11",
+   "age": 3,
+   "stars": 125,
+   "language": null,
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "pktq/lasik",
+   "night": "2026-11-11",
+   "age": 2,
+   "stars": 104,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "threerocks/article2media",
+   "night": "2026-11-11",
+   "age": 3,
+   "stars": 180,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "agentes-chat/agentes-chat",
+   "night": "2026-11-12",
+   "age": 3,
+   "stars": 1150,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "ersinkoc/phonebox",
+   "night": "2026-11-12",
+   "age": 5,
+   "stars": 247,
+   "language": "C#",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "op7418/guizang-game-skill",
+   "night": "2026-11-13",
+   "age": 2,
+   "stars": 311,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Moh4696/cinematic-skill",
+   "night": "2026-11-13",
+   "age": 4,
+   "stars": 284,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "hitkeeen/blender-ai-mcp-addon",
+   "night": "2026-11-13",
+   "age": 1,
+   "stars": 155,
+   "language": null,
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/hitkeeen/blender-ai-mcp-addon"
+  },
+  {
+   "repo": "racdeufindurch198812/Blender-AI-MCP-Studio",
+   "night": "2026-11-13",
+   "age": 1,
+   "stars": 154,
+   "language": null,
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/racdeufindurch198812/Blender-AI-MCP-Studio"
+  },
+  {
+   "repo": "precygtrucqui1981/blender-ai-copilot-lab",
+   "night": "2026-11-13",
+   "age": 1,
+   "stars": 153,
+   "language": null,
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/precygtrucqui1981/blender-ai-copilot-lab"
+  },
+  {
+   "repo": "baiblinocun1986/blender-ai-copilot-hub",
+   "night": "2026-11-13",
+   "age": 1,
+   "stars": 153,
+   "language": null,
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/baiblinocun1986/blender-ai-copilot-hub"
+  },
+  {
+   "repo": "fumbdendade19718/blender-ai-copilot-desk",
+   "night": "2026-11-13",
+   "age": 1,
+   "stars": 152,
+   "language": null,
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/fumbdendade19718/blender-ai-copilot-desk"
+  },
+  {
+   "repo": "tiobeharxi1987/blender-ai-copilot-flow",
+   "night": "2026-11-13",
+   "age": 1,
+   "stars": 152,
+   "language": null,
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/tiobeharxi1987/blender-ai-copilot-flow"
+  },
+  {
+   "repo": "findavoulot1973/Blender-AI-MCP-Suite",
+   "night": "2026-11-13",
+   "age": 1,
+   "stars": 151,
+   "language": null,
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/findavoulot1973/Blender-AI-MCP-Suite"
+  },
+  {
+   "repo": "credoksopho1984/blender-ai-copilot-studio",
+   "night": "2026-11-13",
+   "age": 1,
+   "stars": 151,
+   "language": null,
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/credoksopho1984/blender-ai-copilot-studio"
+  },
+  {
+   "repo": "BigPizzaV3/ClaudeMom",
+   "night": "2026-11-16",
+   "age": 4,
+   "stars": 535,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "kociden/sakurai-skill",
+   "night": "2026-11-16",
+   "age": 4,
+   "stars": 374,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "vaibhav-space/my-ai-coding-workflow",
+   "night": "2026-11-16",
+   "age": 2,
+   "stars": 222,
+   "language": null,
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "JuneYaooo/rea-toon",
+   "night": "2026-11-16",
+   "age": 2,
+   "stars": 222,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "edgerunners2/capri-ai-desktop",
+   "night": "2026-11-16",
+   "age": 0,
+   "stars": 213,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/edgerunners2/capri-ai-desktop"
+  },
+  {
+   "repo": "AI4XE/Parallax",
+   "night": "2026-11-16",
+   "age": 1,
+   "stars": 129,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Tthanh2k6/turbo-browser-mcp",
+   "night": "2026-11-16",
+   "age": 2,
+   "stars": 125,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "zovulrira1974/blender-ai-copilot-assets",
+   "night": "2026-11-16",
+   "age": 4,
+   "stars": 510,
+   "language": null,
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/zovulrira1974/blender-ai-copilot-assets"
+  },
+  {
+   "repo": "Doug-218/blender-ai-copilot-forge",
+   "night": "2026-11-16",
+   "age": 4,
+   "stars": 509,
+   "language": null,
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/Doug-218/blender-ai-copilot-forge"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "night": "2026-11-17",
+   "age": 1,
+   "stars": 1200,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "sybil-solutions/inference-optimisation-skill",
+   "night": "2026-11-17",
+   "age": 1,
+   "stars": 910,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "boringmarketer/boring-marketing-skills",
+   "night": "2026-11-17",
+   "age": 1,
+   "stars": 518,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "farzanamustafa936-dot/solana-pump-fun-sniper-bot",
+   "night": "2026-11-17",
+   "age": 2,
+   "stars": 153,
+   "language": "JavaScript",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/farzanamustafa936-dot/solana-pump-fun-sniper-bot"
+  },
+  {
+   "repo": "jorweling/capscript-youtube-subtitle-search-tool",
+   "night": "2026-11-17",
+   "age": 2,
+   "stars": 153,
+   "language": "TypeScript",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/jorweling/capscript-youtube-subtitle-search-tool"
+  },
+  {
+   "repo": "mankidev/antialgorithm",
+   "night": "2026-11-18",
+   "age": 4,
+   "stars": 425,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "diego3g/craft",
+   "night": "2026-11-18",
+   "age": 3,
+   "stars": 259,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Bodila51/gtavi-claudecode",
+   "night": "2026-11-19",
+   "age": 1,
+   "stars": 838,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/Bodila51/gtavi-claudecode"
+  },
+  {
+   "repo": "bookwjitchieni1986/blender-ai-mcp-addon",
+   "night": "2026-11-19",
+   "age": 0,
+   "stars": 451,
+   "language": null,
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon"
+  },
+  {
+   "repo": "staryone/motlab",
+   "night": "2026-11-20",
+   "age": 4,
+   "stars": 281,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "hackclub/orchard",
+   "night": "2026-11-20",
+   "age": 3,
+   "stars": 111,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "danielwh2/sprite-stacking",
+   "night": "2026-11-21",
+   "age": 1,
+   "stars": 360,
+   "language": "HTML",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "sybil-solutions/skill-distill",
+   "night": "2026-11-21",
+   "age": 0,
+   "stars": 339,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "AnIT012/nihongo",
+   "night": "2026-11-21",
+   "age": 5,
+   "stars": 272,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "ccarter01011/traxagent-claude-plugin",
+   "night": "2026-11-21",
+   "age": 4,
+   "stars": 137,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "EL4CTEO/fast-anything",
+   "night": "2026-11-22",
+   "age": 1,
+   "stars": 1842,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "pierridotite/mobile-agent-testers",
+   "night": "2026-11-22",
+   "age": 6,
+   "stars": 496,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "anton-park-hq1993y5/solana-memecoin-pump-fun-volume-booster-portable-x64",
+   "night": "2026-11-22",
+   "age": 1,
+   "stars": 297,
+   "language": "Jupyter Notebook",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/anton-park-hq1993y5/solana-memecoin-pump-fun-volume-booster-portable-x64"
+  },
+  {
+   "repo": "guizindojob/pump-fun-volume-bump-bot-tadalen",
+   "night": "2026-11-22",
+   "age": 0,
+   "stars": 227,
+   "language": "HTML",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/guizindojob/pump-fun-volume-bump-bot-tadalen"
+  },
+  {
+   "repo": "guygamer527/solana-memecoin-pump-fun-volume-booster-cetaven",
+   "night": "2026-11-22",
+   "age": 0,
+   "stars": 225,
+   "language": "HTML",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/guygamer527/solana-memecoin-pump-fun-volume-booster-cetaven"
+  },
+  {
+   "repo": "nikitadhq2000d6/pump-fun-volume-bump-bot-win11",
+   "night": "2026-11-22",
+   "age": 0,
+   "stars": 206,
+   "language": "Jupyter Notebook",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/nikitadhq2000d6/pump-fun-volume-bump-bot-win11"
+  },
+  {
+   "repo": "alexdevcode03h8/pump-fun-volume-bump-bot-2026",
+   "night": "2026-11-22",
+   "age": 1,
+   "stars": 201,
+   "language": "Jupyter Notebook",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/alexdevcode03h8/pump-fun-volume-bump-bot-2026"
+  },
+  {
+   "repo": "alexliuops2090b8/pump-fun-volume-bump-bot-portable",
+   "night": "2026-11-22",
+   "age": 1,
+   "stars": 196,
+   "language": "Jupyter Notebook",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/alexliuops2090b8/pump-fun-volume-bump-bot-portable"
+  },
+  {
+   "repo": "erkamyaman/safe-anything",
+   "night": "2026-11-23",
+   "age": 1,
+   "stars": 481,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "JimLiu/open-artifact",
+   "night": "2026-11-23",
+   "age": 6,
+   "stars": 435,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "hovocope135-tech/DSH-projects",
+   "night": "2026-11-23",
+   "age": 6,
+   "stars": 410,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "pritamux/gridlines",
+   "night": "2026-11-23",
+   "age": 2,
+   "stars": 218,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "tarqmamdouh/agent-theater",
+   "night": "2026-11-23",
+   "age": 3,
+   "stars": 172,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Andreasv6556/pump-fun-sniper-bundler-bot",
+   "night": "2026-11-23",
+   "age": 0,
+   "stars": 240,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/Andreasv6556/pump-fun-sniper-bundler-bot"
+  },
+  {
+   "repo": "Enrico339/solana-sniper-bot-2026",
+   "night": "2026-11-23",
+   "age": 0,
+   "stars": 230,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/Enrico339/solana-sniper-bot-2026"
+  },
+  {
+   "repo": "lucasito92/raydium-amm-v4-sniper-bot",
+   "night": "2026-11-23",
+   "age": 0,
+   "stars": 228,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/lucasito92/raydium-amm-v4-sniper-bot"
+  },
+  {
+   "repo": "andreahasegawa2558/solana-pump-fun-jito-bundler",
+   "night": "2026-11-23",
+   "age": 0,
+   "stars": 126,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/andreahasegawa2558/solana-pump-fun-jito-bundler"
+  },
+  {
+   "repo": "canyon1469/pump-fun-volume-bump-bot",
+   "night": "2026-11-23",
+   "age": 0,
+   "stars": 126,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/canyon1469/pump-fun-volume-bump-bot"
+  },
+  {
+   "repo": "Developing-Gamer/agent-sim",
+   "night": "2026-11-25",
+   "age": 4,
+   "stars": 575,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "EL4CTEO/shrink-anything",
+   "night": "2026-11-25",
+   "age": 2,
+   "stars": 215,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "w1ccc/sap-data-mcp",
+   "night": "2026-11-25",
+   "age": 5,
+   "stars": 121,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "misasimmons/solana-pump-fun-jito-bundler-bot",
+   "night": "2026-11-25",
+   "age": 1,
+   "stars": 198,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/misasimmons/solana-pump-fun-jito-bundler-bot"
+  },
+  {
+   "repo": "Norao01/solana-pump-fun-jito-bundler-sniper",
+   "night": "2026-11-25",
+   "age": 1,
+   "stars": 188,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/Norao01/solana-pump-fun-jito-bundler-sniper"
+  },
+  {
+   "repo": "qianyiai/KuroCat",
+   "night": "2026-11-26",
+   "age": 5,
+   "stars": 1334,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "nexu-io/opengame",
+   "night": "2026-11-26",
+   "age": 1,
+   "stars": 796,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Moh4696/inkworks-skill",
+   "night": "2026-11-26",
+   "age": 1,
+   "stars": 443,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "es-ine/mcp",
+   "night": "2026-11-26",
+   "age": 0,
+   "stars": 151,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "DeadInternetStudios/100x-engineer-skill",
+   "night": "2026-11-29",
+   "age": 6,
+   "stars": 1762,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": [
+    "archive_password"
+   ]
+  },
+  {
+   "repo": "erkamyaman/rea-games",
+   "night": "2026-11-29",
+   "age": 4,
+   "stars": 480,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "matheusmongarde/garimpo",
+   "night": "2026-11-29",
+   "age": 5,
+   "stars": 248,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "vaibhav-shinde07/ai-text-detector",
+   "night": "2026-11-29",
+   "age": 3,
+   "stars": 212,
+   "language": "HTML",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "demir02dz/claude-code-cli",
+   "night": "2026-11-29",
+   "age": 3,
+   "stars": 211,
+   "language": "HTML",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "sol1560/Captae",
+   "night": "2026-11-29",
+   "age": 3,
+   "stars": 629,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "ankurmans/caldrin-search-oss",
+   "night": "2026-11-29",
+   "age": 4,
+   "stars": 185,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "samrasmail681-sys/solana-pump-fun-sniper-bot",
+   "night": "2026-11-29",
+   "age": 3,
+   "stars": 213,
+   "language": "HTML",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "altunelektronik91/capscript-youtube-subtitle-search-tool",
+   "night": "2026-11-29",
+   "age": 3,
+   "stars": 211,
+   "language": "HTML",
+   "status": "live",
+   "cues": [],
+   "final": "https://github.com/altunelektronik91/capscript-youtube-subtitle-search-tool"
+  },
+  {
+   "repo": "sherwinvishesh/clara",
+   "night": "2026-12-02",
+   "age": 6,
+   "stars": 747,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "mocasus/unprompted",
+   "night": "2026-12-02",
+   "age": 3,
+   "stars": 527,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "uplandmiller/claude-code-cli-studio-x64",
+   "night": "2026-12-02",
+   "age": 2,
+   "stars": 484,
+   "language": "Python",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/uplandmiller/claude-code-cli-studio-x64"
+  },
+  {
+   "repo": "itsthecsguy/ratchet",
+   "night": "2026-12-02",
+   "age": 4,
+   "stars": 372,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "JamesDimachkie/make-the-film",
+   "night": "2026-12-02",
+   "age": 3,
+   "stars": 325,
+   "language": null,
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "xuliang2024/wechat-notify-agent",
+   "night": "2026-12-02",
+   "age": 2,
+   "stars": 257,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "sergiobanhos/generate-icons",
+   "night": "2026-12-02",
+   "age": 6,
+   "stars": 242,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "StarKnightt/golden-line",
+   "night": "2026-12-02",
+   "age": 3,
+   "stars": 240,
+   "language": "HTML",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "wrong-nebula/forma",
+   "night": "2026-12-02",
+   "age": 0,
+   "stars": 564,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "haydardsx/iquji-community-ops",
+   "night": "2026-12-02",
+   "age": 6,
+   "stars": 101,
+   "language": "Go",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
+   "night": "2026-12-02",
+   "age": 5,
+   "stars": 178,
+   "language": "HTML",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "wheatear25/pump-fun-volume-bot-mev-x64",
+   "night": "2026-12-02",
+   "age": 2,
+   "stars": 177,
+   "language": "TypeScript",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/wheatear25/pump-fun-volume-bot-mev-x64"
+  },
+  {
+   "repo": "backtrackdell9776/pump-fun-sniper-bot",
+   "night": "2026-12-02",
+   "age": 2,
+   "stars": 175,
+   "language": "TypeScript",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/backtrackdell9776/pump-fun-sniper-bot"
+  },
+  {
+   "repo": "clampvendored/pump-fun-bundler-bot-mev-x64",
+   "night": "2026-12-02",
+   "age": 2,
+   "stars": 161,
+   "language": "TypeScript",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/clampvendored/pump-fun-bundler-bot-mev-x64"
+  },
+  {
+   "repo": "istio53/pump-fun-multi-wallet-bundler-volume-sniper-bot",
+   "night": "2026-12-02",
+   "age": 3,
+   "stars": 159,
+   "language": "TypeScript",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/istio53/pump-fun-multi-wallet-bundler-volume-sniper-bot"
+  },
+  {
+   "repo": "EL4CTEO/rust-blender-mcp",
+   "night": "2026-12-09",
+   "age": 6,
+   "stars": 1152,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "NVlabs/nanolize",
+   "night": "2026-12-09",
+   "age": 5,
+   "stars": 701,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "erkamyaman/sleepytoken",
+   "night": "2026-12-09",
+   "age": 1,
+   "stars": 531,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "sakuraoxo-clio/weiyu-vibevideo-skills",
+   "night": "2026-12-09",
+   "age": 4,
+   "stars": 448,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "agnogad/ohmyrust",
+   "night": "2026-12-09",
+   "age": 4,
+   "stars": 329,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "DrCintas/quantum-safe",
+   "night": "2026-12-09",
+   "age": 4,
+   "stars": 308,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "ethanplusai/designtaste",
+   "night": "2026-12-09",
+   "age": 6,
+   "stars": 304,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "zahT3/china",
+   "night": "2026-12-09",
+   "age": 5,
+   "stars": 297,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "QwinkleTee/fastsh",
+   "night": "2026-12-09",
+   "age": 3,
+   "stars": 1566,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "minpeter/agent-iphone",
+   "night": "2026-12-09",
+   "age": 5,
+   "stars": 204,
+   "language": null,
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "ConnectChats/ConnectChats",
+   "night": "2026-12-09",
+   "age": 6,
+   "stars": 191,
+   "language": "Go",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "sahenjp/mekiki",
+   "night": "2026-12-09",
+   "age": 5,
+   "stars": 118,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "papapitufo/atlas",
+   "night": "2026-12-12",
+   "age": 5,
+   "stars": 689,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Jaksenc/icon-design",
+   "night": "2026-12-12",
+   "age": 3,
+   "stars": 639,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "hejingzhouai/geminidock",
+   "night": "2026-12-12",
+   "age": 0,
+   "stars": 412,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "kaomei/explainer-video",
+   "night": "2026-12-12",
+   "age": 6,
+   "stars": 305,
+   "language": "HTML",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "machina-exm/machinas-ugc-studio",
+   "night": "2026-12-12",
+   "age": 5,
+   "stars": 248,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "lurkar/just-add-z",
+   "night": "2026-12-12",
+   "age": 5,
+   "stars": 227,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Justin-sky/experience-engine-skill",
+   "night": "2026-12-12",
+   "age": 5,
+   "stars": 214,
+   "language": "PowerShell",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "AdhaRafi/antigravity-mcp-starter-pack",
+   "night": "2026-12-12",
+   "age": 4,
+   "stars": 101,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "adam0307a/freemux",
+   "night": "2026-12-12",
+   "age": 5,
+   "stars": 100,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "nexu-io/opentv",
+   "night": "2026-12-17",
+   "age": 3,
+   "stars": 990,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "lmdk321321/AI-API-Gateway-Rankings",
+   "night": "2026-12-17",
+   "age": 6,
+   "stars": 821,
+   "language": "HTML",
+   "status": "gone",
+   "cues": [],
+   "final": "https://github.com/lmdk321321/AI-API-Gateway-Rankings"
+  },
+  {
+   "repo": "xzx34/PaperDraw",
+   "night": "2026-12-17",
+   "age": 1,
+   "stars": 597,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Intelfy-Co/virality-skills",
+   "night": "2026-12-17",
+   "age": 6,
+   "stars": 592,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "TiElixir/blender-anything",
+   "night": "2026-12-17",
+   "age": 1,
+   "stars": 569,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "icodehq/icode-dive",
+   "night": "2026-12-17",
+   "age": 2,
+   "stars": 541,
+   "language": "Go",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "crispens/fanqiecli",
+   "night": "2026-12-17",
+   "age": 4,
+   "stars": 371,
+   "language": "Shell",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "blsssdsavip/ai-trading-desk",
+   "night": "2026-12-17",
+   "age": 6,
+   "stars": 123,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "LambdaTest/embody",
+   "night": "2026-12-17",
+   "age": 3,
+   "stars": 109,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Intelfy-Co/rbx-headless",
+   "night": "2026-12-17",
+   "age": 3,
+   "stars": 101,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "zeeekh35k/ai-trading-agent",
+   "night": "2026-12-17",
+   "age": 4,
+   "stars": 100,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "xuliang2024/lowb",
+   "night": "2026-12-19",
+   "age": 3,
+   "stars": 710,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "A7s-AI/a7s-builder",
+   "night": "2026-12-19",
+   "age": 5,
+   "stars": 657,
+   "language": "TypeScript",
+   "status": "live",
+   "cues": [
+    "archive_password"
+   ]
+  },
+  {
+   "repo": "Prithvi-Web/cinematic-city-blender",
+   "night": "2026-12-19",
+   "age": 3,
+   "stars": 400,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "rustyardorg/rustyard",
+   "night": "2026-12-19",
+   "age": 5,
+   "stars": 650,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "xiaoguo123456/qc-meteo",
+   "night": "2026-12-19",
+   "age": 5,
+   "stars": 177,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "tonyzedginidze/svgdiagram",
+   "night": "2026-12-19",
+   "age": 5,
+   "stars": 164,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+   "night": "2026-12-23",
+   "age": 5,
+   "stars": 632,
+   "language": null,
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "khang99kl/orca",
+   "night": "2026-12-23",
+   "age": 5,
+   "stars": 512,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "binkljinokef/rea",
+   "night": "2026-12-23",
+   "age": 5,
+   "stars": 502,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "zeeekh35k/skills",
+   "night": "2026-12-23",
+   "age": 5,
+   "stars": 492,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "bharinosha/t3code",
+   "night": "2026-12-23",
+   "age": 5,
+   "stars": 460,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "binkljinokef/hyperframes",
+   "night": "2026-12-23",
+   "age": 6,
+   "stars": 371,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "ndragun92/gamedev-craft",
+   "night": "2026-12-23",
+   "age": 6,
+   "stars": 337,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "DanteboIz420/immersive-section-skill",
+   "night": "2026-12-23",
+   "age": 5,
+   "stars": 281,
+   "language": null,
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "PyModel/agy-fast-rs",
+   "night": "2026-12-23",
+   "age": 5,
+   "stars": 131,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "bizbox-asia/box-adb",
+   "night": "2026-12-23",
+   "age": 3,
+   "stars": 102,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "pingdotgg/t3os",
+   "night": "2026-12-26",
+   "age": 5,
+   "stars": 1320,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "adaptyteam/paywall-expert",
+   "night": "2026-12-26",
+   "age": 2,
+   "stars": 1217,
+   "language": "Python",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "forgwe958/claude-code-cli",
+   "night": "2026-12-26",
+   "age": 4,
+   "stars": 404,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "margaretthompson1990/claude-code-skills",
+   "night": "2026-12-26",
+   "age": 4,
+   "stars": 403,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "free-short74/claude-agent-sdk",
+   "night": "2026-12-26",
+   "age": 4,
+   "stars": 398,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "kevincarter5229/claude-code-hooks",
+   "night": "2026-12-26",
+   "age": 4,
+   "stars": 397,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "aimrdy/dotta-experiments",
+   "night": "2026-12-26",
+   "age": 2,
+   "stars": 360,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "cscsearching/ai-api-price-calculator",
+   "night": "2026-12-26",
+   "age": 4,
+   "stars": 347,
+   "language": "JavaScript",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "alekseevgrigory/mcp-inspector",
+   "night": "2026-12-26",
+   "age": 4,
+   "stars": 404,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "nugroho-jose/mcp-hub",
+   "night": "2026-12-26",
+   "age": 4,
+   "stars": 402,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Ilhamyildiz62/make-mcp",
+   "night": "2026-12-26",
+   "age": 4,
+   "stars": 400,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "divyajones/zapier-mcp",
+   "night": "2026-12-26",
+   "age": 4,
+   "stars": 399,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "crngo/mcp-cli",
+   "night": "2026-12-26",
+   "age": 4,
+   "stars": 398,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "diasartem381/pipedream-mcp",
+   "night": "2026-12-26",
+   "age": 4,
+   "stars": 395,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "banerjee-xin623/playwright-mcp",
+   "night": "2026-12-26",
+   "age": 4,
+   "stars": 392,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  },
+  {
+   "repo": "Logic4ppRed/smithery-ai",
+   "night": "2026-12-26",
+   "age": 4,
+   "stars": 392,
+   "language": "Rust",
+   "status": "live",
+   "cues": []
+  }
+ ]
+}

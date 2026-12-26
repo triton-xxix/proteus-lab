@@ -1,0 +1,52 @@
+{
+ "rows": 288,
+ "gone": 46,
+ "theme (Blender AI, Solana or pump.fun bot, Roblox, Capri)": {
+  "flagged": 40,
+  "flagged_gone": 37,
+  "rest": 248,
+  "rest_gone": 9
+ },
+ "name ends like a pirated download (x64, win11, portable, 2026)": {
+  "flagged": 8,
+  "flagged_gone": 8,
+  "rest": 280,
+  "rest_gone": 38
+ },
+ "owner is letters then 3+ digits": {
+  "flagged": 34,
+  "flagged_gone": 15,
+  "rest": 254,
+  "rest_gone": 31
+ },
+ "no language detected (no code in it)": {
+  "flagged": 28,
+  "flagged_gone": 13,
+  "rest": 260,
+  "rest_gone": 33
+ },
+ "one or two days old": {
+  "flagged": 129,
+  "flagged_gone": 39,
+  "rest": 159,
+  "rest_gone": 7
+ },
+ "by_month_seen_and_gone": {
+  "2026-09": [
+   22,
+   3
+  ],
+  "2026-10": [
+   75,
+   7
+  ],
+  "2026-11": [
+   112,
+   30
+  ],
+  "2026-12": [
+   79,
+   6
+  ]
+ }
+}

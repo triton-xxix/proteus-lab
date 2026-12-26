@@ -481,6 +481,49 @@ def vault_flag(c, names):
     return None
 
 
+CLONE_STOP = {"the", "a", "for", "and", "of", "ai", "claude", "code", "codex", "agent", "agents", "skill", "skills", "mcp"}
+
+
+def clone_words(repo):
+    return {w for w in re.split(r"[^a-z0-9]+", repo.split("/")[-1].lower()) if len(w) > 1 and w not in CLONE_STOP}
+
+
+def young_starred(c, night):
+    m = c.get("meta") or {}
+    if c.get("source") != "github" or not (c.get("repo") and m.get("created")) or (m.get("stars") or 0) < 100:
+        return False
+    try:
+        age = (datetime.fromisoformat(night) - datetime.fromisoformat(m["created"][:10])).days
+    except ValueError:
+        return False
+    return 0 <= age <= 14
+
+
+def mark_clones(pool, date):
+    """26 Dec 2026: a young starred repo whose name matches another owner's young starred repo, tonight or on
+    an earlier night. 30 of 42 such repos had vanished by 26 Dec, against 46 of 288 overall
+    (experiments/2026-12-26-lure-repos/clones.py). Ranked last and named in the brief, never dropped."""
+    known = {}
+    for night in sorted(os.listdir(WORK)):
+        if not re.fullmatch(r"\d{4}-\d\d-\d\d", night) or night > date:
+            continue
+        for c in (read_json(WORK + night + "/candidates.json", {}) or {}).get("candidates", []):
+            if young_starred(c, night):
+                known[c["repo"].lower()] = clone_words(c["repo"])
+    n = 0
+    for c in pool:
+        if not young_starred(c, date):
+            continue
+        w, owner = clone_words(c["repo"]), c["repo"].lower().split("/")[0]
+        twins = sorted(r for r, v in known.items()
+                       if r.split("/")[0] != owner and w & v and len(w & v) / len(w | v) >= 0.5)
+        if twins:
+            c["clone_of"] = twins[:5]
+            c["score"] = c["score"] - 100
+            n += 1
+    return n
+
+
 def enrich(c, cfg, errors):
     src = c["source"]
     limit = cfg.get("body_chars", 3500)
@@ -640,6 +683,9 @@ def cmd_shortlist(a):
             c["seen_vault"] = why
             flagged += 1
         pool.append(c)
+    clones = mark_clones(pool, date)
+    if clones:
+        print("  %d GitHub repo(s) share a name with another owner's young starred repo: ranked last" % clones)
     caps = cfg["shortlist"]["per_source"]
     total = cfg["shortlist"]["total"]
     by = {}
@@ -673,6 +719,8 @@ def cmd_shortlist(a):
             lines.append("discussion: %s" % c["hn_url"])
         lines.append("meta: %s" % json.dumps(c.get("meta", {}), ensure_ascii=False))
         lines.append("query: %s" % c.get("query", ""))
+        if c.get("clone_of"):
+            lines.append("CLONE WARNING: other owners have put up young starred repos with this name (%s). Most sets like this vanish within weeks and some hand out executables. Judge the mechanism only; never testable by running it." % ", ".join(c["clone_of"]))
         if c["source"] == "vault":
             lines.append("VAULT THREAD, status %s: one theme split out of a link Luke sent the vault. Judge the idea on its own: what the mechanism is, how it would be done, what tools it needs. The vault's status and note are context about the vendor and about Luke's time, not a verdict on the idea. Keep it unless the mechanism itself is unlawful or crosses the charter line (fraud services, stolen data, impersonation, explicit deepfakes of real people, unlicensed gambling). Lens is mechanism." % c["meta"].get("vault_status"))
         elif c.get("seen_vault"):

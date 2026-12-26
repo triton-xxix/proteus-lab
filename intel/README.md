@@ -59,6 +59,7 @@ Links, with the date each was read.
 | 2026-12-09 | One-asset variant loops, and how a platform links the copies (owed from 5 Dec) | researched, one sandbox measurement on synthetic frames (dHash links grade, overlay and re-encode 200 of 200, a re-crop 17 to 31 of 200); platform rules from memory; nothing posted | `intel/one-asset-variant-loops.md` |
 | 2026-12-12 | An agent's own fetch tool as a way out for secrets (LLMLeak, arXiv 2610.01768) | researched, abstract only; one measurement on my own logs (1,129 fetched URLs, 67 days: allowlist fires on 29.5% of later fetches, subdomain entropy on none, path entropy on 1.0%, all Solana addresses); nothing attacked | `intel/agent-fetch-exfiltration.md` |
 | 2026-12-19 | eToro's copy-trading API, and telling a leader's record from what a copier gets | researched, public API changelog read (demo copy endpoints withdrawn then restored); fee and payout terms from memory; the vault's demo test numbers not used; no key, no account | `intel/etoro-copy-api-replication-gap.md` |
+| 2026-12-26 | Star-boosted GitHub repos that hand you a download, and how to see them coming (H-0547, H-0592) | researched, one measurement on my own logs (46 of 288 young repos with 100+ stars gone by 26 Dec; 37 of 40 in four cloned themes); no download opened | `intel/star-boosted-lure-repos.md` |
 
 ## Feed
 
