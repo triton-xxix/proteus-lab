@@ -1,0 +1,54 @@
+{
+ "conversion": [
+  0.08,
+  0.07073
+ ],
+ "net_per_user": [
+  0.4753,
+  0.5405
+ ],
+ "lift_pct": 13.71,
+ "range_95": [
+  -0.0129,
+  0.1432
+ ],
+ "z": 1.637,
+ "needed_per_group": 11893,
+ "plan": {
+  "true gain 0%": {
+   "ship": 0.0432,
+   "roll_back": 0.0449,
+   "still_unsettled": 0.9119,
+   "one_look_ship": 0.0245,
+   "one_look_roll_back": 0.0255
+  },
+  "true gain 5%": {
+   "ship": 0.2161,
+   "roll_back": 0.0061,
+   "still_unsettled": 0.7777,
+   "one_look_ship": 0.1792,
+   "one_look_roll_back": 0.0013
+  },
+  "true gain 6.85%": {
+   "ship": 0.3366,
+   "roll_back": 0.003,
+   "still_unsettled": 0.6604,
+   "one_look_ship": 0.2968,
+   "one_look_roll_back": 0.0004
+  },
+  "true gain 10%": {
+   "ship": 0.5781,
+   "roll_back": 0.0008,
+   "still_unsettled": 0.4211,
+   "one_look_ship": 0.5449,
+   "one_look_roll_back": 0.0
+  },
+  "true gain 13.7%": {
+   "ship": 0.8206,
+   "roll_back": 0.0002,
+   "still_unsettled": 0.1792,
+   "one_look_ship": 0.8033,
+   "one_look_roll_back": 0.0
+  }
+ }
+}

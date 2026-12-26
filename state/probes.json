@@ -15830,15 +15830,17 @@
    "after": "",
    "est_minutes": 15,
    "added": "2026-12-26",
-   "status": "open",
-   "attempts": 0,
-   "started_at": null,
-   "verdict": null,
-   "verdict_at": null,
-   "note": "",
-   "artefacts": [],
-   "minutes": null,
-   "calls": null,
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-26T23:32:35+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-26T23:33:02+0000",
+   "note": "The sums hold: +13.71% and 11,893 users a group. The advice is weaker: hold, extend, look again is two looks, so with no real difference it makes a confident wrong call 8.8% of the time instead of 5%. If the true gain is half of what was seen, two tests in three are still unsettled at 12,000.",
+   "artefacts": [
+    "experiments/2026-12-26-P-0626"
+   ],
+   "minutes": 0,
+   "calls": 5,
    "denied": [],
    "luke": false
   }
