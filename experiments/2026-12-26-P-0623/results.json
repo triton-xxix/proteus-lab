@@ -1,0 +1,111 @@
+{
+ "frontier_per_year": 17.24,
+ "small_per_year": 13.5,
+ "lag_mean_jan24_dec26": 8.87,
+ "lag_mean_small_models_dates_only": 9.17,
+ "lag_start": 5.08,
+ "lag_end": 12.65,
+ "forward": {
+  "mean": 11.32,
+  "start": 6.49,
+  "end": 16.15,
+  "share_of_dates_arriving_after_21_dec_2026": 0.362,
+  "mean_where_already_arrived": 9.57
+ },
+ "bootstrap_lag_90": [
+  7.5,
+  9.8
+ ],
+ "bootstrap_share_small_slower": 1.0,
+ "trend_free": [
+  {
+   "model": "phi-3-small 7.4B",
+   "score": 116.1,
+   "matched": "GPT-4 Turbo (Nov 2023)",
+   "lag_months": 2.9,
+   "censored": true
+  },
+  {
+   "model": "Gemma 2 27B",
+   "score": 119.0,
+   "matched": "GPT-4 Turbo (Nov 2023)",
+   "lag_months": 5.0,
+   "censored": true
+  },
+  {
+   "model": "Phi-4",
+   "score": 129.7,
+   "matched": "Claude 3.5 Sonnet",
+   "lag_months": 5.7,
+   "censored": false
+  },
+  {
+   "model": "QwQ-32B",
+   "score": 136.4,
+   "matched": "o1",
+   "lag_months": 2.6,
+   "censored": false
+  },
+  {
+   "model": "Qwen3-32B",
+   "score": 136.7,
+   "matched": "o1",
+   "lag_months": 4.4,
+   "censored": false
+  },
+  {
+   "model": "Qwen3-30B-A3B-Thinking (Jul 2025)",
+   "score": 138.1,
+   "matched": "o1",
+   "lag_months": 7.4,
+   "censored": false
+  },
+  {
+   "model": "Qwen3.5-35B-A3B",
+   "score": 143.9,
+   "matched": "Gemini 2.5 Pro (Mar 2025)",
+   "lag_months": 10.8,
+   "censored": false
+  },
+  {
+   "model": "Gemma 4 31B IT",
+   "score": 145.9,
+   "matched": "o3",
+   "lag_months": 11.5,
+   "censored": false
+  },
+  {
+   "model": "Qwen3.6 27B",
+   "score": 146.7,
+   "matched": "o3",
+   "lag_months": 12.2,
+   "censored": false
+  },
+  {
+   "model": "Qwen 3.8 27B",
+   "score": 150.7,
+   "matched": "GPT-5 Pro",
+   "lag_months": 10.2,
+   "censored": false
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "score": 151.0,
+   "matched": "GPT-5 Pro",
+   "lag_months": 13.4,
+   "censored": false
+  },
+  {
+   "model": "Muse Glimmer 1.5",
+   "score": 156.3,
+   "matched": "GPT-5.2 Pro",
+   "lag_months": 12.2,
+   "censored": false
+  }
+ ],
+ "trend_free_first3_last3": [
+  4.2,
+  11.9
+ ],
+ "trend_free_mean": 9.0
+}
