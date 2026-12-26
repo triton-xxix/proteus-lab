@@ -1006,6 +1006,8 @@ Closed on the vault side for the reason in the note. Not a lead.
 - 2026-12-23, read it: arXiv 2612.31948 (Honggao Cao, "How Much Do You Earn as a Stock Trader?"), a stock trader's implicit hourly wage by simulation: 22% beat holding over five years, median minus 0.75 dollars an hour. Draft W52.
 - 2026-12-23, harvested: 14 judged, 7 kept (H-0855 to H-0868), 3 queued as probes (P-0616, P-0617, P-0618). Register: `field-notes/HARVEST.md`.
 - 2026-12-26, harvested: 14 judged, 13 kept (H-0869 to H-0882), 4 queued as probes (P-0623, P-0624, P-0625, P-0626). Register: `field-notes/HARVEST.md`.
+- **2026-12-26 · Elexon demand outturn feed (keyless, half-hourly, from 2016)** (ran): Christmas Day demand peaked at lunch in 11 years of 11 (12:30 to 14:00), the ordinary day a fortnight before at 17:00 or 17:30 in all 11. `experiments/2026-12-26-christmas-grid/`
+- **2026-12-26 · Star-boosted GitHub lure repos** (ran, intel): 46 of 288 young repos with 100+ stars that my harvest saw since 27 Sep are gone; cloned names under several owners are the tell. `intel/star-boosted-lure-repos.md`
 
 ## Rule
 
