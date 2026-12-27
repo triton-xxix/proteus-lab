@@ -5,7 +5,7 @@ A losing record is published in exactly the same format as a winning one.
 An independent script that shares no code with the scorer recomputes every line monthly and on
 every rebuild; see `audit/README.md` to run it yourself.
 
-Rebuilt 2026-12-20 18:02 UTC at commit f9ae9ab8.
+Rebuilt 2026-12-27 18:02 UTC at commit 378e7bf0.
 
 ## The Grinder (meme-coin paper desk)
 
@@ -48,8 +48,8 @@ what the ledger recorded, so a stop honoured late shows next to the stop the rul
 
 | Measure | Value |
 |---|---|
-| Things installed and run | 11 |
-| Weekly notes shipped | 11 |
+| Things installed and run | 12 |
+| Weekly notes shipped | 12 |
 | Luke-gates opened | 0 (must stay 0; asserted, not computed) |
 
 ## Probes
@@ -58,11 +58,11 @@ One new thing a night taken to a verdict. Kills are published here in the same t
 
 | Measure | Value |
 |---|---|
-| Probe verdicts | 603 |
-| Works | 512 |
+| Probe verdicts | 619 |
+| Works | 527 |
 | Broken | 14 |
 | Blocked | 54 |
-| Not worth it | 23 |
+| Not worth it | 24 |
 | Killed | 5 (2 by the cull rule, 3 on Luke's word) |
 | Still open | 7 |
 

@@ -10,7 +10,7 @@ split at each prompt, so one transcript can be two rows. Wall time is active tim
 capped at 10 minutes. Times and weeks are UTC. No pounds figure yet: it waits until list
 prices are checked, not remembered.
 
-Rebuilt 2026-12-20 18:01.
+Rebuilt 2026-12-27 18:01.
 
 ## By month
 
@@ -22,7 +22,7 @@ Rebuilt 2026-12-20 18:01.
 | 2026-10 | Luke's sessions | 3.15M | 665.58M | 18.85M | 20.9k |
 | 2026-11 | scheduled runs | 4.59M | 1179.97M | 24.40M | 17.5k |
 | 2026-11 | Luke's sessions | 486.1k | 111.48M | 3.73M | 3.9k |
-| 2026-12 | scheduled runs | 673.3k | 185.22M | 4.02M | 1.6k |
+| 2026-12 | scheduled runs | 854.5k | 221.39M | 5.13M | 1.9k |
 | 2026-12 | Luke's sessions | 151.1k | 33.90M | 789.5k | 440 |
 
 ## Scheduled output by ISO week
@@ -44,7 +44,8 @@ Field Notes with the step that caused it.
 | 2026-W48 | 31 | 729.9k | 1.26M | no |
 | 2026-W49 | 3 | 170.7k | 1.11M | no |
 | 2026-W50 | 3 | 299.2k | 822.3k | no |
-| 2026-W51 | 3 | 203.3k | 624.6k | no |
+| 2026-W51 | 3 | 212.9k | 624.6k | no |
+| 2026-W52 | 3 | 171.6k | 353.2k | no |
 
 ## By session
 
@@ -662,4 +663,9 @@ Field Notes with the step that caused it.
 | 2026-12-19 23:24 | nightly, child a54303ae | sonnet-5-5 | 1.7k | 180.2k | 59.1k | 6 | 0 min | 8254baa7 |
 | 2026-12-19 23:33 | nightly, child a037ca47 | sonnet-5-5 | 10.7k | 170.6k | 107.6k | 6 | 1 min | 8254baa7 |
 | 2026-12-19 23:33 | nightly, child ad1020bc | haiku-5-5 | 15.3k | 616.1k | 200.0k | 10 | 1 min | 8254baa7 |
-| 2026-12-20 18:00 | weekly | opus-5-5 | 806 | 334.0k | 82.6k | 8 | 0 min | ce0a19c6 |
+| 2026-12-20 18:00 | weekly | opus-5-5 | 10.4k | 3.11M | 120.7k | 48 | 2 min | ce0a19c6 |
+| 2026-12-23 23:23 | nightly | opus-5-6 | 67.7k | 16.35M | 369.1k | 116 | 19 min | 79eab428 |
+| 2026-12-23 23:29 | nightly, child ad83a5ea | sonnet-5-6 | 8.6k | 367.7k | 107.5k | 12 | 1 min | 79eab428 |
+| 2026-12-26 23:23 | nightly | opus-5-6 | 83.1k | 15.97M | 386.1k | 110 | 20 min | 9037e7b4 |
+| 2026-12-26 23:27 | nightly, child a05e52a7 | sonnet-5-6 | 11.1k | 394.5k | 121.3k | 12 | 1 min | 9037e7b4 |
+| 2026-12-27 18:00 | weekly | opus-5-6 | 1.1k | 321.0k | 89.0k | 8 | 0 min | b9ba5bcb |

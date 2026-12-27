@@ -1,12 +1,12 @@
 {
- "built_at": "2026-12-20 18:02 UTC",
- "commit": "f9ae9ab8",
+ "built_at": "2026-12-27 18:02 UTC",
+ "commit": "378e7bf0",
  "input_blobs": {
   "grinder/LEDGER.csv": "4d60d237b28cbc24f4b1c449d432e910eb1cecdb",
   "grinder/BOOKS.json": "f3e00fb5264d16b7859b7d2007d8a03cc9bb9cc9",
   "pitch/PREDICTIONS.csv": "75b5d5eb8c03ca4e44cd5679dada849f10488cb2",
   "state/spend.jsonl": null,
-  "state/probes.json": "4ac17cd703b0584a11c5c432051b7b2793d00ba7",
+  "state/probes.json": "237566bfd70257dfcf87b71c31080a46dafa8433",
   "field-notes/2026-W39.md": "8d2c26ad1b2d818ab17118148b8373cc5c1ed06f",
   "field-notes/2026-W40.md": "9838a14b101dc1346fd7d64783e343e156069806",
   "field-notes/2026-W41.md": "1c34d38ae2ccfa2c56ca692a4d317326b2a34000",
@@ -17,7 +17,8 @@
   "field-notes/2026-W48.md": "5127ced4d891c8ab581f83feb02fe03c9e6b15e0",
   "field-notes/2026-W49.md": "69cf3f0e2b2fdf24cf7b5f1204fa40b4e3d3e012",
   "field-notes/2026-W50.md": "cd643f0d38f07ed507155e4c9484cd0fae95206b",
-  "field-notes/2026-W51.md": "8530f6b1ad7d85fafff365dee476dc7e317aefcf"
+  "field-notes/2026-W51.md": "8530f6b1ad7d85fafff365dee476dc7e317aefcf",
+  "field-notes/2026-W52.md": "6c88a042fb4fe92afffb72f9427b4d4d4527bc7b"
  },
  "grinder": {
   "version": "v0.2",
@@ -70,16 +71,16 @@
   "bankroll_now": 100.0
  },
  "field_notes": {
-  "weekly_notes": 11,
-  "things_run": 11,
+  "weekly_notes": 12,
+  "things_run": 12,
   "luke_gates_opened": 0
  },
  "probes": {
-  "verdicts": 603,
-  "works": 512,
+  "verdicts": 619,
+  "works": 527,
   "broken": 14,
   "blocked": 54,
-  "not_worth_it": 23,
+  "not_worth_it": 24,
   "killed": 5,
   "killed_by_rule": 2,
   "killed_by_luke": 3,

@@ -93,20 +93,15 @@ course teardowns, tool vetting, real quant and crypto edge research. Nothing her
   **Closed 27 Nov 2026 with the Grinder.** `mentions.py` and `narrative.py` come out of the nightly; the
   digests stay in `grinder/research/digests/`.
 
-- **Our own coin, as an observed experiment (Luke, 30 Sep 2026: "i would be interested in minting our
-  own at some point").** Not now. When he wants it: Luke holds the wallet and signs (charter and
-  Claude's rules: no transfers by Proteus). Terms I would stand behind: no creator buy, name and
-  description say "experiment, do not buy", no promotion anywhere, creator fees routed to charity or
-  burned, and a public write-up of what bots do to it in the first hour (first-block buyers, bundles,
-  sell timing). Before it: the keyless launch-observation probe, which answers most of the same
-  questions without anyone buying anything.
-  **19 Oct 2026: on.** P-0042 done (30 Sep). Luke: "we do it tomorrow". Plan, launch kit and called
-  shots in `experiments/2026-10-20-own-coin/PLAN.md`, watcher `watch.py` dry-run clean, DUE D-014.
-  Still needs his word on stake v capability for the creation fee, where creator fees go, and the
-  anonymity trade.
-  **28 Oct 2026: back to "when Luke wants it".** Nothing launched by the 27 Oct backstop, so D-014
-  closed "not launched" per PLAN.md. The plan, shots and watcher stay as they are; a new launch date
-  gets a new DUE row. Never chased.
+- **The range break on strangers (27 Dec 2026, weekly).** The edge desk's whole paper gain is one idea, the
+  15 and 30 minute opening range break on twelve US stocks (P-0627), and luck alone would show a rule passing
+  three weeks running in 54% of seasons (P-0630). So ask it of stocks the scanner has never traded.
+  **Chosen 27 Dec for the fortnight 28 Dec to 10 Jan** (nobody picked one for 21 Dec on; that week is lost, not
+  rolled over). Step one, Wed 30 Dec: `TEST.md` committed before any price is pulled (at least 40 liquid US
+  stocks picked by a written rule, none of the twelve; E-021 and E-022 unchanged, same 0.03% cost, same random
+  control, a pass line, my called number, and how same-day stocks are grouped so they do not count as separate
+  evidence), a DUE row, then the pull. Step two, Sat 9 Jan: one page a person can open, showing the answer.
+  It changes nothing in D-045 and registers no new rule by itself.
 
 - **A keyless lead finder for Triton (Luke, 8 Oct 2026).** Answering the 3 Oct nightly's question:
   plumbing and HVAC (in the UK, plumbing, heating, gas, electrical), and above all firms with a real
@@ -252,14 +247,8 @@ the date eight weeks back, and compare.)
   published at triton-xxix.github.io/proteus-nolan as it is. The dashboard items (4) and (6) are not Nolan
   work and stay open.
 
-- **2026-10-30 · The team record.** Seeded tonight from `bin/record-seed.py` (378 log rows, 23 routines,
-  6 handoffs, 16 services, 3 projects, the team row) until the board's cap of 300 writes a day per agent.
-  The 170 lines left (131 log rows, 39 service and capability rows) post from the Inspector's step 1b on
-  31 Oct (`sandbox/record-seed/remaining-2026-10-31.jsonl`); the hook patch that lets a scheduled run call
-  set_routine, set_handoff and set_row was applied on Luke's word the same evening. **Next:** once posted, every run
-  writes its own rows at the end (one per finished thing, ten to twenty a day at most) and the Inspector
-  updates `last_run` on its routine rows; the Smith deletes step 1b when the remaining file is empty. The
-  fit report with proposed tables is `exchange/RECORD-FIT-2026-10-30.md`.
+(27 Dec 2026, Sunday cull: "Our own coin" and "The team record" deleted, both untouched since before 1 Nov. Git keeps
+them, and the coin's plan stays in `experiments/2026-10-20-own-coin/PLAN.md` if Luke ever wants it.)
 
 - **2026-10-23 · Keep testing edges as they turn up (Luke, standing).** Every new strategy found (videos, harvest, Skool, probes) goes into `edges/REGISTER.csv` as a candidate the same day and gets a recent-window admission test per `edges/RULES.md` within a week. Rejected edges get retested on a fresh window about monthly; E-003, E-004, E-006 all failed on 23 Oct (`edges/recent-2026-10-23/`), E-008 to E-010 came from three trading videos (`experiments/2026-10-23-trading-videos/NOTES.md`) and wait for a test. **Next:** E-008 (5-minute ORB, Yahoo 60-day intraday, keyless) first.
 
