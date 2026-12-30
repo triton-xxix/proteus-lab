@@ -1,0 +1,595 @@
+{
+ "latest": "2026 Q2",
+ "start": "2014 Q4",
+ "rows": 138593,
+ "cars_then": 29432856,
+ "cars_now": 33796875,
+ "models": 65,
+ "table": [
+  {
+   "model": "PEUGEOT 206",
+   "end_2014": 415873,
+   "now": 24807,
+   "left_pct": 6.0,
+   "off_road_now": 35932,
+   "peak": "2007 Q4",
+   "peak_count": 594727
+  },
+  {
+   "model": "VAUXHALL VECTRA",
+   "end_2014": 264032,
+   "now": 15940,
+   "left_pct": 6.0,
+   "off_road_now": 29521,
+   "peak": "2007 Q4",
+   "peak_count": 596717
+  },
+  {
+   "model": "CITROEN XSARA",
+   "end_2014": 225787,
+   "now": 14268,
+   "left_pct": 6.3,
+   "off_road_now": 15063,
+   "peak": "2008 Q3",
+   "peak_count": 323866
+  },
+  {
+   "model": "PEUGEOT 307",
+   "end_2014": 244031,
+   "now": 15269,
+   "left_pct": 6.3,
+   "off_road_now": 20110,
+   "peak": "2009 Q2",
+   "peak_count": 302472
+  },
+  {
+   "model": "NISSAN ALMERA",
+   "end_2014": 115281,
+   "now": 8490,
+   "left_pct": 7.4,
+   "off_road_now": 9853,
+   "peak": "2006 Q4",
+   "peak_count": 218977
+  },
+  {
+   "model": "FIAT PUNTO",
+   "end_2014": 287838,
+   "now": 45770,
+   "left_pct": 15.9,
+   "off_road_now": 23772,
+   "peak": "2006 Q4",
+   "peak_count": 473888
+  },
+  {
+   "model": "SAAB 9-3",
+   "end_2014": 117841,
+   "now": 25842,
+   "left_pct": 21.9,
+   "off_road_now": 15325,
+   "peak": "2010 Q3",
+   "peak_count": 141475
+  },
+  {
+   "model": "RENAULT MEGANE",
+   "end_2014": 374485,
+   "now": 87622,
+   "left_pct": 23.4,
+   "off_road_now": 30609,
+   "peak": "2007 Q4",
+   "peak_count": 569668
+  },
+  {
+   "model": "TOYOTA AVENSIS",
+   "end_2014": 164999,
+   "now": 46060,
+   "left_pct": 27.9,
+   "off_road_now": 17880,
+   "peak": "2009 Q3",
+   "peak_count": 201479
+  },
+  {
+   "model": "FORD KA",
+   "end_2014": 368352,
+   "now": 114737,
+   "left_pct": 31.1,
+   "off_road_now": 26490,
+   "peak": "2010 Q3",
+   "peak_count": 446324
+  },
+  {
+   "model": "FORD MONDEO",
+   "end_2014": 462775,
+   "now": 145629,
+   "left_pct": 31.5,
+   "off_road_now": 48969,
+   "peak": "2004 Q4",
+   "peak_count": 893862
+  },
+  {
+   "model": "VAUXHALL ZAFIRA",
+   "end_2014": 443176,
+   "now": 143403,
+   "left_pct": 32.4,
+   "off_road_now": 32394,
+   "peak": "2014 Q2",
+   "peak_count": 447962
+  },
+  {
+   "model": "PEUGEOT 207",
+   "end_2014": 264511,
+   "now": 87874,
+   "left_pct": 33.2,
+   "off_road_now": 16530,
+   "peak": "2013 Q3",
+   "peak_count": 270016
+  },
+  {
+   "model": "RENAULT SCENIC",
+   "end_2014": 106561,
+   "now": 37618,
+   "left_pct": 35.3,
+   "off_road_now": 6757,
+   "peak": "2013 Q1",
+   "peak_count": 110694
+  },
+  {
+   "model": "FORD GALAXY",
+   "end_2014": 110214,
+   "now": 45800,
+   "left_pct": 41.6,
+   "off_road_now": 12318,
+   "peak": "2010 Q3",
+   "peak_count": 120415
+  },
+  {
+   "model": "VAUXHALL MERIVA",
+   "end_2014": 153148,
+   "now": 68053,
+   "left_pct": 44.4,
+   "off_road_now": 8773,
+   "peak": "2016 Q1",
+   "peak_count": 156697
+  },
+  {
+   "model": "LAND ROVER FREELANDER",
+   "end_2014": 205559,
+   "now": 94503,
+   "left_pct": 46.0,
+   "off_road_now": 28804,
+   "peak": "2014 Q3",
+   "peak_count": 207033
+  },
+  {
+   "model": "MAZDA 6",
+   "end_2014": 105585,
+   "now": 48524,
+   "left_pct": 46.0,
+   "off_road_now": 9507,
+   "peak": "2014 Q2",
+   "peak_count": 107083
+  },
+  {
+   "model": "VAUXHALL ASTRA",
+   "end_2014": 1070398,
+   "now": 513297,
+   "left_pct": 48.0,
+   "off_road_now": 94116,
+   "peak": "2008 Q4",
+   "peak_count": 1149218
+  },
+  {
+   "model": "VOLKSWAGEN PASSAT",
+   "end_2014": 327580,
+   "now": 159838,
+   "left_pct": 48.8,
+   "off_road_now": 38308,
+   "peak": "2012 Q3",
+   "peak_count": 345783
+  },
+  {
+   "model": "NISSAN MICRA",
+   "end_2014": 418377,
+   "now": 215169,
+   "left_pct": 51.4,
+   "off_road_now": 38179,
+   "peak": "2004 Q4",
+   "peak_count": 594175
+  },
+  {
+   "model": "RENAULT CLIO",
+   "end_2014": 579124,
+   "now": 313108,
+   "left_pct": 54.1,
+   "off_road_now": 51606,
+   "peak": "2007 Q4",
+   "peak_count": 733382
+  },
+  {
+   "model": "HONDA CIVIC",
+   "end_2014": 408910,
+   "now": 236799,
+   "left_pct": 57.9,
+   "off_road_now": 43372,
+   "peak": "2009 Q3",
+   "peak_count": 449457
+  },
+  {
+   "model": "FORD FOCUS",
+   "end_2014": 1440921,
+   "now": 842798,
+   "left_pct": 58.5,
+   "off_road_now": 99494,
+   "peak": "2014 Q2",
+   "peak_count": 1462383
+  },
+  {
+   "model": "AUDI A4",
+   "end_2014": 321714,
+   "now": 217723,
+   "left_pct": 67.7,
+   "off_road_now": 40048,
+   "peak": "2017 Q1",
+   "peak_count": 328759
+  },
+  {
+   "model": "MINI ONE",
+   "end_2014": 132035,
+   "now": 93328,
+   "left_pct": 70.7,
+   "off_road_now": 12452,
+   "peak": "2017 Q3",
+   "peak_count": 148209
+  },
+  {
+   "model": "PEUGEOT 107",
+   "end_2014": 133390,
+   "now": 95669,
+   "left_pct": 71.7,
+   "off_road_now": 6077,
+   "peak": "2014 Q2",
+   "peak_count": 135452
+  },
+  {
+   "model": "BMW 3 SERIES",
+   "end_2014": 636706,
+   "now": 457570,
+   "left_pct": 71.9,
+   "off_road_now": 112668,
+   "peak": "2014 Q2",
+   "peak_count": 653233
+  },
+  {
+   "model": "VAUXHALL CORSA",
+   "end_2014": 1153388,
+   "now": 894465,
+   "left_pct": 77.6,
+   "off_road_now": 97743,
+   "peak": "2014 Q2",
+   "peak_count": 1171861
+  },
+  {
+   "model": "VAUXHALL INSIGNIA",
+   "end_2014": 187970,
+   "now": 152701,
+   "left_pct": 81.2,
+   "off_road_now": 16434,
+   "peak": "2019 Q1",
+   "peak_count": 250596
+  },
+  {
+   "model": "BMW 5 SERIES",
+   "end_2014": 215968,
+   "now": 186473,
+   "left_pct": 86.3,
+   "off_road_now": 39096,
+   "peak": "2019 Q2",
+   "peak_count": 238826
+  },
+  {
+   "model": "TOYOTA COROLLA",
+   "end_2014": 176108,
+   "now": 152617,
+   "left_pct": 86.7,
+   "off_road_now": 21701,
+   "peak": "2006 Q4",
+   "peak_count": 270037
+  },
+  {
+   "model": "AUDI A6",
+   "end_2014": 132087,
+   "now": 118045,
+   "left_pct": 89.4,
+   "off_road_now": 18432,
+   "peak": "2018 Q1",
+   "peak_count": 147592
+  },
+  {
+   "model": "FORD FIESTA",
+   "end_2014": 1380746,
+   "now": 1234335,
+   "left_pct": 89.4,
+   "off_road_now": 110507,
+   "peak": "1997 Q4",
+   "peak_count": 1651303
+  },
+  {
+   "model": "MERCEDES C CLASS",
+   "end_2014": 353155,
+   "now": 321715,
+   "left_pct": 91.1,
+   "off_road_now": 46613,
+   "peak": "2019 Q2",
+   "peak_count": 419123
+  },
+  {
+   "model": "VOLKSWAGEN GOLF",
+   "end_2014": 978082,
+   "now": 899678,
+   "left_pct": 92.0,
+   "off_road_now": 121549,
+   "peak": "2018 Q2",
+   "peak_count": 1029475
+  },
+  {
+   "model": "NISSAN NOTE",
+   "end_2014": 139825,
+   "now": 133276,
+   "left_pct": 95.3,
+   "off_road_now": 5031,
+   "peak": "2017 Q1",
+   "peak_count": 168776
+  },
+  {
+   "model": "MERCEDES E CLASS",
+   "end_2014": 207597,
+   "now": 199338,
+   "left_pct": 96.0,
+   "off_road_now": 40521,
+   "peak": "2019 Q3",
+   "peak_count": 252272
+  },
+  {
+   "model": "CITROEN C4",
+   "end_2014": 174664,
+   "now": 169050,
+   "left_pct": 96.8,
+   "off_road_now": 13289,
+   "peak": "2018 Q2",
+   "peak_count": 225249
+  },
+  {
+   "model": "HONDA CR-V",
+   "end_2014": 192951,
+   "now": 187397,
+   "left_pct": 97.1,
+   "off_road_now": 16855,
+   "peak": "2018 Q3",
+   "peak_count": 219413
+  },
+  {
+   "model": "PEUGEOT 308",
+   "end_2014": 124327,
+   "now": 122261,
+   "left_pct": 98.3,
+   "off_road_now": 9584,
+   "peak": "2019 Q3",
+   "peak_count": 160248
+  },
+  {
+   "model": "TOYOTA RAV4",
+   "end_2014": 128696,
+   "now": 134609,
+   "left_pct": 104.6,
+   "off_road_now": 17372,
+   "peak": "2022 Q4",
+   "peak_count": 144478
+  },
+  {
+   "model": "MAZDA 3",
+   "end_2014": 100834,
+   "now": 105825,
+   "left_pct": 104.9,
+   "off_road_now": 5639,
+   "peak": "2018 Q3",
+   "peak_count": 123771
+  },
+  {
+   "model": "SKODA FABIA",
+   "end_2014": 227326,
+   "now": 241165,
+   "left_pct": 106.1,
+   "off_road_now": 15906,
+   "peak": "2019 Q3",
+   "peak_count": 255998
+  },
+  {
+   "model": "VOLKSWAGEN POLO",
+   "end_2014": 590597,
+   "now": 664223,
+   "left_pct": 112.5,
+   "off_road_now": 49080,
+   "peak": "2024 Q3",
+   "peak_count": 665698
+  },
+  {
+   "model": "SEAT IBIZA",
+   "end_2014": 180913,
+   "now": 203906,
+   "left_pct": 112.7,
+   "off_road_now": 14699,
+   "peak": "2019 Q3",
+   "peak_count": 209699
+  },
+  {
+   "model": "CITROEN C3",
+   "end_2014": 217019,
+   "now": 249531,
+   "left_pct": 115.0,
+   "off_road_now": 13475,
+   "peak": "2024 Q4",
+   "peak_count": 255626
+  },
+  {
+   "model": "SKODA OCTAVIA",
+   "end_2014": 180813,
+   "now": 210352,
+   "left_pct": 116.3,
+   "off_road_now": 20511,
+   "peak": "2021 Q2",
+   "peak_count": 223672
+  },
+  {
+   "model": "HONDA JAZZ",
+   "end_2014": 287913,
+   "now": 343688,
+   "left_pct": 119.4,
+   "off_road_now": 12230,
+   "peak": "2023 Q2",
+   "peak_count": 353900
+  },
+  {
+   "model": "TOYOTA AURIS",
+   "end_2014": 109766,
+   "now": 134508,
+   "left_pct": 122.5,
+   "off_road_now": 5047,
+   "peak": "2018 Q4",
+   "peak_count": 159566
+  },
+  {
+   "model": "CITROEN C1",
+   "end_2014": 121025,
+   "now": 149216,
+   "left_pct": 123.3,
+   "off_road_now": 6586,
+   "peak": "2021 Q4",
+   "peak_count": 171711
+  },
+  {
+   "model": "AUDI A3",
+   "end_2014": 343449,
+   "now": 433129,
+   "left_pct": 126.1,
+   "off_road_now": 28800,
+   "peak": "2024 Q2",
+   "peak_count": 435116
+  },
+  {
+   "model": "SEAT LEON",
+   "end_2014": 136319,
+   "now": 174666,
+   "left_pct": 128.1,
+   "off_road_now": 12924,
+   "peak": "2021 Q3",
+   "peak_count": 199157
+  },
+  {
+   "model": "TOYOTA YARIS",
+   "end_2014": 417757,
+   "now": 575213,
+   "left_pct": 137.7,
+   "off_road_now": 25712,
+   "peak": "2026 Q2",
+   "peak_count": 575213
+  },
+  {
+   "model": "BMW 1 SERIES",
+   "end_2014": 279741,
+   "now": 427395,
+   "left_pct": 152.8,
+   "off_road_now": 24131,
+   "peak": "2024 Q2",
+   "peak_count": 429660
+  },
+  {
+   "model": "LAND ROVER DISCOVERY",
+   "end_2014": 162714,
+   "now": 253804,
+   "left_pct": 156.0,
+   "off_road_now": 63841,
+   "peak": "2021 Q2",
+   "peak_count": 266174
+  },
+  {
+   "model": "SUZUKI SWIFT",
+   "end_2014": 100642,
+   "now": 157110,
+   "left_pct": 156.1,
+   "off_road_now": 7694,
+   "peak": "2026 Q2",
+   "peak_count": 157110
+  },
+  {
+   "model": "MINI COOPER",
+   "end_2014": 294527,
+   "now": 514748,
+   "left_pct": 174.8,
+   "off_road_now": 38278,
+   "peak": "2026 Q2",
+   "peak_count": 514748
+  },
+  {
+   "model": "KIA PICANTO",
+   "end_2014": 124132,
+   "now": 219477,
+   "left_pct": 176.8,
+   "off_road_now": 6225,
+   "peak": "2026 Q2",
+   "peak_count": 219477
+  },
+  {
+   "model": "HYUNDAI I10",
+   "end_2014": 136192,
+   "now": 273965,
+   "left_pct": 201.2,
+   "off_road_now": 5425,
+   "peak": "2025 Q4",
+   "peak_count": 274905
+  },
+  {
+   "model": "FIAT 500",
+   "end_2014": 205955,
+   "now": 421235,
+   "left_pct": 204.5,
+   "off_road_now": 13230,
+   "peak": "2025 Q1",
+   "peak_count": 431922
+  },
+  {
+   "model": "TOYOTA AYGO",
+   "end_2014": 133067,
+   "now": 305212,
+   "left_pct": 229.4,
+   "off_road_now": 6528,
+   "peak": "2026 Q2",
+   "peak_count": 305212
+  },
+  {
+   "model": "MERCEDES A CLASS",
+   "end_2014": 164693,
+   "now": 378841,
+   "left_pct": 230.0,
+   "off_road_now": 13828,
+   "peak": "2026 Q2",
+   "peak_count": 378841
+  },
+  {
+   "model": "NISSAN QASHQAI",
+   "end_2014": 266933,
+   "now": 685884,
+   "left_pct": 256.9,
+   "off_road_now": 16320,
+   "peak": "2026 Q2",
+   "peak_count": 685884
+  },
+  {
+   "model": "NISSAN JUKE",
+   "end_2014": 122977,
+   "now": 408337,
+   "left_pct": 332.0,
+   "off_road_now": 7228,
+   "peak": "2026 Q2",
+   "peak_count": 408337
+  }
+ ]
+}

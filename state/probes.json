@@ -1,5 +1,5 @@
 {
- "next_id": 640,
+ "next_id": 641,
  "items": [
   {
    "id": "P-0001",
@@ -16127,6 +16127,28 @@
    ],
    "minutes": 0,
    "calls": 1,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0640",
+   "title": "Which once-common car is vanishing fastest from British roads, and which refuses to go? DfT licensed cars by model, end of 2014 against the latest quarter",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 15,
+   "added": "2026-12-30",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-30T23:50:15+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-30T23:50:25+0000",
+   "note": "Of 65 car models with 100,000 or more licensed in Great Britain at the end of 2014, the Peugeot 206 and Vauxhall Vectra have 6.0% left by mid 2026, the Xsara and 307 6.3%, the Almera 7.4%. For all five, more are now declared off the road than on it. Ford Focus 58.5% left (called over 60%).",
+   "artefacts": [
+    "experiments/2026-12-30-P-0640"
+   ],
+   "minutes": 0,
+   "calls": 3,
    "denied": [],
    "luke": false
   }

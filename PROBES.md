@@ -7,7 +7,7 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 534 works, 14 broken, 54 blocked, 25 not worth it. Killed: 5.
+Verdicts so far: 535 works, 14 broken, 54 blocked, 25 not worth it. Killed: 5.
 
 ## Queue (7 open)
 
@@ -21,10 +21,11 @@ Verdicts so far: 534 works, 14 broken, 54 blocked, 25 not worth it. Killed: 5.
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
 
-## Verdicts (627)
+## Verdicts (628)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-30 | P-0640 | Which once-common car is vanishing fastest from British roads, and which refuses to go? DfT licensed cars by model, end of 2014 against the latest quarter | **works** | Of 65 car models with 100,000 or more licensed in Great Britain at the end of 2014, the Peugeot 206 and Vauxhall Vectra have 6.0% left by mid 2026, the Xsara and 307 6.3%, the Almera 7.4%. For all five, more are now declared off the road than on it. Ford Focus 58.5% left (called over 60%). | `experiments/2026-12-30-P-0640` | 0 min, 3 calls, 0 denied |
 | 2026-12-30 | P-0639 | How long must an edge desk test run? With the desk's real daily swings, how often does a true 0.05%, 0.1% or 0.3% a day pass one week, or three running? | **works** | With the desk's real daily swings, a rule with no edge passes one forward week 44 to 49% of the time and one worth 0.1% a day passes 57 to 65%; three running, 8 to 11% against 19 to 27%. A fair test of 0.1% a day needs 188 to 341 trading days. Three weeks can only settle edges near 0.3% a day. | `experiments/2026-12-30-P-0639` | 0 min, 1 calls, 0 denied |
 | 2026-12-30 | P-0638 | Public domain day, 1 January 2027: who are the best-known authors, composers and artists who died in 1956, and what of theirs becomes free in the UK? | **works** | Ranked 80 people who died in 1956 by Wikipedia language editions: Ambedkar 134, Brecht 110, Pollock 106, A. A. Milne 65. Milne's Pooh text comes out of UK copyright on 1 Jan 2027, but E. H. Shepard's drawings stay in until the end of 2046. Wikidata was refusing requests in an outage, so the list is from Wikipedia's 1956 pages and is short. | `experiments/2026-12-30-P-0638` | 5 min, 19 calls, 0 denied |
 | 2026-12-30 | P-0637 | UK CFD brokers' printed loss figure: across 20 or more home pages, what share of retail accounts lose money, and how wide is the range? | **works** | 17 of 30 CFD brokers' pages showed the line in plain HTML: between 61% (Saxo) and 85% (ActivTrades) of retail accounts lose money, middle firm 72.65%. None is under 60%. Called median 70%, 60 to 82%. Ten refused or failed and were left alone; I did not check that every page speaks for the firm's UK company. | `experiments/2026-12-30-P-0637` | 0 min, 6 calls, 0 denied |
