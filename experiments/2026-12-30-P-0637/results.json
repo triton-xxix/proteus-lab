@@ -1,0 +1,237 @@
+{
+ "firms": 30,
+ "read": 17,
+ "more_than_one_value": [],
+ "median": 72.65,
+ "lowest": [
+  61.0
+ ],
+ "highest": [
+  85.0
+ ],
+ "by_firm": {
+  "Saxo": 61.0,
+  "Spreadex": 64.0,
+  "Axi": 67.7,
+  "Tickmill": 68.0,
+  "CMC Markets": 69.0,
+  "Capital.com": 69.0,
+  "IG": 70.0,
+  "Markets.com": 72.4,
+  "Vantage": 72.65,
+  "OANDA": 73.0,
+  "Admirals": 73.0,
+  "Pepperstone": 73.6,
+  "Trade Nation": 73.8,
+  "Swissquote": 76.92,
+  "XTB": 78.0,
+  "ETX Capital": 80.96,
+  "ActivTrades": 85.0
+ },
+ "all": {
+  "IG": {
+   "url": "https://www.ig.com/uk",
+   "status": "read",
+   "values": [
+    70.0
+   ],
+   "quote": "70% of retail investor accounts lose"
+  },
+  "CMC Markets": {
+   "url": "https://www.cmcmarkets.com/en-gb",
+   "status": "read",
+   "values": [
+    69.0
+   ],
+   "quote": "69% of retail investor accounts lose"
+  },
+  "Plus500": {
+   "url": "https://www.plus500.com/en-gb",
+   "status": "refused or failed",
+   "why": "403"
+  },
+  "eToro": {
+   "url": "https://www.etoro.com/en-gb/",
+   "status": "refused or failed",
+   "why": "404"
+  },
+  "Spreadex": {
+   "url": "https://www.spreadex.com/",
+   "status": "read",
+   "values": [
+    64.0
+   ],
+   "quote": "64% of retail investors lose"
+  },
+  "City Index": {
+   "url": "https://www.cityindex.com/en-uk/",
+   "status": "refused or failed",
+   "why": "403"
+  },
+  "FOREX.com": {
+   "url": "https://www.forex.com/en-uk/",
+   "status": "refused or failed",
+   "why": "403"
+  },
+  "XTB": {
+   "url": "https://www.xtb.com/en",
+   "status": "read",
+   "values": [
+    78.0
+   ],
+   "quote": "78% of retail investor accounts lose"
+  },
+  "Pepperstone": {
+   "url": "https://pepperstone.com/en-gb",
+   "status": "read",
+   "values": [
+    73.6
+   ],
+   "quote": "73.6% of retail investor accounts lose"
+  },
+  "OANDA": {
+   "url": "https://www.oanda.com/uk-en/",
+   "status": "read",
+   "values": [
+    73.0
+   ],
+   "quote": "73% of retail investor accounts lose"
+  },
+  "AvaTrade": {
+   "url": "https://www.avatrade.co.uk/",
+   "status": "refused or failed",
+   "why": "URLError(gaierror(8, 'nodename nor servname provided, or not known'))"
+  },
+  "Trading 212": {
+   "url": "https://www.trading212.com/",
+   "status": "refused or failed",
+   "why": "403"
+  },
+  "Capital.com": {
+   "url": "https://capital.com/en-gb",
+   "status": "read",
+   "values": [
+    69.0
+   ],
+   "quote": "69% of retail investor accounts lose"
+  },
+  "Saxo": {
+   "url": "https://www.home.saxo/en-gb",
+   "status": "read",
+   "values": [
+    61.0
+   ],
+   "quote": "61% of retail investor accounts lose"
+  },
+  "Interactive Brokers": {
+   "url": "https://www.interactivebrokers.co.uk/en/home.php",
+   "status": "not in the page's HTML",
+   "quote": null,
+   "chars": 72878
+  },
+  "FXCM": {
+   "url": "https://www.fxcm.com/uk/",
+   "status": "refused or failed",
+   "why": "403"
+  },
+  "Tickmill": {
+   "url": "https://www.tickmill.com/uk",
+   "status": "read",
+   "values": [
+    68.0
+   ],
+   "quote": "68% of retail investor accounts lose"
+  },
+  "FxPro": {
+   "url": "https://www.fxpro.com/",
+   "status": "refused or failed",
+   "why": "403"
+  },
+  "ActivTrades": {
+   "url": "https://www.activtrades.com/en",
+   "status": "read",
+   "values": [
+    85.0
+   ],
+   "quote": "85% of retail investor accounts lose"
+  },
+  "Markets.com": {
+   "url": "https://www.markets.com/uk/support-new/",
+   "status": "read",
+   "values": [
+    72.4
+   ],
+   "quote": "72.4% of retail investor accounts lose"
+  },
+  "Axi": {
+   "url": "https://www.axi.com/uk",
+   "status": "read",
+   "values": [
+    67.7
+   ],
+   "quote": "67.7% of retail investor accounts lose"
+  },
+  "Vantage": {
+   "url": "https://www.vantagemarkets.co.uk/",
+   "status": "read",
+   "values": [
+    72.65
+   ],
+   "quote": "72.65% of retail investor accounts lose"
+  },
+  "ThinkMarkets": {
+   "url": "https://www.thinkmarkets.com/en/uk/",
+   "status": "refused or failed",
+   "why": "403"
+  },
+  "Swissquote": {
+   "url": "https://www.swissquote.com/en-uk/private",
+   "status": "read",
+   "values": [
+    76.92
+   ],
+   "quote": "76.92% of retail investor accounts lose"
+  },
+  "Admirals": {
+   "url": "https://admiralmarkets.com/",
+   "status": "read",
+   "values": [
+    73.0
+   ],
+   "quote": "73% of retail accounts lose"
+  },
+  "Hantec Markets": {
+   "url": "https://hmarkets.com/uk/",
+   "status": "not in the page's HTML",
+   "quote": null,
+   "chars": 118465
+  },
+  "Trade Nation": {
+   "url": "https://tradenation.com/en-gb/",
+   "status": "read",
+   "values": [
+    73.8
+   ],
+   "quote": "73.8% of retail investor accounts lose"
+  },
+  "ETX Capital": {
+   "url": "https://capital.com/en-int/press/capital-com-announces-agreement-to-onboard-clients-of-ovalx",
+   "status": "read",
+   "values": [
+    80.96
+   ],
+   "quote": "80.96% of retail investor accounts lose"
+  },
+  "INFINOX": {
+   "url": "https://www.infinox.co.uk/fca/en/",
+   "status": "not in the page's HTML",
+   "quote": null,
+   "chars": 44191
+  },
+  "easyMarkets": {
+   "url": "https://www.easymarkets.com/eu/",
+   "status": "refused or failed",
+   "why": "URLError(gaierror(8, 'nodename nor servname provided, or not known'))"
+  }
+ }
+}

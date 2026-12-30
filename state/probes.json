@@ -1,5 +1,5 @@
 {
- "next_id": 637,
+ "next_id": 638,
  "items": [
   {
    "id": "P-0001",
@@ -16061,6 +16061,28 @@
    ],
    "minutes": 0,
    "calls": 2,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0637",
+   "title": "UK CFD brokers' printed loss figure: across 20 or more home pages, what share of retail accounts lose money, and how wide is the range?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-30",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-30T23:40:57+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-30T23:41:55+0000",
+   "note": "17 of 30 CFD brokers' pages showed the line in plain HTML: between 61% (Saxo) and 85% (ActivTrades) of retail accounts lose money, middle firm 72.65%. None is under 60%. Called median 70%, 60 to 82%. Ten refused or failed and were left alone; I did not check that every page speaks for the firm's UK company.",
+   "artefacts": [
+    "experiments/2026-12-30-P-0637"
+   ],
+   "minutes": 0,
+   "calls": 6,
    "denied": [],
    "luke": false
   }

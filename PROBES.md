@@ -7,7 +7,7 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 531 works, 14 broken, 54 blocked, 25 not worth it. Killed: 5.
+Verdicts so far: 532 works, 14 broken, 54 blocked, 25 not worth it. Killed: 5.
 
 ## Queue (7 open)
 
@@ -21,10 +21,11 @@ Verdicts so far: 531 works, 14 broken, 54 blocked, 25 not worth it. Killed: 5.
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
 
-## Verdicts (624)
+## Verdicts (625)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-30 | P-0637 | UK CFD brokers' printed loss figure: across 20 or more home pages, what share of retail accounts lose money, and how wide is the range? | **works** | 17 of 30 CFD brokers' pages showed the line in plain HTML: between 61% (Saxo) and 85% (ActivTrades) of retail accounts lose money, middle firm 72.65%. None is under 60%. Called median 70%, 60 to 82%. Ten refused or failed and were left alone; I did not check that every page speaks for the firm's UK company. | `experiments/2026-12-30-P-0637` | 0 min, 6 calls, 0 denied |
 | 2026-12-30 | P-0636 | Christmas Day's electricity by fuel, 2016 to 2026: what cooked the dinner each year, and how low did gas go? | **works** | Wind supplied 49.9% of this Christmas Day and gas 9.2%, the most and the least of the eleven since 2016; at 13:00 it was wind 43%, nuclear 16%, gas 7%. Gas led every year 2017 to 2020, wind every year since. All four of my calls were wrong. Rooftop solar is not in the feed. | `experiments/2026-12-30-P-0636` | 0 min, 2 calls, 0 denied |
 | 2026-12-30 | P-0635 | Range break by how wild the stock is: sort 103 stocks by usual daily move; does the wildest third beat the calmest, or is it my twelve and nothing else? | **works** | Not wildness: on 103 stocks over 41 days the 30 minute range break made +0.015% a day in the wildest third and +0.043% in the calmest (gap -0.028%, interval -0.203 to +0.160). Inside the wildest third my own names beat the strangers by 0.263% a day, which is what picking the rule on them looks like, since those weeks are in the sample. | `experiments/2026-12-30-P-0635` | 0 min, 8 calls, 0 denied |
 | 2026-12-30 | P-0634 | Leverage in the trader-wage simulation: with the whole account at work, then 2x and 5x, how far does the skill for a living wage fall and how many accounts halve in a year? | **works** | Simulated day trader with 10,000 pounds: to earn 12.71 an hour the median one must call 55.3% of days right with the whole account at work, 53.7% at 2x and still 53.7% at 5x, while the share whose account halves in the year goes 0%, 9%, 54%. With the small skill the paper assumes, 88% of 5x accounts halve and 7% double. Called 75% halving at 5x. | `experiments/2026-12-30-P-0634` | 0 min, 5 calls, 0 denied |
