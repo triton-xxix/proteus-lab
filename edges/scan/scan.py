@@ -31,6 +31,9 @@ Fixed before the run (23 Oct 2026, before any window was read):
            mean. Reported per week and pooled over W1 to W3. With about 60 rules and three
            independent coin-flip weeks, about 60/8 = 7.5 would survive the ladder by luck alone; the
            report prints that beside the count.
+  By day   From 30 Dec 2026 each rule also carries p_day, the same luck figure with the day as the unit.
+           The per-trade p is too kind to names that move together (P-0633: 63 of 324 stock rule-windows
+           under 0.10 against 18 by day). It decides nothing: rungs and forward pass lines are unchanged.
   After    Survivors with a pooled p below 0.10 go to a forward paper week, registered in
            edges/REGISTER.csv before the week starts. The ladder finds candidates; only the forward
            week admits them. Nothing here trades.
@@ -493,6 +496,24 @@ def score(trades, cost):
             "p": round(float((sims >= nets.mean()).mean()), 3)}
 
 
+def day_p(trades, cost, draws=2000):
+    """The luck figure counted by day (30 Dec 2026, P-0633): one entry time and one flip a day, shared by every name.
+
+    The control in score() draws each trade alone, so names that move together count as separate evidence: on noise
+    with a shared market factor it went under 0.05 in 25% of runs, this one in 3.5%
+    (experiments/2026-12-30-orb-strangers/smoke.json). Own generator, so score()'s p values do not move."""
+    if not trades:
+        return None
+    g, tot = np.random.default_rng(20261230), np.zeros(draws)
+    for d in sorted({t["date"] for t in trades}):
+        u, s = g.random(draws), g.choice([-1, 1], draws)
+        for t in trades:
+            if t["date"] == d:
+                m = len(t["pool"]) // 2   # the pool is every long, then every short
+                tot += t["pool"][(u * m).astype(int) + np.where(s * t["side"] > 0, 0, m)]
+    return round(float((tot / len(trades) >= np.mean([t["net"] for t in trades])).mean()), 3)
+
+
 def blocks(dates, size):
     """Most recent first: lists of dates, size each, from the end."""
     out, ds = [], sorted(dates)
@@ -542,7 +563,7 @@ def main():
             else:
                 break
         results.append({"kind": kind, "rule": name, "W1": weeks[0], "W2": weeks[1] if len(weeks) > 1 else None,
-                        "W3": weeks[2] if len(weeks) > 2 else None, "rungs": rungs, "pooled_W1_W3": score(w3, cost),
+                        "W3": weeks[2] if len(weeks) > 2 else None, "rungs": rungs, "pooled_W1_W3": {**score(w3, cost), "p_day": day_p(w3, cost)},
                         "blocks_positive": sum(1 for w in weeks if w["n"] and w["total_pct"] > 0),
                         "blocks_with_trades": sum(1 for w in weeks if w["n"]),
                         "by_sym_W1_W3": {s: round(sum(t["net"] for t in w3 if t["sym"] == s) * 100, 3) for s in syms}})
@@ -565,19 +586,21 @@ def write_md(out_dir, span, results):
     L = ["# Edge scanner ladder, %s" % os.path.basename(out_dir), "",
          "Rules tested: %d. Stock weeks (W1, W2, W3): %s. Crypto weeks: %s." % (len(results), "; ".join(span["stock_weeks"]), "; ".join(span["coin_weeks"])),
          "", "Climbed all three rungs: **%d** (luck alone would give about %.1f). Of those, pooled p below 0.10: **%d**." % (len(surv), len(results) / 8, len(strong)),
-         "", "| rule | market | rungs | W1 total | W2 total | W3 total | trades W1-W3 | mean a trade | pooled p | earlier blocks positive |",
-         "|---|---|---|---|---|---|---|---|---|---|"]
+         "", "| rule | market | rungs | W1 total | W2 total | W3 total | trades W1-W3 | mean a trade | pooled p | p by day | earlier blocks positive |",
+         "|---|---|---|---|---|---|---|---|---|---|---|"]
 
     def tot(w):
         return "-" if not w or not w["n"] else "%+.2f%%" % w["total_pct"]
     for r in sorted(results, key=lambda r: (-r["rungs"], -(r["pooled_W1_W3"]["total_pct"] or 0))):
         p = r["pooled_W1_W3"]
-        L.append("| %s | %s | %d | %s | %s | %s | %d | %s | %s | %d of %d |" % (
+        L.append("| %s | %s | %d | %s | %s | %s | %d | %s | %s | %s | %d of %d |" % (
             r["rule"], r["kind"], r["rungs"], tot(r["W1"]), tot(r["W2"]), tot(r["W3"]), p["n"],
             "-" if p["mean_pct"] is None else "%+.3f%%" % p["mean_pct"], "-" if p["p"] is None else "%.2f" % p["p"],
+            "-" if p.get("p_day") is None else "%.2f" % p["p_day"],
             r["blocks_positive"], r["blocks_with_trades"]))
     L += ["", "Totals are the sum of equal-size trades after costs (stocks 0.03%, crypto 0.12% round trip). "
           "Pooled p: share of 300 random-entry resamples (same day, side and hold) at or above the rule's mean over W1 to W3. "
+          "P by day: the same with one entry time and one flip a day shared by every name; believe this one (P-0633). "
           "The last column counts every 5-session (stock) or 7-day (crypto) block in the data, W1 to W3 included."]
     open(os.path.join(out_dir, "LADDER.md"), "w").write("\n".join(L) + "\n")
 
