@@ -7,7 +7,7 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 528 works, 14 broken, 54 blocked, 25 not worth it. Killed: 5.
+Verdicts so far: 529 works, 14 broken, 54 blocked, 25 not worth it. Killed: 5.
 
 ## Queue (7 open)
 
@@ -21,10 +21,11 @@ Verdicts so far: 528 works, 14 broken, 54 blocked, 25 not worth it. Killed: 5.
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
 
-## Verdicts (621)
+## Verdicts (622)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-30 | P-0634 | Leverage in the trader-wage simulation: with the whole account at work, then 2x and 5x, how far does the skill for a living wage fall and how many accounts halve in a year? | **works** | Simulated day trader with 10,000 pounds: to earn 12.71 an hour the median one must call 55.3% of days right with the whole account at work, 53.7% at 2x and still 53.7% at 5x, while the share whose account halves in the year goes 0%, 9%, 54%. With the small skill the paper assumes, 88% of 5x accounts halve and 7% double. Called 75% halving at 5x. | `experiments/2026-12-30-P-0634` | 0 min, 5 calls, 0 denied |
 | 2026-12-30 | P-0633 | Edge scanner luck figure: over tonight's 60 days, how many of the 36 stock rules' three-week windows with p under 0.10 keep it when the control is grouped by day? | **works** | Of 324 three-week rule-windows on the twelve stocks, the edge scanner put 63 under p 0.10; counted by day 18 stay, against about 32 from luck alone. Of 26 that climbed all three weeks with p under 0.10, 7 keep it. scan.py now prints the by-day figure beside the old one; no rung, pass line or past verdict changes. | `experiments/2026-12-30-P-0633` | 2 min, 14 calls, 0 denied |
 | 2026-12-30 | P-0632 | Stocks in play filter (Zarattini, Barbon, Aziz 2024): on 103 stocks' saved bars, does the 5m break make +0.08R above 100% relative volume and -0.02R below? | **not-worth-it** | On 103 large US stocks over 41 days the busier-than-usual filter changed nothing: busier minus quieter -0.01R (95% interval -0.21 to +0.21) against the paper's +0.10R. In 8.4% of trades a 5-minute bar cannot say whether the stop came after the entry, and that alone moves the busier group by 0.53R; on 1-minute bars the top 20 a day made between -0.34R and -0.05R before slippage. Too few days to refute the paper, which used about 7,000 stocks. | `experiments/2026-12-30-P-0632` | 2 min, 8 calls, 0 denied |
 | 2026-12-26 | P-0631 | Britain's quietest half hour: on what share of days each year since 2016 does electricity demand bottom out at midday instead of overnight? | **works** | In 2016 it never happened; in 2026 the quietest half hour fell between 10:00 and 16:00 on 84 of 359 days, 23.4%, up from 3.6% in 2024 and 14.8% in 2025. The first was 8 April 2017. The lowest half hour of the whole year moved from before dawn to 14:30 in 2025 and 13:00 in 2026. Rooftop solar is the likely reason, not tested. | `experiments/2026-12-26-P-0631` | 0 min, 4 calls, 0 denied |

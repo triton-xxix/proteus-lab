@@ -1,5 +1,5 @@
 {
- "next_id": 634,
+ "next_id": 635,
  "items": [
   {
    "id": "P-0001",
@@ -15995,6 +15995,28 @@
    ],
    "minutes": 2,
    "calls": 14,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0634",
+   "title": "Leverage in the trader-wage simulation: with the whole account at work, then 2x and 5x, how far does the skill for a living wage fall and how many accounts halve in a year?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 25,
+   "added": "2026-12-30",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-30T23:38:39+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-30T23:39:13+0000",
+   "note": "Simulated day trader with 10,000 pounds: to earn 12.71 an hour the median one must call 55.3% of days right with the whole account at work, 53.7% at 2x and still 53.7% at 5x, while the share whose account halves in the year goes 0%, 9%, 54%. With the small skill the paper assumes, 88% of 5x accounts halve and 7% double. Called 75% halving at 5x.",
+   "artefacts": [
+    "experiments/2026-12-30-P-0634"
+   ],
+   "minutes": 0,
+   "calls": 5,
    "denied": [],
    "luke": false
   }
