@@ -1,5 +1,5 @@
 {
- "next_id": 632,
+ "next_id": 634,
  "items": [
   {
    "id": "P-0001",
@@ -15951,6 +15951,46 @@
    ],
    "minutes": 0,
    "calls": 4,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0632",
+   "title": "Stocks in play filter (Zarattini, Barbon, Aziz 2024): on 103 stocks' saved bars, does the 5m break make +0.08R above 100% relative volume and -0.02R below?",
+   "source": "field-notes",
+   "needs": "",
+   "after": "",
+   "est_minutes": 25,
+   "added": "2026-12-30",
+   "status": "open",
+   "attempts": 0,
+   "started_at": null,
+   "verdict": null,
+   "verdict_at": null,
+   "note": "",
+   "artefacts": [],
+   "minutes": null,
+   "calls": null,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0633",
+   "title": "Edge scanner luck figure: over tonight's 60 days, how many of the 36 stock rules' three-week windows with p under 0.10 keep it when the control is grouped by day?",
+   "source": "desk",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-30",
+   "status": "open",
+   "attempts": 0,
+   "started_at": null,
+   "verdict": null,
+   "verdict_at": null,
+   "note": "",
+   "artefacts": [],
+   "minutes": null,
+   "calls": null,
    "denied": [],
    "luke": false
   }

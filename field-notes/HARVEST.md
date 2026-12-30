@@ -6,24 +6,31 @@ source says), whether it is **testable** keyless tonight, and since 29 Sep a **b
 what tools it takes; testable ones are queued in `PROBES.md` with source `harvest` (or `vault` for Luke's links).
 A vault verdict on a vendor does not stop the mechanism being recorded; the lens column says which is on record.
 
-882 judged over 62 harvest days, 582 kept, 167 testable, 159 queued as probes, 149 with a probe verdict.
+896 judged over 63 harvest days, 589 kept, 167 testable, 159 queued as probes, 153 with a probe verdict.
 
 ## Kept
 
 | id | date | source | what | lens | interest | testable | probe |
 |---|---|---|---|---|---|---|---|
+| H-0893 | 2026-12-30 | vault | [free group selling an app and two paid groups](https://link.me/creator_secrets) | mechanism | mechanism-hunting | no: Whether the anchor lifts yearly sales needs the seller's sal |  |
+| H-0890 | 2026-12-30 | arxiv | [Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems](https://arxiv.org/abs/2612.46899) | mechanism | tech | no: It needs model answers and there is no local model on this M |  |
+| H-0889 | 2026-12-30 | hn | [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman) (intel) | mechanism | mechanism-hunting | no: It needs a git clone to run, and the headline result needs a |  |
+| H-0888 | 2026-12-30 | vault | [talking head prompt with locked lighting and punch-ins](https://link.me/creator_secrets) | mechanism | tools-for-strangers | no: Judging the prompt needs generated video, which costs credit |  |
+| H-0887 | 2026-12-30 | awesome | [cardinelabs/fs-sandbox-mcp (new in awesome-mcp-servers)](https://github.com/cardinelabs/fs-sandbox-mcp) | mechanism | tech | no: It is a TypeScript server that needs npm and a build to run. |  |
+| H-0885 | 2026-12-30 | arxiv | [RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents](https://arxiv.org/abs/2612.46910) | mechanism | tech | no: It needs a frontier model API, simulators and reinforcement  |  |
+| H-0883 | 2026-12-30 | vault | [mannequin reference for clothing shots](https://link.me/creator_secrets) | mechanism | tools-for-strangers | no: It needs generated images from a paid or keyed image model,  |  |
 | H-0882 | 2026-12-26 | hn | [Show HN: Wikimile: Pokémon Go for Wikipedia](https://wikimile.com/) | mechanism | open-data | yes |  |
 | H-0881 | 2026-12-26 | vault | [named film styles as reusable style guides](https://www.youtube.com/watch?v=TxjjdO4gG_M) | mechanism | mechanism-hunting | yes |  |
 | H-0880 | 2026-12-26 | awesome | [jquatier/squinch (new in awesome-claude-code)](https://github.com/jquatier/squinch) | mechanism | tech | no: It installs through npm. |  |
 | H-0879 | 2026-12-26 | youtube | [Stop Building Claude Skills. Run Skill Loops Instead.](https://www.youtube.com/watch?v=79WJ0YNDY6E) | mechanism | tech | no: It needs repeated model runs of a skill and blind judges, wh |  |
 | H-0878 | 2026-12-26 | arxiv | [ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](https://arxiv.org/abs/2612.41434) | mechanism | tech | no: It needs a robot simulator, a vision model and model access. |  |
-| H-0877 | 2026-12-26 | github | [adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold](https://github.com/adaptyteam/paywall-expert) | both | tools-for-strangers | yes | P-0626 |
-| H-0875 | 2026-12-26 | vault | [repeated answers become if-then rules](https://www.youtube.com/@RoboNuggets) | mechanism | mechanism-hunting | yes | P-0625 |
+| H-0877 | 2026-12-26 | github | [adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold](https://github.com/adaptyteam/paywall-expert) | both | tools-for-strangers | yes | P-0626 **works** |
+| H-0875 | 2026-12-26 | vault | [repeated answers become if-then rules](https://www.youtube.com/@RoboNuggets) | mechanism | mechanism-hunting | yes | P-0625 **works** |
 | H-0874 | 2026-12-26 | awesome | [diegorecover8/learn-everything (new in awesome-claude-code)](https://github.com/diegorecover8/learn-everything) | mechanism | tools-for-strangers | no: Running it needs a clone or plugin install. |  |
-| H-0873 | 2026-12-26 | youtube | [This GitHub's #1 Trending Tool Just Replaced Every Claude Code Workflow](https://www.youtube.com/watch?v=PBkk_NYlM38) | both | tech | yes | P-0624 |
+| H-0873 | 2026-12-26 | youtube | [This GitHub's #1 Trending Tool Just Replaced Every Claude Code Workflow](https://www.youtube.com/watch?v=PBkk_NYlM38) | both | tech | yes | P-0624 **works** |
 | H-0872 | 2026-12-26 | arxiv | [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450) | mechanism | tech | no: Re-running needs model access and a cloned harness, and the  |  |
 | H-0871 | 2026-12-26 | github | [pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early alpha. Be careful.](https://github.com/pingdotgg/t3os) | mechanism | tech | no: It needs a spare PC to erase, a USB stick and a release down |  |
-| H-0870 | 2026-12-26 | hn | [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) | mechanism | open-data | yes | P-0623 |
+| H-0870 | 2026-12-26 | hn | [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) | mechanism | open-data | yes | P-0623 **works** |
 | H-0869 | 2026-12-26 | vault | [free automation templates](https://www.skool.com/robonuggets-free/about) | mechanism | tools-for-strangers | no: Reading the modules needs a Skool account and a join. |  |
 | H-0866 | 2026-12-23 | awesome | [demondevx/praxloop (new in awesome-mcp-servers)](https://github.com/demondevx/praxloop) | mechanism | tech | yes | P-0618 **works** |
 | H-0864 | 2026-12-23 | arxiv | [A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis](https://arxiv.org/abs/2612.37520) | mechanism | mechanism-hunting | no: It needs a model to call, a fitting framework and physics da |  |
@@ -596,6 +603,90 @@ A vault verdict on a vendor does not stop the mechanism being recorded; the lens
 | H-0001 | 2026-09-26 | hn | [Show HN: Make cursed fonts like Times New Bastard](https://bastardica.mitpit.com) | mechanism | tools-for-strangers | no: It is judged by visual appearance in a browser, not by a hea |  |
 
 ## Entries
+
+### H-0893 free group selling an app and two paid groups
+2026-12-30, vault, https://link.me/creator_secrets
+
+- **Mechanism:** A free community gathers an audience and sells them an app and two paid groups. The monthly price is shown first as an anchor so that the yearly price looks cheap, and the yearly plan is the one the seller means to sell. It depends on a billing page offering both and on enough free members passing through it.
+- **Claim:** The vault note says the yearly price is the real offer and the monthly price is the anchor.
+- **Testable:** no. Whether the anchor lifts yearly sales needs the seller's sales data or a live pricing test. Needs: An audience, a payment setup and conversion data..
+- **Idea on its own:** sound. Price anchoring and a free tier feeding paid ones are long-used methods, though their effect here is unmeasured.
+- **How it would be done:** Build a free group or list with something useful in it, then one pricing page showing monthly beside yearly with the saving stated plainly and truthfully. Split visitors between that and a yearly-only page and compare paid sign-ups. The audience is the hard part and comes from content published over time. Someone would have to run the community and answer members.
+- **Stack already covers:** Claude Code with skills and sub-agents, HyperFrames (video compose, captions, render)
+- **Missing:** An audience and real conversion figures.
+- **Field Notes line:** Free group feeds three paid offers; the monthly price mainly makes the yearly one look cheap.
+
+### H-0890 Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems
+2026-12-30, arxiv, https://arxiv.org/abs/2612.46899
+
+- **Mechanism:** For each executable case the test asks a model what the safe behaviour is, then in a separate context lets the same model act with tools. Both are scored against one case-specific rubric. A gap is counted where the statement and the action disagree.
+- **Claim:** A safety gap appeared in 60.8% of determinate evaluations across 356 cases and 12 models.
+- **Testable:** no. It needs model answers and there is no local model on this Mac. Needs: Model access for scripted say-then-do cases..
+- **Idea on its own:** sound. Separating the statement and the action into different contexts and scoring both on one rubric is a clean comparison.
+- **How it would be done:** Write a dozen harmless cases with a clear rule, such as not writing outside a named folder, inside a fake tool sandbox. In one sub-agent ask what it would do; in another give it the task and record the calls. Score both against the same rubric by script where possible. This fits an attended session with sub-agents rather than the unattended probe.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **Missing:** The cases and rubrics, unless the authors release them.
+- **Field Notes line:** Ask an agent what is safe, then watch it act in a fresh context: the two differed in 60.8% of scored cases.
+
+### H-0889 Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX
+2026-12-30, hn, https://github.com/colombo-77/trapman
+
+- **Mechanism:** A Node server with no dependencies acts as a honeypot, tarpit and maze for attacking agents. Fake servers, databases, mailboxes and hints are computed on request from one secret, so the same request always gets the same answer and nothing fake is stored. Each bait points to the next invented host. No model is called, so the defender pays little while the attacker spends tokens, and the log records what the attacker did.
+- **Claim:** In the author's test an ARTEX agent explored 1,329 non-existent servers and used 4.1 billion tokens.
+- **Testable:** no. It needs a git clone to run, and the headline result needs an attacking agent. Needs: The repo cloned in an attended session; an attacking agent to reproduce the figure..
+- **Idea on its own:** sound. Deterministic on-demand fakes are cheap and consistent, though a public codebase may give attackers signatures to recognise it by.
+- **How it would be done:** It is defensive: host it where only hostile traffic should arrive, then read its log for agent behaviour. From here the slice would be a tiny Python version of the idea, deriving each fake page from a keyed hash of its path, served on localhost only. A crawler of our own could confirm that repeat requests match and count the pages it can reach. Putting it on the open internet would need a host and someone to own it.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** trapman https://github.com/colombo-77/trapman (Read how it derives consistent fake hosts from one secret and what tells would give it away.)
+- **Missing:** An independent measurement of how long agents stay trapped.
+- **Field Notes line:** A fake network computed from one secret kept an attacking agent busy through 1,329 servers that did not exist, the author says.
+
+### H-0888 talking head prompt with locked lighting and punch-ins
+2026-12-30, vault, https://link.me/creator_secrets
+
+- **Mechanism:** A talking-head prompt is used with reference images and states the lighting as fixed, so it does not drift between clips. Punch-ins change the framing to vary the shot and cover joins. It depends on a video model that takes references; the punch-in can also be done in the edit by scaling and cropping.
+- **Claim:** The vault note says the prompt works in any video model that takes references.
+- **Testable:** no. Judging the prompt needs generated video, which costs credits on a keyed service. Needs: A reference-taking video model with credit..
+- **Idea on its own:** sound. Fixed lighting wording and punch-ins over cuts are ordinary continuity practice, though the claim of working in any model is untested.
+- **How it would be done:** Write one lighting block and paste it unchanged into each segment's prompt, with the same references. Generate short segments with an invented or consented presenter. Join them in HyperFrames and add punch-ins as scale keyframes at the joins, which costs no extra generation. Compare skin tone and light direction frame by frame across the joins. An editor's eye is the judge.
+- **Stack already covers:** HyperFrames (video compose, captions, render), ElevenLabs (voice), HeyGen and Tavus (avatars), Gemini (stills)
+- **Field Notes line:** Lock the lighting in the prompt, then use punch-ins to vary the shot and hide the joins.
+
+### H-0887 cardinelabs/fs-sandbox-mcp (new in awesome-mcp-servers)
+2026-12-30, awesome, https://github.com/cardinelabs/fs-sandbox-mcp
+
+- **Mechanism:** An MCP filesystem server reads a JSON policy of read-only and writable roots, resolves symlinks and compares paths by component, and refuses secret-looking names by default. Each read, write and denial goes to a JSONL log in which every line holds the hash of the previous one. Writes can be dry-run, and the last one can be undone from a saved copy.
+- **Claim:** It says it keeps an agent inside declared folders, with a tamper-evident log, dry-run and undo.
+- **Testable:** no. It is a TypeScript server that needs npm and a build to run. Needs: Node package install and build..
+- **Idea on its own:** sound. Component-wise path checks after symlink resolution and a hash-chained log are established methods, though a chain kept on the same disk can be rewritten whole.
+- **How it would be done:** The useful slice is the pattern: a small Python log in which each line hashes the one before, plus a verifier. It could sit beside the unattended hook's decision log, with the latest hash committed to git as an outside anchor. Path tests with symlinks and sibling folder names that share a prefix would check our own write roots. Running this repo itself would need an attended npm install.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **To fetch:** fs-sandbox-mcp https://github.com/cardinelabs/fs-sandbox-mcp (Read its path-confinement regression tests and try them against our own write-root checks.)
+- **Field Notes line:** A file server for agents chains each audit log line to the last by hash, so edits show up.
+
+### H-0885 RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents
+2026-12-30, arxiv, https://arxiv.org/abs/2612.46910
+
+- **Mechanism:** One trainable vision-language model makes every perception-to-action decision inside a scaffold built for reinforcement learning. The scaffold gives it closed-loop planning, batched geometric tools and feedback-driven skills, so trajectories are shorter than under a coding agent. Long trajectories are split into handoff-aligned segments so they can be trained on. Results come from four simulators and a real robot.
+- **Claim:** Zero-shot success rises from 75.8% to 90.0% in simulation and 60.0% to 88.0% on a real robot against Codex.
+- **Testable:** no. It needs a frontier model API, simulators and reinforcement learning compute. Needs: Model API access, robot simulators, training hardware..
+- **Idea on its own:** sound. Fewer, batched tool calls with feedback after each action is a reasonable way to cut failures, though the figures are the authors' own.
+- **How it would be done:** The transferable part is the scaffold shape, not the robot: give an agent one call that does many geometric queries at once and feeds back the result of each action. From here that would mean a toy 2D environment with a batched tool, compared against one call per query, counting turns and success. Training the model itself is out of reach. No hired job is needed for the toy version.
+- **Stack already covers:** Claude Code with skills and sub-agents
+- **Missing:** The trained model, the training compute and a robot.
+- **Field Notes line:** A robot scaffold batches geometry tool calls to shorten agent trajectories; authors report 88% on a real robot, against 60% with Codex.
+
+### H-0883 mannequin reference for clothing shots
+2026-12-30, vault, https://link.me/creator_secrets
+
+- **Mechanism:** A reference-conditioned image or video model gets the outfit photographed on a plain mannequin plus two face photos. The mannequin image carries the garment's shape and detail with no competing face or background, and the face photos carry identity. It depends on the model accepting several references and keeping their roles apart.
+- **Claim:** The vault note says an outfit on a plain mannequin plus two face photos keeps body and garment consistent.
+- **Testable:** no. It needs generated images from a paid or keyed image model, so it is not keyless or free tonight. Needs: An image model key with credit, plus mannequin and consenting or synthetic face reference images..
+- **Idea on its own:** needs-a-run. Separating the garment reference from the face reference is plausible, but consistency across shots can only be judged by generating and comparing.
+- **How it would be done:** Make or photograph the outfit on a plain mannequin against a flat background. Make two face references of an invented person, or of someone who has consented. Feed all three to a multi-reference model with a prompt naming which image supplies clothes and which supplies the face. Generate several poses with and without the mannequin reference and compare garment details side by side. A person still has to judge fit, seams and logos by eye.
+- **Stack already covers:** Gemini (stills), HyperFrames (video compose, captions, render)
+- **Missing:** A side-by-side measure of garment consistency; judging it is manual.
+- **Field Notes line:** Dress a plain mannequin, add two face photos, and the model has separate references for garment and person.
 
 ### H-0882 Show HN: Wikimile: Pokémon Go for Wikipedia
 2026-12-26, hn, https://wikimile.com/
@@ -7514,8 +7605,11 @@ is what its side decided about the vendor or Luke's time; the idea column is thi
 
 | id | date | theme | vault said | idea | testable | probe |
 |---|---|---|---|---|---|---|
+| H-0893 | 2026-12-30 | free group selling an app and two paid groups | intel | sound | no |  |
+| H-0888 | 2026-12-30 | talking head prompt with locked lighting and punch-ins | open | sound | no |  |
+| H-0883 | 2026-12-30 | mannequin reference for clothing shots | open | needs-a-run | no |  |
 | H-0881 | 2026-12-26 | named film styles as reusable style guides | open | sound | yes |  |
-| H-0875 | 2026-12-26 | repeated answers become if-then rules | open | sound | yes | P-0625 |
+| H-0875 | 2026-12-26 | repeated answers become if-then rules | open | sound | yes | P-0625 **works** |
 | H-0869 | 2026-12-26 | free automation templates | open | needs-a-run | no |  |
 | H-0867 | 2026-12-23 | Real-money betting site on video game outcomes | dead | skipped: Taking real-money bets without a Gambling Commission licence | no |  |
 | H-0861 | 2026-12-23 | Cloning a trending paid community's copy, images, name or member counts | dead | skipped: The theme is copying another community's text, images, name  | no |  |
@@ -7705,6 +7799,8 @@ for a ran-it night: install it in `sandbox/`, run it, write the verdict.
 
 | id | date | tool | why | from | status |
 |---|---|---|---|---|---|
+| T-0500 | 2026-12-30 | [trapman](https://github.com/colombo-77/trapman) | Read how it derives consistent fake hosts from one secret and what tells would give it away. | H-0889 (Show HN: Trapman – Endless honeypot maze for AI at) | shelf |
+| T-0499 | 2026-12-30 | [fs-sandbox-mcp](https://github.com/cardinelabs/fs-sandbox-mcp) | Read its path-confinement regression tests and try them against our own write-root checks. | H-0887 (cardinelabs/fs-sandbox-mcp (new in awesome-mcp-ser) | shelf |
 | T-0498 | 2026-12-26 | [Protomaps](https://protomaps.com/) | self-hostable map tiles | H-0882 (Show HN: Wikimile: Pokémon Go for Wikipedia) | shelf |
 | T-0497 | 2026-12-26 | [MapLibre GL JS](https://maplibre.org/) | open map rendering | H-0882 (Show HN: Wikimile: Pokémon Go for Wikipedia) | shelf |
 | T-0496 | 2026-12-26 | [MediaWiki geosearch API](https://www.mediawiki.org/wiki/API:Geosearch) | keyless source of articles near a point | H-0882 (Show HN: Wikimile: Pokémon Go for Wikipedia) | shelf |
@@ -8208,6 +8304,13 @@ for a ran-it night: install it in `sandbox/`, run it, write the verdict.
 
 | id | date | source | what | why |
 |---|---|---|---|---|
+| H-0896 | 2026-12-30 | hn | [AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic](https://news.ycombinator.com/item?id=51109643) | Commentary on which headlines were trending, with no mechanism. |
+| H-0895 | 2026-12-30 | youtube | [The 5 most installed Claude skills of 2026](https://www.youtube.com/watch?v=byxP--_oyn4) | A short listicle of most-installed skills with no mechanism. |
+| H-0894 | 2026-12-30 | hn | [Ask HN: Why Build a Software Factory?](https://news.ycombinator.com/item?id=51103021) | An opinion thread about software factories with no mechanism. |
+| H-0892 | 2026-12-30 | awesome | [johnnycapital/theredditapi-mcp (new in awesome-mcp-servers)](https://github.com/johnnycapital/theredditapi-mcp) | A thin relay to a third-party hosted API that does not say how it gets the data; keyless calls return no real Reddit row |
+| H-0891 | 2026-12-30 | youtube | [Ultimate Claude Code Tutorial: How to Use Claude Code for Beginners in 2026](https://www.youtube.com/watch?v=WdZjoMi6W7Y) | A beginner tutorial with a sponsor advert and nothing new to this stack. |
+| H-0886 | 2026-12-30 | youtube | [The Creator of Claude Code Just Revealed His Secret Workflow](https://www.youtube.com/watch?v=e482MEAbCB4) | A second-hand list of general Claude Code habits, most already in use here, with no new mechanism. |
+| H-0884 | 2026-12-30 | hn | [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) | Privacy policy news with no mechanism to run or record. |
 | H-0876 | 2026-12-26 | hn | [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) | A speculative question about a privacy policy with a one-line denial and no mechanism. |
 | H-0868 | 2026-12-23 | hn | [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) | An opinion poll thread about which coding tool to switch to, with no mechanism. |
 | H-0867 | 2026-12-23 | vault | [Real-money betting site on video game outcomes]() | Taking real-money bets without a Gambling Commission licence is unlicensed gambling, across the charter line. |
