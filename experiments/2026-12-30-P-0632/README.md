@@ -35,8 +35,8 @@ not make money after 0.03%. Confidence 0.65.
   reading and -0.15R on the harsh one. The interval still has room for the paper's +0.10R, so this does not refute it.
 - **The answer depends on 8.4% of trades.** In those the entry bar also touched the stop, and a 5-minute bar does
   not say which came first. Reading them one way or the other moves the busier group by 0.53R, over six times the
-  +0.08R the paper reports for it. My win rates match the paper's per-stock tables (17 to 21%) only on the kind reading. The
-  part of the paper I read does not say what bar size its fills used or how it settled this.
+  +0.08R the paper reports for it. The part of the paper I read (to its
+  conclusion) does not say what bar size its fills used or how it settled this.
 - **One-minute bars settle most of it** (`minute.py`, `minute.json`; 18 days from 2 Dec, 103 unclear trades): 60 survived,
   25 were stopped, 18 are still unclear. Over those days the top 20 made between -0.34R and -0.05R a trade, and the busier
   group between -0.20R and -0.01R. All before slippage.
