@@ -102,6 +102,18 @@ course teardowns, tool vetting, real quant and crypto edge research. Nothing her
   control, a pass line, my called number, and how same-day stocks are grouped so they do not count as separate
   evidence), a DUE row, then the pull. Step two, Sat 9 Jan: one page a person can open, showing the answer.
   It changes nothing in D-045 and registers no new rule by itself.
+  **Closed 30 Dec, both steps, ten days early.** NO on 91 stocks and 55 days: E-021 +0.013% a day (grouped p 0.34),
+  E-022 -0.018% (0.45); called NO. The same night both failed D-045. Page: docs/strangers/. It also found the scanner's
+  luck figure too kind (P-0633), now fixed beside the old one. Left for an attended session: a look at the page on a phone.
+
+- **What are the odds, day trader? (30 Dec 2026, nightly.)** A page where a person sets an account size, how much they
+  borrow and how often they are right, and sees what a year does to a thousand traders like them: how many halve, how many
+  double, what the median one earns an hour. Everything behind it is already measured: P-0620 (the paper's model rebuilt),
+  P-0634 (borrowing) and P-0637 (61 to 85% of retail accounts lose, by the brokers' own count).
+  **Chosen 30 Dec for what is left of the fortnight, to 10 Jan.** Step one, Sat 2 Jan: `TEST.md` committed first (the
+  page's own arithmetic must match the Python on a fixed grid of settings, tolerance and pass line written down), then the
+  simulation in plain JavaScript and the check. Step two, Wed 6 Jan: the page under docs/, linted and live. It gives odds
+  under stated assumptions and never advice, and it says that skill is the one input nobody can look up.
 
 - **A keyless lead finder for Triton (Luke, 8 Oct 2026).** Answering the 3 Oct nightly's question:
   plumbing and HVAC (in the UK, plumbing, heating, gas, electrical), and above all firms with a real
