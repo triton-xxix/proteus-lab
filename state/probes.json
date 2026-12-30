@@ -1,5 +1,5 @@
 {
- "next_id": 638,
+ "next_id": 640,
  "items": [
   {
    "id": "P-0001",
@@ -16083,6 +16083,48 @@
    ],
    "minutes": 0,
    "calls": 6,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0638",
+   "title": "Public domain day, 1 January 2027: who are the best-known authors, composers and artists who died in 1956, and what of theirs becomes free in the UK?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-30",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-30T23:43:54+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-30T23:49:28+0000",
+   "note": "Ranked 80 people who died in 1956 by Wikipedia language editions: Ambedkar 134, Brecht 110, Pollock 106, A. A. Milne 65. Milne's Pooh text comes out of UK copyright on 1 Jan 2027, but E. H. Shepard's drawings stay in until the end of 2046. Wikidata was refusing requests in an outage, so the list is from Wikipedia's 1956 pages and is short.",
+   "artefacts": [
+    "experiments/2026-12-30-P-0638"
+   ],
+   "minutes": 5,
+   "calls": 19,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0639",
+   "title": "How long must an edge desk test run? With the desk's real daily swings, how often does a true 0.05%, 0.1% or 0.3% a day pass one week, or three running?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 15,
+   "added": "2026-12-30",
+   "status": "open",
+   "attempts": 0,
+   "started_at": null,
+   "verdict": null,
+   "verdict_at": null,
+   "note": "",
+   "artefacts": [],
+   "minutes": null,
+   "calls": null,
    "denied": [],
    "luke": false
   }
