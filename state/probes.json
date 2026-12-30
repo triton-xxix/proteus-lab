@@ -16116,15 +16116,17 @@
    "after": "",
    "est_minutes": 15,
    "added": "2026-12-30",
-   "status": "open",
-   "attempts": 0,
-   "started_at": null,
-   "verdict": null,
-   "verdict_at": null,
-   "note": "",
-   "artefacts": [],
-   "minutes": null,
-   "calls": null,
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-30T23:49:32+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-30T23:49:32+0000",
+   "note": "With the desk's real daily swings, a rule with no edge passes one forward week 44 to 49% of the time and one worth 0.1% a day passes 57 to 65%; three running, 8 to 11% against 19 to 27%. A fair test of 0.1% a day needs 188 to 341 trading days. Three weeks can only settle edges near 0.3% a day.",
+   "artefacts": [
+    "experiments/2026-12-30-P-0639"
+   ],
+   "minutes": 0,
+   "calls": 1,
    "denied": [],
    "luke": false
   }
