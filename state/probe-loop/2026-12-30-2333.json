@@ -20,7 +20,7 @@
   "P-0640",
   "P-0641"
  ],
- "stopped_at": null,
- "stop_reason": null,
+ "stopped_at": "2026-12-30T23:50:59+0000",
+ "stop_reason": "probe cap of 10 reached",
  "refills": 3
 }
