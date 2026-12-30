@@ -1,0 +1,249 @@
+[
+ {
+  "year": 2016,
+  "gwh": 650,
+  "share_pct": {
+   "NUCLEAR": 30.9,
+   "WIND": 24.3,
+   "GAS": 19.5,
+   "COAL": 7.8,
+   "OTHER": 7.5,
+   "CABLES": 5.8,
+   "NPSHYD": 2.9,
+   "PS": 1.2
+  },
+  "top": "NUCLEAR",
+  "gas_low_gw": 2.77,
+  "gas_low_at": "03:00",
+  "dinner_1300": {
+   "wind": 22.8,
+   "gas": 26.6,
+   "nuclear": 25.4
+  }
+ },
+ {
+  "year": 2017,
+  "gwh": 664,
+  "share_pct": {
+   "GAS": 31.6,
+   "NUCLEAR": 27.7,
+   "WIND": 23.3,
+   "CABLES": 9.2,
+   "BIOMASS": 2.6,
+   "NPSHYD": 2.4,
+   "COAL": 1.6,
+   "PS": 1.2,
+   "OTHER": 0.4
+  },
+  "top": "GAS",
+  "gas_low_gw": 3.46,
+  "gas_low_at": "04:00",
+  "dinner_1300": {
+   "wind": 16.3,
+   "gas": 41.3,
+   "nuclear": 21.9
+  }
+ },
+ {
+  "year": 2018,
+  "gwh": 724,
+  "share_pct": {
+   "GAS": 46.4,
+   "NUCLEAR": 22.6,
+   "CABLES": 9.6,
+   "WIND": 9.0,
+   "BIOMASS": 5.7,
+   "COAL": 3.9,
+   "NPSHYD": 1.8,
+   "PS": 0.7,
+   "OTHER": 0.2
+  },
+  "top": "GAS",
+  "gas_low_gw": 10.14,
+  "gas_low_at": "23:00",
+  "dinner_1300": {
+   "wind": 7.3,
+   "gas": 45.8,
+   "nuclear": 18.5
+  }
+ },
+ {
+  "year": 2019,
+  "gwh": 689,
+  "share_pct": {
+   "GAS": 38.5,
+   "NUCLEAR": 23.2,
+   "CABLES": 13.3,
+   "WIND": 11.1,
+   "BIOMASS": 8.8,
+   "COAL": 1.9,
+   "NPSHYD": 1.9,
+   "PS": 0.8,
+   "OTHER": 0.5
+  },
+  "top": "GAS",
+  "gas_low_gw": 4.75,
+  "gas_low_at": "01:30",
+  "dinner_1300": {
+   "wind": 3.0,
+   "gas": 48.0,
+   "nuclear": 20.0
+  }
+ },
+ {
+  "year": 2020,
+  "gwh": 716,
+  "share_pct": {
+   "GAS": 32.6,
+   "WIND": 26.2,
+   "NUCLEAR": 20.8,
+   "CABLES": 9.6,
+   "BIOMASS": 7.0,
+   "NPSHYD": 2.1,
+   "PS": 1.0,
+   "OTHER": 0.7
+  },
+  "top": "GAS",
+  "gas_low_gw": 4.15,
+  "gas_low_at": "23:00",
+  "dinner_1300": {
+   "wind": 20.7,
+   "gas": 42.1,
+   "nuclear": 16.6
+  }
+ },
+ {
+  "year": 2021,
+  "gwh": 679,
+  "share_pct": {
+   "WIND": 42.6,
+   "NUCLEAR": 23.8,
+   "GAS": 15.9,
+   "BIOMASS": 7.5,
+   "CABLES": 7.5,
+   "PS": 1.2,
+   "NPSHYD": 1.0,
+   "OTHER": 0.4
+  },
+  "top": "WIND",
+  "gas_low_gw": 2.1,
+  "gas_low_at": "06:30",
+  "dinner_1300": {
+   "wind": 36.7,
+   "gas": 20.8,
+   "nuclear": 19.3
+  }
+ },
+ {
+  "year": 2022,
+  "gwh": 618,
+  "share_pct": {
+   "WIND": 42.5,
+   "NUCLEAR": 22.1,
+   "GAS": 14.3,
+   "CABLES": 11.6,
+   "BIOMASS": 2.5,
+   "PS": 2.1,
+   "NPSHYD": 2.1,
+   "COAL": 1.7,
+   "OTHER": 1.1
+  },
+  "top": "WIND",
+  "gas_low_gw": 2.84,
+  "gas_low_at": "19:30",
+  "dinner_1300": {
+   "wind": 30.9,
+   "gas": 15.0,
+   "nuclear": 17.8
+  }
+ },
+ {
+  "year": 2023,
+  "gwh": 607,
+  "share_pct": {
+   "WIND": 45.4,
+   "NUCLEAR": 20.8,
+   "CABLES": 12.6,
+   "GAS": 10.7,
+   "BIOMASS": 3.3,
+   "NPSHYD": 2.9,
+   "PS": 2.1,
+   "OTHER": 1.7,
+   "COAL": 0.5
+  },
+  "top": "WIND",
+  "gas_low_gw": 2.08,
+  "gas_low_at": "11:00",
+  "dinner_1300": {
+   "wind": 40.0,
+   "gas": 9.4,
+   "nuclear": 16.8
+  }
+ },
+ {
+  "year": 2024,
+  "gwh": 635,
+  "share_pct": {
+   "WIND": 31.2,
+   "GAS": 22.0,
+   "NUCLEAR": 16.9,
+   "CABLES": 16.4,
+   "BIOMASS": 8.5,
+   "NPSHYD": 2.6,
+   "OTHER": 1.6,
+   "PS": 0.8
+  },
+  "top": "WIND",
+  "gas_low_gw": 2.97,
+  "gas_low_at": "23:30",
+  "dinner_1300": {
+   "wind": 27.1,
+   "gas": 24.8,
+   "nuclear": 13.7
+  }
+ },
+ {
+  "year": 2025,
+  "gwh": 665,
+  "share_pct": {
+   "WIND": 42.6,
+   "CABLES": 21.9,
+   "GAS": 13.7,
+   "NUCLEAR": 13.4,
+   "BIOMASS": 3.8,
+   "NPSHYD": 1.9,
+   "OTHER": 1.9,
+   "PS": 0.7
+  },
+  "top": "WIND",
+  "gas_low_gw": 2.12,
+  "gas_low_at": "05:30",
+  "dinner_1300": {
+   "wind": 38.2,
+   "gas": 15.4,
+   "nuclear": 11.7
+  }
+ },
+ {
+  "year": 2026,
+  "gwh": 672,
+  "share_pct": {
+   "WIND": 49.9,
+   "NUCLEAR": 19.1,
+   "CABLES": 11.7,
+   "GAS": 9.2,
+   "OTHER": 2.9,
+   "NPSHYD": 2.8,
+   "BIOMASS": 2.7,
+   "PS": 1.8
+  },
+  "top": "WIND",
+  "gas_low_gw": 1.8,
+  "gas_low_at": "19:00",
+  "dinner_1300": {
+   "wind": 42.9,
+   "gas": 6.9,
+   "nuclear": 15.7
+  }
+ }
+]

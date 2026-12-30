@@ -16050,15 +16050,17 @@
    "after": "",
    "est_minutes": 20,
    "added": "2026-12-30",
-   "status": "open",
-   "attempts": 0,
-   "started_at": null,
-   "verdict": null,
-   "verdict_at": null,
-   "note": "",
-   "artefacts": [],
-   "minutes": null,
-   "calls": null,
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-30T23:40:53+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-30T23:40:53+0000",
+   "note": "Wind supplied 49.9% of this Christmas Day and gas 9.2%, the most and the least of the eleven since 2016; at 13:00 it was wind 43%, nuclear 16%, gas 7%. Gas led every year 2017 to 2020, wind every year since. All four of my calls were wrong. Rooftop solar is not in the feed.",
+   "artefacts": [
+    "experiments/2026-12-30-P-0636"
+   ],
+   "minutes": 0,
+   "calls": 2,
    "denied": [],
    "luke": false
   }
