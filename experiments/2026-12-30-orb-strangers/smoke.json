@@ -1,0 +1,9 @@
+{
+ "noise_universes": 200,
+ "stocks": 20,
+ "days": 40,
+ "false_alarm_share_at_0.05": {
+  "grouped": 0.035,
+  "scanner": 0.25
+ }
+}
