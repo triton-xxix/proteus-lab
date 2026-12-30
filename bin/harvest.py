@@ -228,7 +228,16 @@ def pull_github(cfg, out, errors):
             qq = q.replace("{since}", week)
             url = "https://api.github.com/search/repositories?q=%s&sort=stars&order=desc&per_page=%d" % (
                 urllib.parse.quote(qq, safe="+:>=<"), cfg.get("per_query", 8))
-            data = get(url, headers=headers, accept_json=True)
+            try:
+                data = get(url, headers=headers, accept_json=True)
+            except Exception as exc:
+                # 30 Dec 2026: the vault's GitHub token was refused and all six searches were lost. Go on keyless.
+                if getattr(exc, "code", None) != 401 or "Authorization" not in headers:
+                    raise
+                errors.append("github token refused (401), carried on keyless: the token needs renewing")
+                headers.pop("Authorization")
+                pause = cfg.get("pause_s", 6.5)
+                data = get(url, headers=headers, accept_json=True)
             for r in data.get("items", []):
                 stars = r.get("stargazers_count") or 0
                 out.append({
