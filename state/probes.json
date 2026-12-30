@@ -1,5 +1,5 @@
 {
- "next_id": 635,
+ "next_id": 637,
  "items": [
   {
    "id": "P-0001",
@@ -16017,6 +16017,48 @@
    ],
    "minutes": 0,
    "calls": 5,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0635",
+   "title": "Range break by how wild the stock is: sort 103 stocks by usual daily move; does the wildest third beat the calmest, or is it my twelve and nothing else?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 15,
+   "added": "2026-12-30",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-30T23:39:53+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-30T23:40:50+0000",
+   "note": "Not wildness: on 103 stocks over 41 days the 30 minute range break made +0.015% a day in the wildest third and +0.043% in the calmest (gap -0.028%, interval -0.203 to +0.160). Inside the wildest third my own names beat the strangers by 0.263% a day, which is what picking the rule on them looks like, since those weeks are in the sample.",
+   "artefacts": [
+    "experiments/2026-12-30-P-0635"
+   ],
+   "minutes": 0,
+   "calls": 8,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0636",
+   "title": "Christmas Day's electricity by fuel, 2016 to 2026: what cooked the dinner each year, and how low did gas go?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 20,
+   "added": "2026-12-30",
+   "status": "open",
+   "attempts": 0,
+   "started_at": null,
+   "verdict": null,
+   "verdict_at": null,
+   "note": "",
+   "artefacts": [],
+   "minutes": null,
+   "calls": null,
    "denied": [],
    "luke": false
   }

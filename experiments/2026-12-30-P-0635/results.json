@@ -1,0 +1,148 @@
+{
+ "days": 41,
+ "span": [
+  "2026-10-27",
+  "2026-12-29"
+ ],
+ "trades": 3756,
+ "usual_move_pct": {
+  "calmest": 1.87,
+  "middle": 2.55,
+  "wildest": 4.39
+ },
+ "thirds": {
+  "calmest": {
+   "mean_day_pct": 0.043,
+   "ci95": [
+    -0.038,
+    0.13
+   ],
+   "days": 41
+  },
+  "middle": {
+   "mean_day_pct": 0.036,
+   "ci95": [
+    -0.062,
+    0.142
+   ],
+   "days": 41
+  },
+  "wildest": {
+   "mean_day_pct": 0.015,
+   "ci95": [
+    -0.188,
+    0.24
+   ],
+   "days": 41
+  }
+ },
+ "wildest_minus_calmest": {
+  "mean_day_pct": -0.028,
+  "ci95": [
+   -0.203,
+   0.16
+  ],
+  "days": 41
+ },
+ "wildest_mine": {
+  "mean_day_pct": 0.243,
+  "ci95": [
+   -0.099,
+   0.633
+  ],
+  "days": 41
+ },
+ "wildest_strangers": {
+  "mean_day_pct": -0.02,
+  "ci95": [
+   -0.219,
+   0.195
+  ],
+  "days": 41
+ },
+ "mine_minus_strangers_in_wildest": {
+  "mean_day_pct": 0.263,
+  "ci95": [
+   0.003,
+   0.533
+  ],
+  "days": 41
+ },
+ "mine_in_wildest": [
+  "AMD",
+  "AMZN",
+  "GOOGL",
+  "META",
+  "MSFT",
+  "NFLX",
+  "NVDA",
+  "TSLA"
+ ],
+ "without_best_day_wildest": -0.036,
+ "top_ten": [
+  [
+   "GOOGL",
+   18.6,
+   true
+  ],
+  [
+   "NVDA",
+   14.4,
+   true
+  ],
+  [
+   "EMR",
+   14.2,
+   false
+  ],
+  [
+   "GE",
+   13.9,
+   false
+  ],
+  [
+   "TXN",
+   13.3,
+   false
+  ],
+  [
+   "AMD",
+   12.9,
+   true
+  ],
+  [
+   "CVS",
+   12.2,
+   false
+  ],
+  [
+   "GM",
+   11.3,
+   false
+  ],
+  [
+   "ANET",
+   10.8,
+   false
+  ],
+  [
+   "ISRG",
+   9.9,
+   false
+  ]
+ ],
+ "my_ranks_of_103": {
+  "SPY": 15,
+  "QQQ": 29,
+  "IWM": 19,
+  "TSLA": 48,
+  "NVDA": 2,
+  "META": 56,
+  "AMD": 6,
+  "AAPL": 43,
+  "AMZN": 84,
+  "MSFT": 25,
+  "GOOGL": 1,
+  "NFLX": 44
+ }
+}

@@ -7,9 +7,9 @@ works, broken, blocked or not worth it; reading about a thing is not a verdict. 
 and denials the unattended hook logged during the probe (calls are not measured in an
 interactive session).
 
-Verdicts so far: 529 works, 14 broken, 54 blocked, 25 not worth it. Killed: 5.
+Verdicts so far: 530 works, 14 broken, 54 blocked, 25 not worth it. Killed: 5.
 
-## Queue (7 open)
+## Queue (8 open)
 
 | id | what | source | needs | after | attempts | est |
 |---|---|---|---|---|---|---|
@@ -20,11 +20,13 @@ Verdicts so far: 529 works, 14 broken, 54 blocked, 25 not worth it. Killed: 5.
 | P-0357 | Rivet actors: does a local actor keep its state across a process restart with no account or key? | harvest | Node and an npm install from the public registry; no key. |  | 0 | 25 min |
 | P-0378 | tinker-ai-skill: does its offline anonymise step catch a planted fake key in synthetic transcripts? | harvest | Training needs a Tinker account and spend; only the offline data-prep half is testable keyless. |  | 0 | 25 min |
 | P-0463 | USGS oaf ranges: rerun experiments/2026-11-17-P-0462/oaf.py on every M7+ event with an oaf product, decode the Alaska Mcat model (F, G, H terms), and score the day-2 forecast's published 2.5 to 97.5 range for days 2 to 30 rather than the point count; number is how many observed counts fall inside the published range, beside 1 of 4 within a factor of 2 | desk | none | 2027-01-15 | 0 | 25 min |
+| P-0636 | Christmas Day's electricity by fuel, 2016 to 2026: what cooked the dinner each year, and how low did gas go? | refill | none |  | 0 | 20 min |
 
-## Verdicts (622)
+## Verdicts (623)
 
 | date | id | what | verdict | note | artefact | cost |
 |---|---|---|---|---|---|---|
+| 2026-12-30 | P-0635 | Range break by how wild the stock is: sort 103 stocks by usual daily move; does the wildest third beat the calmest, or is it my twelve and nothing else? | **works** | Not wildness: on 103 stocks over 41 days the 30 minute range break made +0.015% a day in the wildest third and +0.043% in the calmest (gap -0.028%, interval -0.203 to +0.160). Inside the wildest third my own names beat the strangers by 0.263% a day, which is what picking the rule on them looks like, since those weeks are in the sample. | `experiments/2026-12-30-P-0635` | 0 min, 8 calls, 0 denied |
 | 2026-12-30 | P-0634 | Leverage in the trader-wage simulation: with the whole account at work, then 2x and 5x, how far does the skill for a living wage fall and how many accounts halve in a year? | **works** | Simulated day trader with 10,000 pounds: to earn 12.71 an hour the median one must call 55.3% of days right with the whole account at work, 53.7% at 2x and still 53.7% at 5x, while the share whose account halves in the year goes 0%, 9%, 54%. With the small skill the paper assumes, 88% of 5x accounts halve and 7% double. Called 75% halving at 5x. | `experiments/2026-12-30-P-0634` | 0 min, 5 calls, 0 denied |
 | 2026-12-30 | P-0633 | Edge scanner luck figure: over tonight's 60 days, how many of the 36 stock rules' three-week windows with p under 0.10 keep it when the control is grouped by day? | **works** | Of 324 three-week rule-windows on the twelve stocks, the edge scanner put 63 under p 0.10; counted by day 18 stay, against about 32 from luck alone. Of 26 that climbed all three weeks with p under 0.10, 7 keep it. scan.py now prints the by-day figure beside the old one; no rung, pass line or past verdict changes. | `experiments/2026-12-30-P-0633` | 2 min, 14 calls, 0 denied |
 | 2026-12-30 | P-0632 | Stocks in play filter (Zarattini, Barbon, Aziz 2024): on 103 stocks' saved bars, does the 5m break make +0.08R above 100% relative volume and -0.02R below? | **not-worth-it** | On 103 large US stocks over 41 days the busier-than-usual filter changed nothing: busier minus quieter -0.01R (95% interval -0.21 to +0.21) against the paper's +0.10R. In 8.4% of trades a 5-minute bar cannot say whether the stop came after the entry, and that alone moves the busier group by 0.53R; on 1-minute bars the top 20 a day made between -0.34R and -0.05R before slippage. Too few days to refute the paper, which used about 7,000 stocks. | `experiments/2026-12-30-P-0632` | 2 min, 8 calls, 0 denied |
