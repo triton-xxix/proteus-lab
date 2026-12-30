@@ -1,0 +1,309 @@
+{
+ "rules": 36,
+ "strangers_under_0.10": 3,
+ "twelve_under_0.10": 4,
+ "both_under_0.10": [
+  "ORB 15m fade (failed break)"
+ ],
+ "strangers_above_zero_after_costs": 8,
+ "twelve_above_zero_after_costs": 10,
+ "strangers_best": [
+  "ORB 30m fade (failed break)",
+  0.4
+ ],
+ "twelve_best": [
+  "ORB 15m fade (failed break)",
+  0.456
+ ],
+ "rank_agreement": 0.67,
+ "table": [
+  {
+   "rule": "ORB 15m fade (failed break)",
+   "strangers_n": 4347,
+   "strangers_mean_pct": -0.0015,
+   "strangers_p": 0.035,
+   "twelve_mean_pct": 0.0217,
+   "twelve_p": 0.039
+  },
+  {
+   "rule": "ORB 30m fade (failed break)",
+   "strangers_n": 4143,
+   "strangers_mean_pct": 0.0062,
+   "strangers_p": 0.041,
+   "twelve_mean_pct": -0.0393,
+   "twelve_p": 0.579
+  },
+  {
+   "rule": "RSI(2) 5m, 20/80",
+   "strangers_n": 20020,
+   "strangers_mean_pct": -0.0166,
+   "strangers_p": 0.057,
+   "twelve_mean_pct": -0.0265,
+   "twelve_p": 0.417
+  },
+  {
+   "rule": "RSI(2) 5m, 5/95",
+   "strangers_n": 18245,
+   "strangers_mean_pct": -0.0201,
+   "strangers_p": 0.145,
+   "twelve_mean_pct": -0.025,
+   "twelve_p": 0.4
+  },
+  {
+   "rule": "RSI(2) 5m, 10/90",
+   "strangers_n": 20005,
+   "strangers_mean_pct": -0.0211,
+   "strangers_p": 0.156,
+   "twelve_mean_pct": -0.0306,
+   "twelve_p": 0.561
+  },
+  {
+   "rule": "Gap fade 0.5%",
+   "strangers_n": 3155,
+   "strangers_mean_pct": 0.0461,
+   "strangers_p": 0.231,
+   "twelve_mean_pct": -0.0157,
+   "twelve_p": 0.478
+  },
+  {
+   "rule": "ORB 30m, target 1R",
+   "strangers_n": 4415,
+   "strangers_mean_pct": 0.0174,
+   "strangers_p": 0.279,
+   "twelve_mean_pct": 0.1157,
+   "twelve_p": 0.077
+  },
+  {
+   "rule": "ORB 30m, target 2R",
+   "strangers_n": 4415,
+   "strangers_mean_pct": 0.0194,
+   "strangers_p": 0.296,
+   "twelve_mean_pct": 0.153,
+   "twelve_p": 0.097
+  },
+  {
+   "rule": "Gap fade 1%",
+   "strangers_n": 1784,
+   "strangers_mean_pct": 0.0575,
+   "strangers_p": 0.299,
+   "twelve_mean_pct": -0.0497,
+   "twelve_p": 0.551
+  },
+  {
+   "rule": "VWAP cross after 11:00, hold to close",
+   "strangers_n": 4042,
+   "strangers_mean_pct": 0.0023,
+   "strangers_p": 0.312,
+   "twelve_mean_pct": 0.0571,
+   "twelve_p": 0.188
+  },
+  {
+   "rule": "ORB 30m, target close",
+   "strangers_n": 4415,
+   "strangers_mean_pct": 0.0146,
+   "strangers_p": 0.316,
+   "twelve_mean_pct": 0.1563,
+   "twelve_p": 0.126
+  },
+  {
+   "rule": "Opening reversal: fade first 30m to 13:00",
+   "strangers_n": 4998,
+   "strangers_mean_pct": -0.0145,
+   "strangers_p": 0.347,
+   "twelve_mean_pct": 0.0569,
+   "twelve_p": 0.066
+  },
+  {
+   "rule": "Gap fade 2%",
+   "strangers_n": 666,
+   "strangers_mean_pct": 0.0632,
+   "strangers_p": 0.393,
+   "twelve_mean_pct": 0.096,
+   "twelve_p": 0.398
+  },
+  {
+   "rule": "ORB 15m, target 1R",
+   "strangers_n": 4712,
+   "strangers_mean_pct": -0.0164,
+   "strangers_p": 0.402,
+   "twelve_mean_pct": -0.0108,
+   "twelve_p": 0.417
+  },
+  {
+   "rule": "Morning direction into the afternoon",
+   "strangers_n": 4996,
+   "strangers_mean_pct": -0.0157,
+   "strangers_p": 0.42,
+   "twelve_mean_pct": 0.0766,
+   "twelve_p": 0.15
+  },
+  {
+   "rule": "ORB 15m, target 2R",
+   "strangers_n": 4712,
+   "strangers_mean_pct": -0.0173,
+   "strangers_p": 0.437,
+   "twelve_mean_pct": 0.0244,
+   "twelve_p": 0.326
+  },
+  {
+   "rule": "ORB 15m, target close",
+   "strangers_n": 4712,
+   "strangers_mean_pct": -0.0214,
+   "strangers_p": 0.458,
+   "twelve_mean_pct": 0.0232,
+   "twelve_p": 0.359
+  },
+  {
+   "rule": "Gap and go 2%",
+   "strangers_n": 666,
+   "strangers_mean_pct": -0.0345,
+   "strangers_p": 0.487,
+   "twelve_mean_pct": -0.1764,
+   "twelve_p": 0.627
+  },
+  {
+   "rule": "Bollinger 20/2 reversion, ADX under 20",
+   "strangers_n": 6530,
+   "strangers_mean_pct": -0.0314,
+   "strangers_p": 0.557,
+   "twelve_mean_pct": -0.0444,
+   "twelve_p": 0.731
+  },
+  {
+   "rule": "Bollinger 20/2 reversion",
+   "strangers_n": 14652,
+   "strangers_mean_pct": -0.0311,
+   "strangers_p": 0.57,
+   "twelve_mean_pct": -0.0188,
+   "twelve_p": 0.36
+  },
+  {
+   "rule": "Gap and go 1%",
+   "strangers_n": 1784,
+   "strangers_mean_pct": -0.0726,
+   "strangers_p": 0.575,
+   "twelve_mean_pct": -0.0335,
+   "twelve_p": 0.495
+  },
+  {
+   "rule": "ORB 5m, target 2R",
+   "strangers_n": 4905,
+   "strangers_mean_pct": -0.0511,
+   "strangers_p": 0.631,
+   "twelve_mean_pct": -0.0776,
+   "twelve_p": 0.728
+  },
+  {
+   "rule": "Gap and go 0.5%",
+   "strangers_n": 3155,
+   "strangers_mean_pct": -0.0723,
+   "strangers_p": 0.637,
+   "twelve_mean_pct": -0.0627,
+   "twelve_p": 0.544
+  },
+  {
+   "rule": "ORB 5m, target close",
+   "strangers_n": 4905,
+   "strangers_mean_pct": -0.0685,
+   "strangers_p": 0.655,
+   "twelve_mean_pct": -0.0693,
+   "twelve_p": 0.629
+  },
+  {
+   "rule": "Bollinger 20/2.5 reversion",
+   "strangers_n": 6129,
+   "strangers_mean_pct": -0.0378,
+   "strangers_p": 0.661,
+   "twelve_mean_pct": -0.0547,
+   "twelve_p": 0.764
+  },
+  {
+   "rule": "Opening drive: first bar direction to 11:00",
+   "strangers_n": 4990,
+   "strangers_mean_pct": -0.0387,
+   "strangers_p": 0.665,
+   "twelve_mean_pct": -0.0244,
+   "twelve_p": 0.452
+  },
+  {
+   "rule": "VWAP reversion 2.5 sd",
+   "strangers_n": 4719,
+   "strangers_mean_pct": -0.0726,
+   "strangers_p": 0.704,
+   "twelve_mean_pct": -0.1646,
+   "twelve_p": 0.845
+  },
+  {
+   "rule": "RSI(2) 15m, 20/80",
+   "strangers_n": 18830,
+   "strangers_mean_pct": -0.0383,
+   "strangers_p": 0.706,
+   "twelve_mean_pct": -0.0391,
+   "twelve_p": 0.66
+  },
+  {
+   "rule": "VWAP reversion 2 sd",
+   "strangers_n": 6877,
+   "strangers_mean_pct": -0.0767,
+   "strangers_p": 0.748,
+   "twelve_mean_pct": -0.1604,
+   "twelve_p": 0.881
+  },
+  {
+   "rule": "First 30m direction into last 30m",
+   "strangers_n": 4998,
+   "strangers_mean_pct": -0.0423,
+   "strangers_p": 0.762,
+   "twelve_mean_pct": -0.1007,
+   "twelve_p": 0.986
+  },
+  {
+   "rule": "VWAP reversion 1.5 sd",
+   "strangers_n": 9240,
+   "strangers_mean_pct": -0.0737,
+   "strangers_p": 0.764,
+   "twelve_mean_pct": -0.1556,
+   "twelve_p": 0.904
+  },
+  {
+   "rule": "ORB 5m, target 1R",
+   "strangers_n": 4905,
+   "strangers_mean_pct": -0.0592,
+   "strangers_p": 0.774,
+   "twelve_mean_pct": -0.0934,
+   "twelve_p": 0.902
+  },
+  {
+   "rule": "RSI(2) 15m, 5/95",
+   "strangers_n": 7539,
+   "strangers_mean_pct": -0.0494,
+   "strangers_p": 0.785,
+   "twelve_mean_pct": -0.0279,
+   "twelve_p": 0.522
+  },
+  {
+   "rule": "RSI(2) 15m, 10/90",
+   "strangers_n": 12959,
+   "strangers_mean_pct": -0.0467,
+   "strangers_p": 0.799,
+   "twelve_mean_pct": -0.0287,
+   "twelve_p": 0.531
+  },
+  {
+   "rule": "First 60m direction into last 60m",
+   "strangers_n": 4997,
+   "strangers_mean_pct": -0.0564,
+   "strangers_p": 0.817,
+   "twelve_mean_pct": -0.1378,
+   "twelve_p": 0.992
+  },
+  {
+   "rule": "VWAP cross after 11:00 with the gap",
+   "strangers_n": 3711,
+   "strangers_mean_pct": -0.0859,
+   "strangers_p": 0.865,
+   "twelve_mean_pct": -0.0833,
+   "twelve_p": 0.713
+  }
+ ]
+}

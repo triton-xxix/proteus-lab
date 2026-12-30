@@ -1,5 +1,5 @@
 {
- "next_id": 641,
+ "next_id": 642,
  "items": [
   {
    "id": "P-0001",
@@ -16146,6 +16146,28 @@
    "note": "Of 65 car models with 100,000 or more licensed in Great Britain at the end of 2014, the Peugeot 206 and Vauxhall Vectra have 6.0% left by mid 2026, the Xsara and 307 6.3%, the Almera 7.4%. For all five, more are now declared off the road than on it. Ford Focus 58.5% left (called over 60%).",
    "artefacts": [
     "experiments/2026-12-30-P-0640"
+   ],
+   "minutes": 0,
+   "calls": 3,
+   "denied": [],
+   "luke": false
+  },
+  {
+   "id": "P-0641",
+   "title": "All 36 stock rules on the 91 strangers, counted by day: how many come under p 0.10 against 3.6 by luck, and do any agree with my twelve?",
+   "source": "refill",
+   "needs": "",
+   "after": "",
+   "est_minutes": 15,
+   "added": "2026-12-30",
+   "status": "done",
+   "attempts": 1,
+   "started_at": "2026-12-30T23:50:47+0000",
+   "verdict": "works",
+   "verdict_at": "2026-12-30T23:50:56+0000",
+   "note": "All 36 of the scanner's stock rules on 91 stocks it had never traded, 55 days, luck counted by day: 3 come under p 0.10 against 3.6 by luck, and the best is ordinary for the best of 36 (p 0.40). One is under 0.10 on both sets, fading a failed 15 minute break, and it loses 0.0015% a trade on the strangers after costs. All three calls right.",
+   "artefacts": [
+    "experiments/2026-12-30-P-0641"
    ],
    "minutes": 0,
    "calls": 3,
